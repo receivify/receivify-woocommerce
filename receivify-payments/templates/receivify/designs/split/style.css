@@ -1,0 +1,206 @@
+/*
+ * Receivify payment page design "Split" (plugin 1.5.0).
+ *
+ * Every rule is scoped under .receivify-d-split, so a theme cannot clash with it
+ * and it cannot restyle the theme. Colours, radius and font size come from the
+ * --receivify-* appearance variables (set by the plugin's Appearance settings
+ * on the surrounding .receivify-scope) with neutral defaults; the
+ * .receivify-theme-dark / .receivify-theme-auto classes on that wrapper switch
+ * to the dark palette. Logical properties throughout (RTL-safe), mobile first,
+ * prefers-reduced-motion respected.
+ *
+ * OVERRIDE: copy this file to yourtheme/woocommerce/receivify/designs/split/style.css;
+ * the plugin then loads yours instead. Or keep it and add rules in your theme,
+ * for example:  .receivify-d-split { --rd-radius: 4px; }
+ */
+/* ---- tokens: by default the block inherits the theme's font and text colour and has no background of its own
+ * (it sits inside the theme's content area); the --receivify-* appearance variables apply only where set,
+ * and the Dark theme setting switches to the explicit dark palette below. ---- */
+.receivify-d-split {
+  --rd-bg: var(--receivify-bg, transparent);
+  --rd-fg: var(--receivify-text, currentColor);
+  --rd-muted-bg: var(--receivify-surface, rgb(128 128 128 / 0.08));
+  --rd-muted: var(--receivify-muted, rgb(115 115 115));
+  --rd-border: var(--receivify-border, rgb(128 128 128 / 0.28));
+  --rd-accent: var(--receivify-accent, hsl(240 5.9% 10%));
+  --rd-accent-fg: var(--receivify-accent-text, hsl(0 0% 98%));
+  --rd-success: var(--receivify-success, hsl(142 72% 29%));
+  --rd-warning: var(--receivify-warning, hsl(32 95% 34%));
+  --rd-warning-bg: var(--receivify-warning-bg, hsl(48 100% 96%));
+  --rd-danger: hsl(0 72% 45%);
+  --rd-radius: var(--receivify-radius, 8px);
+  --rd-radius-sm: max(0px, calc(var(--rd-radius) - 2px));
+  --rd-shadow: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+  --rd-shadow-md: 0 1px 3px 0 rgb(0 0 0 / 0.08), 0 1px 2px -1px rgb(0 0 0 / 0.06);
+  --rd-mono: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
+
+  box-sizing: border-box;
+  color: var(--rd-fg);
+  font-family: var(--receivify-font, inherit);
+  max-inline-size: 100%;
+  font-size: calc(1em * var(--receivify-font-scale, 1));
+  line-height: 1.5;
+  text-align: start;
+  margin-block: 1.5em;
+  -webkit-font-smoothing: antialiased;
+}
+.receivify-theme-dark .receivify-d-split {
+  --rd-bg: var(--receivify-bg, hsl(240 10% 3.9%));
+  --rd-fg: var(--receivify-text, hsl(0 0% 98%));
+  --rd-muted-bg: var(--receivify-surface, hsl(240 3.7% 15.9%));
+  --rd-muted: var(--receivify-muted, hsl(240 5% 64.9%));
+  --rd-border: var(--receivify-border, hsl(240 3.7% 15.9%));
+  --rd-accent: var(--receivify-accent, hsl(0 0% 98%));
+  --rd-accent-fg: var(--receivify-accent-text, hsl(240 5.9% 10%));
+  --rd-success: var(--receivify-success, hsl(142 69% 58%));
+  --rd-warning: var(--receivify-warning, hsl(43 96% 56%));
+  --rd-warning-bg: var(--receivify-warning-bg, hsl(30 60% 12%));
+  --rd-danger: hsl(0 84% 70%);
+  --rd-shadow: 0 1px 2px 0 rgb(0 0 0 / 0.4);
+  --rd-shadow-md: 0 1px 3px 0 rgb(0 0 0 / 0.5);
+}
+@media (prefers-color-scheme: dark) {
+  .receivify-theme-auto .receivify-d-split {
+    --rd-bg: var(--receivify-bg, hsl(240 10% 3.9%));
+    --rd-fg: var(--receivify-text, hsl(0 0% 98%));
+    --rd-muted-bg: var(--receivify-surface, hsl(240 3.7% 15.9%));
+    --rd-muted: var(--receivify-muted, hsl(240 5% 64.9%));
+    --rd-border: var(--receivify-border, hsl(240 3.7% 15.9%));
+    --rd-accent: var(--receivify-accent, hsl(0 0% 98%));
+    --rd-accent-fg: var(--receivify-accent-text, hsl(240 5.9% 10%));
+    --rd-success: var(--receivify-success, hsl(142 69% 58%));
+    --rd-warning: var(--receivify-warning, hsl(43 96% 56%));
+    --rd-warning-bg: var(--receivify-warning-bg, hsl(30 60% 12%));
+    --rd-danger: hsl(0 84% 70%);
+    --rd-shadow: 0 1px 2px 0 rgb(0 0 0 / 0.4);
+    --rd-shadow-md: 0 1px 3px 0 rgb(0 0 0 / 0.5);
+  }
+}
+.receivify-d-split *, .receivify-d-split *::before, .receivify-d-split *::after { box-sizing: inherit; }
+.receivify-d-split [hidden] { display: none !important; }
+.receivify-d-split h2, .receivify-d-split h3, .receivify-d-split p { margin: 0; }
+.receivify-d-split a { color: inherit; text-underline-offset: 3px; }
+.receivify-d-split :focus-visible { outline: 2px solid var(--rd-accent); outline-offset: 2px; }
+.receivify-d-split .rd-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+/* ---- shared pieces ---- */
+.receivify-d-split .rd-title { font-size: 1.0625em; font-weight: 600; letter-spacing: -0.01em; line-height: 1.3; }
+.receivify-d-split .rd-sub { font-size: 0.875em; color: var(--rd-muted); }
+.receivify-d-split .rd-label { display: block; font-size: 0.8125em; font-weight: 500; color: var(--rd-muted); margin-block-end: 6px; }
+.receivify-d-split .rd-coin { position: relative; flex: none; display: inline-block; inline-size: 36px; block-size: 36px; }
+.receivify-d-split .rd-coin img { display: block; inline-size: 36px; block-size: 36px; border-radius: 50%; }
+.receivify-d-split .rd-coin .rd-coin__badge { position: absolute; inset-inline-end: -3px; inset-block-end: -3px; inline-size: 16px; block-size: 16px; background: #fff; box-shadow: 0 0 0 2px var(--rd-bg); }
+.receivify-d-split .rd-timer {
+  flex: none; font-family: var(--rd-mono); font-size: 0.8125em; font-variant-numeric: tabular-nums;
+  padding: 2px 10px; border: 1px solid var(--rd-border); border-radius: 999px; color: var(--rd-muted); background: var(--rd-bg);
+}
+.receivify-d-split .rd-timer:empty { display: none; }
+.receivify-d-split .rd-timer.is-urgent { color: var(--rd-warning); border-color: currentColor; }
+.receivify-d-split .rd-warn {
+  font-size: 0.8125em; color: var(--rd-warning); background: var(--rd-warning-bg);
+  border: 1px solid color-mix(in srgb, var(--rd-warning) 25%, transparent); border-radius: var(--rd-radius-sm); padding: 8px 12px;
+}
+.receivify-d-split .rd-box {
+  display: flex; align-items: center; gap: 8px; min-inline-size: 0;
+  background: var(--rd-muted-bg); border: 1px solid var(--rd-border); border-radius: var(--rd-radius-sm); padding: 8px 8px 8px 12px;
+  padding-inline: 12px 8px;
+}
+/* Amounts and addresses are left-to-right even on an RTL page. */
+.receivify-d-split .rd-value, .receivify-d-split .rd-due__amount, .receivify-d-split .rd-mono { direction: ltr; unicode-bidi: isolate; }
+.receivify-d-split .rd-value { flex: 1; min-inline-size: 0; font-family: var(--rd-mono); font-size: 0.875em; background: none; padding: 0; color: inherit; overflow-wrap: anywhere; word-break: break-all; }
+.receivify-d-split .rd-value--amount { font-size: 1em; font-weight: 600; font-variant-numeric: tabular-nums; }
+.receivify-d-split .rd-unit { flex: none; font-family: var(--rd-mono); font-size: 0.8125em; color: var(--rd-muted); }
+.receivify-d-split .rd-hint { font-size: 0.8125em; color: var(--rd-muted); margin-block-start: 6px; }
+.receivify-d-split .rd-hint p { margin: 0 0 0.4em; }
+.receivify-d-split .rd-copy {
+  flex: none; cursor: pointer; font: inherit; font-size: 0.8125em; font-weight: 500; line-height: 1;
+  padding: 7px 10px; border-radius: var(--rd-radius-sm); border: 1px solid var(--rd-border);
+  background: var(--rd-bg); color: var(--rd-fg); box-shadow: var(--rd-shadow);
+  transition: background-color 0.15s, border-color 0.15s;
+}
+.receivify-d-split .rd-copy:hover { background: var(--rd-muted-bg); }
+.receivify-d-split .rd-copy[data-copied] { color: var(--rd-success); border-color: currentColor; }
+.receivify-d-split .rd-btn {
+  box-sizing: border-box; display: inline-flex; align-items: center; justify-content: center; gap: 8px; cursor: pointer;
+  font: inherit; font-size: 0.875em; font-weight: 500; line-height: 1.25; text-decoration: none; white-space: nowrap;
+  min-block-size: 40px; padding: 8px 16px; border-radius: var(--rd-radius-sm); border: 1px solid transparent;
+  transition: background-color 0.15s, border-color 0.15s, opacity 0.15s;
+}
+.receivify-d-split .rd-btn--primary { background: var(--rd-accent); color: var(--rd-accent-fg); box-shadow: var(--rd-shadow); }
+.receivify-d-split .rd-btn--primary:hover { opacity: 0.9; }
+.receivify-d-split .rd-btn--outline { background: var(--rd-bg); color: var(--rd-fg); border-color: var(--rd-border); box-shadow: var(--rd-shadow); }
+.receivify-d-split .rd-btn--outline:hover { background: var(--rd-muted-bg); }
+.receivify-d-split .rd-btn:disabled { opacity: 0.5; cursor: not-allowed; }
+.receivify-d-split .rd-qr img { display: block; inline-size: 100%; block-size: auto; background: #fff; image-rendering: pixelated; }
+.receivify-d-split .rd-dot { flex: none; inline-size: 8px; block-size: 8px; border-radius: 50%; background: var(--rd-muted); animation: receivify-d-split-pulse 1.6s ease-in-out infinite; }
+.receivify-d-split[data-status="confirming"] .rd-dot, .receivify-d-split[data-wallet="submitted"] .rd-dot { background: var(--rd-warning); }
+.receivify-d-split[data-status="paid"] .rd-dot, .receivify-d-split[data-status="swept"] .rd-dot { background: var(--rd-success); animation: none; }
+.receivify-d-split[data-status="partial"] .rd-dot { background: var(--rd-warning); }
+.receivify-d-split .rd-conf { color: var(--rd-muted); }
+.receivify-d-split .rd-conf:empty { display: none; }
+.receivify-d-split .rd-links { display: flex; flex-wrap: wrap; gap: 4px 16px; font-size: 0.8125em; color: var(--rd-muted); }
+.receivify-d-split .rd-links a:hover { color: var(--rd-fg); }
+.receivify-d-split .rd-done { display: flex; flex-direction: column; align-items: center; gap: 8px; text-align: center; padding-block: 8px; }
+.receivify-d-split .rd-done__icon {
+  display: inline-flex; align-items: center; justify-content: center; inline-size: 40px; block-size: 40px; border-radius: 50%;
+  font-weight: 700; color: var(--rd-warning); background: var(--rd-warning-bg); border: 1px solid var(--rd-border);
+}
+.receivify-d-split .rd-done__icon--ok { color: var(--rd-success); background: var(--rd-muted-bg); }
+.receivify-d-split .rd-done .rd-btn { margin-block-start: 8px; }
+@keyframes receivify-d-split-pulse { 50% { opacity: 0.35; } }
+@media (prefers-reduced-motion: reduce) {
+  .receivify-d-split .rd-dot { animation: none; }
+  .receivify-d-split .rd-btn, .receivify-d-split .rd-copy { transition: none; }
+}
+
+/* ---- Split: summary | payment, stacked when narrow (container query) ---- */
+.receivify-d-split { container-type: inline-size; }
+.receivify-d-split .rd-shell {
+  display: flex; flex-direction: column-reverse;
+  background: var(--rd-bg); border: 1px solid var(--rd-border); border-radius: var(--rd-radius); box-shadow: var(--rd-shadow-md); overflow: hidden;
+}
+.receivify-d-split .rd-summary { padding: 20px; background: var(--rd-muted-bg); border-block-start: 1px solid var(--rd-border); display: flex; flex-direction: column; gap: 12px; }
+.receivify-d-split .rd-summary__title { font-size: 0.9375em; font-weight: 600; }
+.receivify-d-split .rd-summary .rd-sub { margin-block-start: -8px; }
+.receivify-d-split .rd-lines { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 8px; font-size: 0.875em; }
+.receivify-d-split .rd-lines li { display: flex; justify-content: space-between; gap: 12px; }
+.receivify-d-split .rd-lines__name { min-inline-size: 0; overflow-wrap: anywhere; }
+.receivify-d-split .rd-lines__qty { color: var(--rd-muted); }
+.receivify-d-split .rd-lines__amount { flex: none; font-variant-numeric: tabular-nums; }
+.receivify-d-split .rd-totals { margin: 0; padding-block-start: 12px; border-block-start: 1px solid var(--rd-border); display: flex; flex-direction: column; gap: 6px; font-size: 0.875em; }
+.receivify-d-split .rd-totals > div { display: flex; justify-content: space-between; gap: 12px; }
+.receivify-d-split .rd-totals dt { color: var(--rd-muted); }
+.receivify-d-split .rd-totals dd { margin: 0; text-align: end; font-variant-numeric: tabular-nums; overflow-wrap: anywhere; }
+.receivify-d-split .rd-totals__grand dt, .receivify-d-split .rd-totals__grand dd { color: var(--rd-fg); font-weight: 600; }
+.receivify-d-split .rd-mono { font-family: var(--rd-mono); }
+.receivify-d-split .rd-main { padding: 20px; }
+.receivify-d-split [data-receivify-pay] { display: flex; flex-direction: column; gap: 16px; }
+.receivify-d-split .rd-head { display: flex; align-items: center; gap: 12px; }
+.receivify-d-split .rd-head .rd-title { flex: 1; min-inline-size: 0; }
+.receivify-d-split .rd-pay { display: flex; flex-direction: column; gap: 16px; }
+.receivify-d-split .rd-qr {
+  align-self: center; inline-size: min(100%, 196px); padding: 8px;
+  background: #fff; border: 1px solid var(--rd-border); border-radius: var(--rd-radius-sm);
+}
+.receivify-d-split .rd-fields { flex: 1; min-inline-size: 0; display: flex; flex-direction: column; gap: 12px; }
+.receivify-d-split .rd-actions { display: flex; flex-wrap: wrap; gap: 8px; }
+.receivify-d-split .rd-actions:not(:has(> :not([hidden]))) { display: none; }
+.receivify-d-split .rd-btn--ghost { background: transparent; color: var(--rd-muted); }
+.receivify-d-split .rd-btn--ghost:hover { color: var(--rd-fg); background: var(--rd-muted-bg); }
+.receivify-d-split .rd-status { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 8px; font-size: 0.875em; padding-block-start: 16px; border-block-start: 1px solid var(--rd-border); }
+@container (min-width: 520px) {
+  .receivify-d-split .rd-pay { flex-direction: row; align-items: flex-start; }
+  .receivify-d-split .rd-qr { align-self: flex-start; inline-size: 164px; }
+}
+@container (min-width: 720px) {
+  .receivify-d-split .rd-shell { flex-direction: row; }
+  .receivify-d-split .rd-summary { flex: 0 0 38%; border-block-start: 0; border-inline-end: 1px solid var(--rd-border); padding: 24px; }
+  .receivify-d-split .rd-main { flex: 1; min-inline-size: 0; padding: 24px; }
+}
+
+/* ---- QR fallback: the image could not load, so the note asks the customer to copy the address ---- */
+.receivify-d-split [data-qr-failed] { background: transparent; }
+.receivify-d-split .receivify-qr-note { margin: 0; padding: 8px; font-size: 0.8125em; color: var(--rd-fg); text-align: center; }
+@supports (color: color-mix(in srgb, red 50%, blue)) {
+  .receivify-d-split { --rd-muted: var(--receivify-muted, color-mix(in srgb, currentColor 68%, transparent)); }
+}

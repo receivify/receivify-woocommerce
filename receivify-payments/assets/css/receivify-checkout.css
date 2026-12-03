@@ -1,0 +1,221 @@
+/*
+ * Receivify on-site checkout. Restyle it without touching this file:
+ *
+ *   .receivify-checkout {
+ *     --receivify-accent: #0a7cff;
+ *     --receivify-radius: 4px;
+ *   }
+ *
+ * in your theme's stylesheet (or Appearance -> Customize -> Additional CSS).
+ * For layout changes, override the templates in yourtheme/woocommerce/receivify/.
+ */
+.receivify-checkout {
+  --receivify-accent: #111827;
+  --receivify-accent-text: #ffffff;
+  --receivify-bg: transparent;
+  --receivify-surface: rgb(128 128 128 / 0.08);
+  --receivify-text: inherit;
+  --receivify-muted: rgb(115 115 115);
+  --receivify-border: rgb(128 128 128 / 0.28);
+  --receivify-radius: 10px;
+  --receivify-font: inherit;
+  --receivify-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  --receivify-success: #15803d;
+  --receivify-warning: #b45309;
+  --receivify-warning-bg: #fffbeb;
+
+  background: var(--receivify-bg);
+  color: var(--receivify-text);
+  font-family: var(--receivify-font);
+  border: 1px solid var(--receivify-border);
+  border-radius: var(--receivify-radius);
+  padding: 20px;
+  margin: 1.5em 0;
+}
+.receivify-checkout__head { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+.receivify-checkout__title { font-size: 1.15em; margin: 0 0 .5em; }
+.receivify-checkout__timer {
+  font-family: var(--receivify-mono); font-variant-numeric: tabular-nums;
+  border: 1px solid var(--receivify-border); border-radius: 999px; padding: 2px 10px; color: var(--receivify-muted);
+}
+.receivify-checkout__timer.is-urgent { color: var(--receivify-warning); border-color: currentColor; }
+.receivify-checkout__warning {
+  background: var(--receivify-warning-bg); color: var(--receivify-warning);
+  border-radius: calc(var(--receivify-radius) - 4px); padding: 8px 12px; font-size: .9em;
+}
+.receivify-checkout__grid { display: grid; grid-template-columns: 220px minmax(0, 1fr); gap: 20px; align-items: start; margin-top: 12px; }
+@media (max-width: 600px) { .receivify-checkout__grid { grid-template-columns: 1fr; } .receivify-checkout__qr { order: 2; } }
+.receivify-checkout__qr img { display: block; width: 100%; max-width: 220px; height: auto; background: #fff; border-radius: calc(var(--receivify-radius) - 4px); }
+.receivify-checkout__label { display: block; font-size: .8em; text-transform: uppercase; letter-spacing: .06em; color: var(--receivify-muted); margin: 10px 0 4px; }
+.receivify-checkout__field {
+  display: flex; align-items: center; gap: 8px;
+  background: var(--receivify-surface); border: 1px solid var(--receivify-border);
+  border-radius: calc(var(--receivify-radius) - 4px); padding: 8px 10px;
+}
+.receivify-checkout__value { flex: 1; min-width: 0; font-family: var(--receivify-mono); background: none; padding: 0; word-break: break-all; }
+.receivify-checkout__unit { font-family: var(--receivify-mono); color: var(--receivify-muted); }
+.receivify-checkout__copy {
+  flex: none; cursor: pointer; border: 0; border-radius: calc(var(--receivify-radius) - 4px);
+  background: var(--receivify-accent); color: var(--receivify-accent-text); padding: 4px 10px; font-size: .85em;
+}
+.receivify-checkout__hint { font-size: .85em; color: var(--receivify-muted); margin: 4px 0 0; }
+.receivify-checkout__wallet, .receivify-checkout__wallet-pay { margin-top: 12px; display: inline-block; }
+.receivify-checkout__wallet-pay { margin-inline-end: 8px; }
+.receivify-checkout [hidden] { display: none !important; }
+.receivify-checkout__status { display: flex; align-items: center; gap: 8px; margin-top: 16px; padding-top: 12px; border-top: 1px solid var(--receivify-border); }
+.receivify-checkout__dot { width: 10px; height: 10px; border-radius: 50%; background: var(--receivify-muted); animation: receivify-pulse 1.6s ease-in-out infinite; }
+.receivify-checkout[data-status="confirming"] .receivify-checkout__dot,
+.receivify-checkout[data-status="paid"] .receivify-checkout__dot { background: var(--receivify-success); }
+.receivify-checkout[data-status="partial"] .receivify-checkout__dot { background: var(--receivify-warning); }
+.receivify-checkout__confirmations { color: var(--receivify-muted); font-size: .9em; }
+.receivify-checkout__change { margin: 12px 0 0; font-size: .9em; }
+
+/*
+ * COIN PICKER (checkout payment box, block checkout and order-pay page).
+ * Radio cards: logo + symbol + network, with the network as a small badge on
+ * the logo. Every value comes from a variable with a fallback, because on the
+ * checkout page the picker is NOT inside .receivify-checkout:
+ *
+ *   .receivify-coins {
+ *     --receivify-coin-columns: 2;        (cards per row; auto-fills by default)
+ *     --receivify-accent: #0a7cff;        (selected border + focus ring)
+ *     --receivify-coin-bg: #fff;
+ *     --receivify-coin-selected-bg: #f0f6ff;
+ *   }
+ */
+.receivify-coins {
+  border: 0; padding: 0; margin: 12px 0 4px; min-width: 0;
+  font-family: var(--receivify-font, inherit); color: var(--receivify-text, inherit);
+}
+.receivify-coins__legend { font-weight: 600; font-size: .95em; padding: 0; margin: 0 0 8px; }
+.receivify-coins__grid {
+  display: grid; gap: var(--receivify-coin-gap, 8px);
+  grid-template-columns: repeat(var(--receivify-coin-columns, auto-fill), minmax(var(--receivify-coin-min, 148px), 1fr));
+}
+.receivify-coin {
+  position: relative; display: flex; align-items: center; gap: 10px; margin: 0; cursor: pointer;
+  min-height: 52px; padding: 9px 12px; line-height: 1.2;
+  background: var(--receivify-coin-bg, #fff);
+  border: 1px solid var(--receivify-border, #e5e7eb); border-radius: var(--receivify-radius, 10px);
+  transition: border-color .15s, box-shadow .15s, background-color .15s;
+}
+.receivify-coin:hover { border-color: var(--receivify-muted, #6b7280); }
+/* The radio stays in the accessibility tree and keyboard order; only its dot is hidden. */
+.receivify-coin__input {
+  position: absolute; opacity: 0; width: 1px; height: 1px; margin: 0; pointer-events: none;
+}
+.receivify-coin:has(.receivify-coin__input:checked) {
+  border-color: var(--receivify-accent, #111827);
+  box-shadow: 0 0 0 1px var(--receivify-accent, #111827);
+  background: var(--receivify-coin-selected-bg, var(--receivify-coin-bg, #fff));
+}
+.receivify-coin:has(.receivify-coin__input:focus-visible) {
+  outline: 2px solid var(--receivify-accent, #111827); outline-offset: 2px;
+}
+.receivify-coin__icon { position: relative; flex: none; width: 32px; height: 32px; }
+.receivify-coin__logo { display: block; width: 32px; height: 32px; border-radius: 50%; }
+.receivify-coin__logo--text {
+  display: flex; align-items: center; justify-content: center; font-weight: 700;
+  background: var(--receivify-surface, #f6f7f9); color: var(--receivify-muted, #6b7280);
+}
+.receivify-coin__badge {
+  position: absolute; right: -4px; bottom: -4px; width: 16px; height: 16px; border-radius: 50%;
+  background: #fff; box-shadow: 0 0 0 2px var(--receivify-coin-bg, #fff);
+}
+.receivify-coin__text { display: flex; flex-direction: column; min-width: 0; }
+.receivify-coin__symbol { font-weight: 600; }
+.receivify-coin__network {
+  font-size: .8em; color: var(--receivify-muted, #6b7280);
+  min-width: 0; overflow-wrap: anywhere; /* wrap a long network name ("Ethereum (ERC-20)") instead of cutting it off */
+}
+@media (max-width: 420px) { .receivify-coins__grid { grid-template-columns: 1fr 1fr; } }
+@media (prefers-reduced-motion: reduce) { .receivify-coin { transition: none; } }
+@keyframes receivify-pulse { 50% { opacity: .35; } }
+@media (prefers-reduced-motion: reduce) { .receivify-checkout__dot { animation: none; } }
+/*
+ * CATEGORIES, SEARCH AND LAYOUTS (plugin 1.4 / 1.3 family).
+ *   .receivify-coins__search        the filter box (shown above 8 coins)
+ *   .receivify-coins__group         one category: a title + its own grid
+ *   .receivify-coins--list          one card per row, name and network inline
+ *   .receivify-coins--compact       a <select> instead of cards
+ *   .receivify-coins--no-logos      hide the coin logos
+ *   .receivify-coins--no-badges     hide the network badges
+ *   .receivify-coins--names         show the coin's full name under the symbol
+ */
+.receivify-coins__search {
+  display: block; width: 100%; box-sizing: border-box; margin: 0 0 10px; padding: 8px 10px;
+  font: inherit; color: inherit; background: var(--receivify-coin-bg, #fff);
+  border: 1px solid var(--receivify-border, #e5e7eb); border-radius: var(--receivify-radius, 10px);
+}
+.receivify-coins__search:focus-visible { outline: 2px solid var(--receivify-accent, #111827); outline-offset: 1px; }
+.receivify-coins__group { margin: 0 0 12px; }
+.receivify-coins__group:last-child { margin-bottom: 0; }
+.receivify-coins__group-title {
+  margin: 0 0 6px; font-size: .75em; font-weight: 600; letter-spacing: .06em; text-transform: uppercase;
+  color: var(--receivify-muted, #6b7280);
+}
+.receivify-coins__group[hidden], .receivify-coin[hidden], .receivify-coins__empty[hidden] { display: none !important; }
+.receivify-coins__empty { margin: 4px 0; font-size: .9em; color: var(--receivify-muted, #6b7280); }
+.receivify-coin__name { display: none; font-size: .8em; color: var(--receivify-muted, #6b7280); }
+.receivify-coins--names .receivify-coin__name { display: block; }
+.receivify-coins--list .receivify-coins__grid { grid-template-columns: 1fr; }
+.receivify-coins--list .receivify-coin { min-height: 44px; padding: 7px 12px; }
+.receivify-coins--list .receivify-coin__text { flex-direction: row; flex-wrap: wrap; align-items: baseline; gap: 2px 8px; }
+.receivify-coins--no-logos .receivify-coin__icon { display: none; }
+.receivify-coins--no-badges .receivify-coin__badge { display: none; }
+.receivify-coins__select {
+  display: block; width: 100%; box-sizing: border-box; padding: 8px 10px; font: inherit; color: inherit;
+  background: var(--receivify-coin-bg, #fff);
+  border: 1px solid var(--receivify-border, #e5e7eb); border-radius: var(--receivify-radius, 10px);
+}
+@media (max-width: 420px) { .receivify-coins--list .receivify-coins__grid { grid-template-columns: 1fr; } }
+
+/*
+ * 1.4 APPEARANCE. The plugin wraps everything it renders in .receivify-scope;
+ * the merchant's colours arrive as variables on it (printed inline after this
+ * file), and "Custom CSS" is prefixed with it.
+ */
+.receivify-checkout, .receivify-coins { font-size: calc(1em * var(--receivify-font-scale, 1)); }
+.receivify-checkout--no-qr .receivify-checkout__grid { grid-template-columns: minmax(0, 1fr); }
+.receivify-checkout__explorer { display: inline-block; margin: 12px 0 0 12px; font-size: .9em; }
+.receivify-checkout__hint p { margin: 0 0 .4em; }
+.receivify-thankyou { margin: 1em 0; padding: 12px 16px; border: 1px solid var(--receivify-border, #e5e7eb); border-radius: var(--receivify-radius, 10px); background: var(--receivify-bg, transparent); color: var(--receivify-text, inherit); }
+
+/* Theme: dark, or auto (follows the visitor's system setting). */
+.receivify-theme-dark, .receivify-theme-dark .receivify-checkout {
+  --receivify-accent: #f9fafb; --receivify-accent-text: #111827;
+  --receivify-bg: #0b0f19; --receivify-surface: #1f2937; --receivify-text: #f9fafb;
+  --receivify-muted: #9ca3af; --receivify-border: #374151;
+  --receivify-coin-bg: #111827; --receivify-coin-selected-bg: #1f2937;
+  --receivify-warning: #fbbf24; --receivify-warning-bg: #422006; --receivify-success: #4ade80;
+}
+@media (prefers-color-scheme: dark) {
+  .receivify-theme-auto, .receivify-theme-auto .receivify-checkout {
+    --receivify-accent: #f9fafb; --receivify-accent-text: #111827;
+    --receivify-bg: #0b0f19; --receivify-surface: #1f2937; --receivify-text: #f9fafb;
+    --receivify-muted: #9ca3af; --receivify-border: #374151;
+    --receivify-coin-bg: #111827; --receivify-coin-selected-bg: #1f2937;
+    --receivify-warning: #fbbf24; --receivify-warning-bg: #422006; --receivify-success: #4ade80;
+  }
+}
+.receivify-theme-dark .receivify-coins, .receivify-theme-dark .receivify-coins__search, .receivify-theme-dark .receivify-coins__select { color: var(--receivify-text); }
+@media (prefers-color-scheme: dark) {
+  .receivify-theme-auto .receivify-coins, .receivify-theme-auto .receivify-coins__search, .receivify-theme-auto .receivify-coins__select { color: var(--receivify-text); }
+}
+
+/* QR fallback (every design): the image could not load, so the note asks the customer to copy the address. */
+.receivify-checkout__qr[data-qr-failed] img { display: none; }
+.receivify-checkout .receivify-qr-note { margin: 0; padding: 8px 0; font-size: .85em; }
+
+/* ORDER-PAY LAYOUT GUARD. WooCommerce's own block-theme stylesheet
+   (assets/css/twenty-twenty-three.css) sets `.woocommerce-page.woocommerce-order-pay
+   { display: table }` on <body>. A table shrinks to its content, so with our
+   compact payment block the WHOLE page (theme header included) collapsed to a
+   ~380px column. Only when our block is on the page: give the body its normal
+   block flow back, and — for browsers without :has() — make our block at least
+   a sensible width so the shrink-to-fit body can't collapse around it. */
+body.woocommerce-order-pay:has(.receivify-scope) { display: block; }
+.woocommerce-order-pay .receivify-scope {
+  width: 100%;
+  min-width: min(640px, calc(100vw - 32px));
+}

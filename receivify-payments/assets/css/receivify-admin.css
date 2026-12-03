@@ -1,0 +1,135 @@
+/* Receivify gateway settings screen (WooCommerce → Settings → Payments → Receivify). */
+
+.receivify-admin-coins { max-width: 980px; }
+.receivify-admin-coins fieldset { border: 0; margin: 0; padding: 0; }
+.receivify-admin-coins__bar { display: flex; align-items: center; gap: 12px; margin: 0 0 10px; }
+.receivify-admin-coins__search { min-width: 260px; }
+.receivify-admin-coins__count { color: #646970; }
+.receivify-admin-coins__group { margin: 0 0 14px; }
+.receivify-admin-coins__group[hidden], .receivify-admin-coins label[hidden],
+.form-table td .receivify-admin-coins fieldset label[hidden] { display: none; }
+.receivify-admin-coins__head { display: flex; align-items: baseline; gap: 6px; margin: 0 0 6px; }
+.receivify-admin-coins__head h4 { margin: 0 8px 0 0; font-size: 13px; }
+.receivify-admin-coins__grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 6px; }
+/* The second selector out-ranks WordPress core's `.form-table td fieldset label`
+   (display: inline-block; margin … !important), which otherwise wins inside the
+   WooCommerce settings table and stacks checkbox, icon and name vertically. */
+.receivify-admin-coins label,
+.form-table td .receivify-admin-coins fieldset label { display: flex; align-items: center; gap: 8px; margin: 0 !important; padding: 6px 8px; border: 1px solid #dcdcde; border-radius: 6px; background: #fff; cursor: pointer; line-height: 1.35; }
+.receivify-admin-coins label:has(input:checked) { border-color: #2271b1; box-shadow: 0 0 0 1px #2271b1; }
+.receivify-admin-coins .rcv-ic { position: relative; flex: none; width: 24px; height: 24px; }
+.receivify-admin-coins .rcv-ic img { width: 24px; height: 24px; border-radius: 50%; display: block; }
+.receivify-admin-coins .rcv-ic img.rcv-b { position: absolute; right: -3px; bottom: -3px; width: 12px; height: 12px; background: #fff; box-shadow: 0 0 0 1.5px #fff; }
+.receivify-admin-coins small { display: block; color: #646970; }
+
+.receivify-tools__result { margin: 8px 0 0; }
+.receivify-tools__result li { margin: 2px 0; padding-inline-start: 20px; position: relative; }
+.receivify-tools__result li::before { position: absolute; inset-inline-start: 0; font-weight: 700; }
+.receivify-tools__result .is-ok::before { content: "\2713"; color: #008a20; }
+.receivify-tools__result .is-error::before { content: "\2717"; color: #d63638; }
+.receivify-tools__result .is-warn::before { content: "!"; color: #dba617; }
+.receivify-tools__result .is-info::before { content: "i"; color: #2271b1; }
+
+.receivify-admin-coins__nopayout { display: block; font-style: normal; font-size: 11px; color: #b32d2e; }
+
+/* Payment page design cards (setting "Payment page design"). */
+.receivify-admin-designs { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 12px; max-width: 980px; border: 0; margin: 0; padding: 0; }
+.receivify-admin-design { display: flex; flex-direction: column; gap: 6px; }
+.receivify-admin-design label { display: flex; flex-direction: column; gap: 4px; padding: 8px; border: 1px solid #dcdcde; border-radius: 8px; background: #fff; cursor: pointer; }
+.receivify-admin-design label:has(input:checked) { border-color: #2271b1; box-shadow: 0 0 0 1px #2271b1; }
+.receivify-admin-design label:has(input:focus-visible) { outline: 2px solid #2271b1; outline-offset: 2px; }
+.receivify-admin-design input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+.receivify-admin-design img { display: block; width: 100%; height: auto; border-radius: 4px; border: 1px solid #f0f0f1; background: #fafafa; }
+.receivify-admin-design span { color: #646970; font-size: 12px; line-height: 1.4; }
+.receivify-admin-design a { font-size: 12px; }
+
+/* Payout addresses (read-only). */
+.receivify-payouts__table { max-width: 980px; margin-bottom: 8px; }
+.receivify-payouts__table code { font-size: 12px; }
+.receivify-payouts__status.is-missing { color: #b32d2e; }
+.receivify-payouts__status.is-pending_change { color: #996800; }
+.receivify-payouts__error { color: #b32d2e; }
+
+/* ---- Tabs (one form; the panels are hidden with [hidden], so they still submit). Logical properties for RTL. ---- */
+.receivify-settings { max-width: 1100px; }
+/* REAL TABS. WooCommerce's settings screen flattens WordPress's .nav-tab into
+   plain text links, so the bar read as links over one long page. These rules
+   are scoped (and doubled up in specificity) so WooCommerce can't restyle them:
+   a boxed, sticky tab strip; the active tab joins the panel below it. */
+.woocommerce .receivify-tabs.nav-tab-wrapper,
+.receivify-settings .receivify-tabs.nav-tab-wrapper {
+  display: flex; flex-wrap: wrap; gap: 4px; margin: 16px 0 0; padding: 6px 6px 0;
+  border: 1px solid #c3c4c7; border-bottom: 0; border-radius: 8px 8px 0 0;
+  background: #f6f7f7; position: sticky; top: 32px; z-index: 20;
+}
+.woocommerce .receivify-tabs .nav-tab,
+.receivify-settings .receivify-tabs .nav-tab {
+  display: inline-flex; align-items: center; gap: 6px; float: none; margin: 0;
+  padding: 9px 16px; border: 1px solid transparent; border-bottom: 0;
+  border-radius: 6px 6px 0 0; background: transparent; color: #50575e;
+  font-size: 14px; font-weight: 500; line-height: 1.3; text-decoration: none;
+}
+.woocommerce .receivify-tabs .nav-tab:hover,
+.receivify-settings .receivify-tabs .nav-tab:hover { background: #fff; color: #1d2327; }
+.woocommerce .receivify-tabs .nav-tab.nav-tab-active,
+.woocommerce .receivify-tabs .nav-tab[aria-selected="true"],
+.receivify-settings .receivify-tabs .nav-tab[aria-selected="true"] {
+  background: #fff; color: #1d2327; border-color: #c3c4c7; font-weight: 600;
+  box-shadow: inset 0 3px 0 #2271b1; margin-bottom: -1px; padding-bottom: 10px;
+}
+.receivify-settings.is-tabbed .receivify-panel:not([hidden]) {
+  border: 1px solid #c3c4c7; border-radius: 0 0 8px 8px; background: #fff;
+  padding: 8px 20px 20px; margin-top: 0;
+}
+@media (max-width: 782px) {
+  .woocommerce .receivify-tabs.nav-tab-wrapper { top: 46px; overflow-x: auto; flex-wrap: nowrap; }
+  .woocommerce .receivify-tabs .nav-tab { white-space: nowrap; padding: 8px 12px; }
+}
+.receivify-tabs .nav-tab:focus-visible { outline: 2px solid #2271b1; outline-offset: -2px; box-shadow: none; }
+.receivify-tab-badge { display: inline-block; padding: 0 7px; border-radius: 9px; background: #d63638; color: #fff; font-size: 11px; font-weight: 600; line-height: 18px; }
+.receivify-panel { padding-block-start: 4px; }
+.receivify-settings:not(.is-tabbed) .receivify-panel { border-block-start: 1px solid #c3c4c7; margin-block-start: 24px; }
+.receivify-panel[hidden] { display: none; }
+.receivify-summary { margin: 16px 0 4px; padding: 10px 14px; background: #fff; border: 1px solid #c3c4c7; border-inline-start: 4px solid #2271b1; max-width: 980px; }
+.receivify-panel h3.wc-settings-sub-title { margin-block-start: 28px; }
+.receivify-more { margin-block: 24px 8px; }
+.receivify-more > summary { cursor: pointer; font-weight: 600; font-size: 14px; padding-block: 6px; color: #2271b1; }
+.receivify-more > summary:focus-visible { outline: 2px solid #2271b1; outline-offset: 2px; }
+.receivify-settings tr[hidden] { display: none; }
+.receivify-has-error th, .receivify-has-error td { background: #fcf0f1; }
+.receivify-has-error th { box-shadow: inset 4px 0 0 #d63638; }
+[dir="rtl"] .receivify-has-error th { box-shadow: inset -4px 0 0 #d63638; }
+.receivify-suffix { margin-inline-start: 6px; color: #50575e; }
+
+/* Radio cards (choices of 2–5). */
+.receivify-choice { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 8px; max-width: 760px; border: 0; margin: 0; padding: 0; }
+.receivify-choice__card { position: relative; display: grid; grid-template-columns: auto 1fr; column-gap: 8px; align-items: start; padding: 10px 12px; border: 1px solid #c3c4c7; border-radius: 6px; background: #fff; cursor: pointer; }
+.receivify-choice__card input { position: absolute; opacity: 0; inline-size: 1px; block-size: 1px; }
+.receivify-choice__card .dashicons { grid-row: span 2; color: #50575e; }
+.receivify-choice__card strong { line-height: 20px; }
+.receivify-choice__hint { grid-column: 2; color: #50575e; font-size: 12px; line-height: 1.4; }
+.receivify-choice__card:has(input:checked) { border-color: #2271b1; box-shadow: 0 0 0 1px #2271b1; }
+.receivify-choice__card:has(input:checked) .dashicons { color: #2271b1; }
+.receivify-choice__card:has(input:focus-visible) { outline: 2px solid #2271b1; outline-offset: 2px; }
+
+/* On/off switches (checkboxes with role="switch"). */
+.receivify-settings input.receivify-toggle[type="checkbox"] { appearance: none; -webkit-appearance: none; position: relative; inline-size: 36px; block-size: 20px; margin-block: 0; margin-inline: 0 8px; border: 1px solid #8c8f94; border-radius: 10px; background: #dcdcde; vertical-align: middle; cursor: pointer; transition: background-color .15s; }
+.receivify-settings input.receivify-toggle[type="checkbox"]::before { content: ""; position: absolute; inset-block-start: 2px; inset-inline-start: 2px; inline-size: 14px; block-size: 14px; margin: 0; border-radius: 50%; background: #fff; box-shadow: 0 1px 2px rgba(0,0,0,.3); transition: inset-inline-start .15s; }
+.receivify-settings input.receivify-toggle[type="checkbox"]:checked { background: #2271b1; border-color: #2271b1; }
+.receivify-settings input.receivify-toggle[type="checkbox"]:checked::before { content: ""; inset-inline-start: 18px; }
+.receivify-settings input.receivify-toggle[type="checkbox"]:focus-visible { outline: 2px solid #2271b1; outline-offset: 2px; box-shadow: none; }
+@media (prefers-reduced-motion: reduce) { .receivify-settings input.receivify-toggle[type="checkbox"], .receivify-settings input.receivify-toggle[type="checkbox"]::before { transition: none; } }
+
+/* "Your Receivify account" (Connection tab). */
+.receivify-account { max-width: 980px; }
+.receivify-account__plan { margin-block-start: 0; }
+.receivify-account__bar { inline-size: 280px; max-inline-size: 100%; block-size: 10px; margin-block-start: 6px; }
+.receivify-account__features { margin-block: 8px; }
+.receivify-account__features td { vertical-align: middle; }
+.receivify-account__features progress { inline-size: 120px; vertical-align: middle; }
+.receivify-account__state { white-space: nowrap; }
+.receivify-account__state.is-off { color: #50575e; }
+.receivify-account__rows { margin: 8px 0; }
+.receivify-account__rows li { margin: 4px 0; }
+.receivify-account__rows .is-warn strong { color: #996800; }
+.receivify-account__rows .is-error strong { color: #b32d2e; }

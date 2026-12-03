@@ -1,0 +1,77 @@
+/*
+ * Receivify on-site checkout: the "Live status" extras (plugin 1.6.0) —
+ * transaction id, confirmations progress bar, and the paid celebration.
+ *
+ * The elements are created by receivify-checkout.js inside the payment page's
+ * root, so they work in Original and in every design. Colours come from the
+ * design's own tokens (--rd-*) when present, else the --receivify-* appearance
+ * variables, else neutral defaults; dark mode follows automatically.
+ */
+.receivify-live {
+  --rl-accent: var(--rd-accent, var(--receivify-accent, #111827));
+  --rl-accent-fg: var(--rd-accent-fg, var(--receivify-accent-text, #ffffff));
+  --rl-muted: var(--rd-muted, var(--receivify-muted, rgb(115 115 115)));
+  --rl-border: var(--rd-border, var(--receivify-border, rgb(128 128 128 / 0.28)));
+  --rl-surface: var(--rd-muted-bg, var(--receivify-surface, rgb(128 128 128 / 0.08)));
+  --rl-success: var(--rd-success, var(--receivify-success, #15803d));
+  --rl-radius: var(--receivify-radius, 10px);
+  --rl-mono: var(--receivify-mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace);
+  display: block;
+  inline-size: 100%;
+  box-sizing: border-box;
+  margin-block: 10px 4px;
+  font-size: 0.92em;
+  text-align: start;
+}
+.receivify-live[hidden], .receivify-live [hidden] { display: none !important; }
+.receivify-live__progress { margin-block-end: 8px; }
+.receivify-live__label { color: var(--rl-muted); margin-block-end: 4px; font-variant-numeric: tabular-nums; }
+.receivify-live__track {
+  position: relative; overflow: hidden; block-size: 6px;
+  border-radius: 999px; background: var(--rl-surface); border: 1px solid var(--rl-border);
+}
+.receivify-live__fill {
+  block-size: 100%; inline-size: 0; background: var(--rl-accent); border-radius: inherit;
+  transition: inline-size 0.6s ease;
+}
+.receivify-live__progress[data-indeterminate] .receivify-live__fill {
+  position: absolute; inset-block: 0; inset-inline-start: 0; inline-size: 35%;
+  animation: receivify-live-slide 1.4s ease-in-out infinite;
+}
+@keyframes receivify-live-slide {
+  0% { transform: translateX(-100%); }
+  100% { transform: translateX(300%); }
+}
+.receivify-live__txs { display: grid; gap: 6px; }
+.receivify-live__tx { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; }
+.receivify-live__txlabel { color: var(--rl-muted); }
+.receivify-live__txid {
+  font-family: var(--rl-mono); font-size: 0.95em; padding: 2px 6px;
+  background: var(--rl-surface); border-radius: calc(var(--rl-radius) / 2); word-break: break-all;
+}
+.receivify-live__copy {
+  font: inherit; font-size: 0.9em; line-height: 1.2; cursor: pointer; padding: 3px 10px;
+  color: inherit; background: transparent; border: 1px solid var(--rl-border); border-radius: 999px;
+}
+.receivify-live__copy[data-copied] { border-color: var(--rl-success); color: var(--rl-success); }
+.receivify-live__explorer { color: var(--rl-accent); text-decoration: underline; text-underline-offset: 2px; }
+
+/* the celebration (fixed, never blocks clicks) */
+.receivify-live-confetti { position: fixed; inset: 0; inline-size: 100vw; block-size: 100vh; pointer-events: none; z-index: 99999; }
+.receivify-live-check {
+  position: fixed; inset-block-start: 50%; inset-inline-start: 50%; transform: translate(-50%, -50%);
+  z-index: 99999; pointer-events: none; padding: 18px; border-radius: 999px;
+  background: #ffffff; box-shadow: 0 10px 40px rgb(0 0 0 / 0.18);
+  animation: receivify-live-fade 2.2s ease forwards;
+}
+.receivify-live-check svg { display: block; }
+.receivify-live-check circle { stroke: var(--rd-success, var(--receivify-success, #15803d)); stroke-width: 3; stroke-dasharray: 151; stroke-dashoffset: 151; animation: receivify-live-draw 0.6s ease forwards; }
+.receivify-live-check path { stroke: var(--rd-success, var(--receivify-success, #15803d)); stroke-width: 4; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 40; stroke-dashoffset: 40; animation: receivify-live-draw 0.4s 0.45s ease forwards; }
+@keyframes receivify-live-draw { to { stroke-dashoffset: 0; } }
+@keyframes receivify-live-fade { 0%, 80% { opacity: 1; } 100% { opacity: 0; } }
+
+@media (prefers-reduced-motion: reduce) {
+  .receivify-live__fill { transition: none; }
+  .receivify-live__progress[data-indeterminate] .receivify-live__fill { animation: none; inline-size: 100%; opacity: 0.45; }
+  .receivify-live-check, .receivify-live-check circle, .receivify-live-check path { animation: none; stroke-dashoffset: 0; opacity: 1; }
+}
