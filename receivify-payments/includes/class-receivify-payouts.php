@@ -34,7 +34,7 @@ final class Receivify_Payouts {
     private static function credentials() {
         $s = get_option(Receivify_Settings::OPTION, array());
         $s = is_array($s) ? $s : array();
-        $url = isset($s['api_url']) && $s['api_url'] !== '' ? rtrim((string) $s['api_url'], '/') : 'https://receivify.io';
+        $url = Receivify_Api::safe_base_url(isset($s['api_url']) ? (string) $s['api_url'] : '');
         $key = isset($s['api_key']) ? (string) $s['api_key'] : '';
         return array($url, $key);
     }

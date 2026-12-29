@@ -1,0 +1,1866 @@
+# Receivify Payments translation (ko_KR). Distributed under the GPLv2 or later license, like the plugin.
+msgid ""
+msgstr "Project-Id-Version: Receivify Payments 1.7.0\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nLanguage: ko_KR\nPlural-Forms: nplurals=1; plural=(0);\nX-Domain: receivify-payments\n"
+
+msgid "Payment emails to your customers"
+msgstr "고객에게 보내는 결제 이메일"
+
+msgid "Your branding instead of Receivify's"
+msgstr "Receivify 대신 내 브랜드 사용"
+
+msgid "Emails from your own domain"
+msgstr "내 도메인으로 보내는 이메일"
+
+#. translators: %s: fee, e.g. "1%"
+msgid "%s fee"
+msgstr "수수료 %s"
+
+#. translators: 1: amount in dollars, 2: lower fee, e.g. "0.65%"
+msgid "%1$s more this month for %2$s."
+msgstr "이번 달 %2$s로 %1$s 더 받을 수 있습니다."
+
+msgid "Progress to the next fee level"
+msgstr "다음 수수료 단계까지의 진행률"
+
+#. translators: %s: number of credits
+msgid "Credits left: %s"
+msgstr "남은 크레딧: %s"
+
+msgid "Unlocked"
+msgstr "잠금 해제됨"
+
+msgid "Locked"
+msgstr "잠김"
+
+msgid "Progress"
+msgstr "진행률"
+
+msgid "Settings"
+msgstr "설정"
+
+msgid "How to unlock"
+msgstr "잠금 해제 방법"
+
+#. translators: 1: number of networks ready, 2: number of networks without an address
+msgid "%1$d networks ready, %2$d without an address"
+msgstr "준비된 네트워크 %1$d개, 주소 없는 네트워크 %2$d개"
+
+#. translators: %d: number of held payments
+msgid "%d payment is held until you confirm a payout address."
+msgid_plural "%d payments are held until you confirm a payout address."
+msgstr[0] "결제 %d건이 출금 주소 확인을 기다리며 보류 중입니다."
+
+msgid "Payouts"
+msgstr "출금"
+
+#. translators: %s: date and time
+msgid "Last update sent %s"
+msgstr "마지막 업데이트 전송: %s"
+
+#. translators: %s: date and time
+msgid "No update sent yet"
+msgstr "아직 전송된 업데이트가 없습니다"
+
+#. translators: %d: failed deliveries in the last 24 hours
+msgid "Failing: %d failed in the last 24 hours. Check the webhook secret on this page and the webhook address in your dashboard."
+msgstr "실패: 최근 24시간 동안 %d건이 실패했습니다. 이 페이지의 웹훅 시크릿과 대시보드의 웹훅 주소를 확인하세요."
+
+msgid "Payment updates"
+msgstr "결제 업데이트"
+
+#. translators: 1: number of payments, 2: volume in dollars
+msgid "%1$s payments, %2$s in the last 30 days"
+msgstr "결제 %1$s건, 최근 30일간 %2$s"
+
+#. translators: %s: date and time
+msgid "Last payment %s"
+msgstr "마지막 결제 %s"
+
+msgid "Activity"
+msgstr "활동"
+
+msgid "Open"
+msgstr "열기"
+
+msgid "Dashboard"
+msgstr "대시보드"
+
+msgid "Payout addresses"
+msgstr "출금 주소"
+
+msgid "Plan and billing"
+msgstr "요금제 및 청구"
+
+msgid "Webhooks"
+msgstr "웹훅"
+
+msgid "Customer emails"
+msgstr "고객 이메일"
+
+msgid "Refresh"
+msgstr "새로고침"
+
+#. translators: %d: number of coins selected
+msgid "%d selected"
+msgstr "%d개 선택됨"
+
+msgid "Testing…"
+msgstr "테스트 중…"
+
+msgid "Sending…"
+msgstr "전송 중…"
+
+msgid "Importing…"
+msgstr "가져오는 중…"
+
+msgid "Request failed. Check your connection and try again."
+msgstr "요청에 실패했습니다. 연결 상태를 확인한 후 다시 시도하세요."
+
+msgid "Replace the current non-secret settings with the imported ones?"
+msgstr "현재 비밀이 아닌 설정을 가져온 설정으로 바꾸시겠습니까?"
+
+msgid "Sections"
+msgstr "섹션"
+
+msgid "No coin matches."
+msgstr "일치하는 코인이 없습니다."
+
+msgid "Refreshing…"
+msgstr "새로고침 중…"
+
+msgid "Connecting…"
+msgstr "연결 중…"
+
+msgid "Your session expired. Reload the page and try again."
+msgstr "세션이 만료되었습니다. 페이지를 다시 불러온 후 다시 시도하세요."
+
+msgid "You are not allowed to do this."
+msgstr "이 작업을 수행할 권한이 없습니다."
+
+msgid "Save an API key first."
+msgstr "먼저 API 키를 저장하세요."
+
+msgid "The API key does not look like rcv_live_… — check it was pasted whole."
+msgstr "API 키가 rcv_live_… 형식이 아닙니다. 전체를 붙여넣었는지 확인하세요."
+
+#. translators: %s: error message from Receivify
+msgid "Account: %s"
+msgstr "계정: %s"
+
+#. translators: 1: account email, 2: currency code, 3: fee percentage
+msgid "Connected to %1$s (display currency %2$s, fee %3$s)."
+msgstr "%1$s에 연결되었습니다 (표시 통화 %2$s, 수수료 %3$s)."
+
+msgid "Could not read the live coin list (GET /api/v1/assets)."
+msgstr "실시간 코인 목록을 읽을 수 없습니다 (GET /api/v1/assets)."
+
+#. translators: 1: number of coins, 2: comma-separated coin names
+msgid "%1$d accepted coin(s) can settle now: %2$s"
+msgstr "지금 정산 가능한 허용 코인 %1$d개: %2$s"
+
+#. translators: %s: comma-separated coin names
+msgid "Hidden from customers (your account cannot settle them right now): %s"
+msgstr "고객에게 숨김 (현재 계정에서 정산할 수 없음): %s"
+
+msgid "No webhook secret saved: orders will never be marked paid."
+msgstr "저장된 웹훅 시크릿이 없습니다. 주문이 결제 완료로 표시되지 않습니다."
+
+msgid "The webhook secret does not look like whsec_… (32 characters after the prefix)."
+msgstr "웹훅 시크릿이 whsec_… 형식이 아닙니다 (접두사 뒤 32자)."
+
+msgid "Webhook secret format looks right."
+msgstr "웹훅 시크릿 형식이 올바른 것 같습니다."
+
+msgid "The previous webhook secret does not look like whsec_…."
+msgstr "이전 웹훅 시크릿이 whsec_… 형식이 아닙니다."
+
+#. translators: %s: webhook URL
+msgid "Webhook URL to register in Receivify: %s"
+msgstr "Receivify에 등록할 웹훅 URL: %s"
+
+#. translators: %s: webhook URL
+msgid "Register %s as a webhook endpoint in Receivify first, then try again."
+msgstr "먼저 Receivify에 %s을(를) 웹훅 엔드포인트로 등록한 후 다시 시도하세요."
+
+#. translators: %d: HTTP status
+msgid "Delivered: your store answered HTTP %d."
+msgstr "전달됨: 스토어가 HTTP %d로 응답했습니다."
+
+msgid "Your store answered 401 (bad signature): the saved webhook secret does not match the account's, or the server clock is more than 5 minutes off."
+msgstr "스토어가 401(잘못된 서명)로 응답했습니다. 저장된 웹훅 시크릿이 계정의 시크릿과 다르거나 서버 시계가 5분 넘게 어긋나 있습니다."
+
+#. translators: %s: HTTP status or error
+msgid "Not delivered: %s."
+msgstr "전달되지 않음: %s."
+
+msgid "Receivify sent nothing."
+msgstr "Receivify가 아무것도 보내지 않았습니다."
+
+msgid "Enter the email address of your Receivify account."
+msgstr "Receivify 계정의 이메일 주소를 입력하세요."
+
+msgid "Connect needs an https Receivify address (More options → Receivify address)."
+msgstr "연결하려면 https Receivify 주소가 필요합니다 (추가 옵션 → Receivify 주소)."
+
+msgid "Unreadable response from Receivify."
+msgstr "Receivify의 응답을 읽을 수 없습니다."
+
+#. translators: %s: email address
+msgid "If %s has a Receivify account, a 6-digit code is on its way. Enter it below (it expires in 10 minutes)."
+msgstr "%s에 Receivify 계정이 있다면 6자리 코드가 발송됩니다. 아래에 입력하세요 (10분 후 만료)."
+
+msgid "That attempt expired. Click Connect again."
+msgstr "시도가 만료되었습니다. 연결을 다시 클릭하세요."
+
+msgid "Enter the 6-digit code from the email."
+msgstr "이메일로 받은 6자리 코드를 입력하세요."
+
+msgid "This account uses two-factor sign-in: also enter a code from your authenticator app."
+msgstr "이 계정은 2단계 인증을 사용합니다. 인증 앱의 코드도 함께 입력하세요."
+
+#. translators: %s: account email
+msgid "Connected to %s. The API key and webhook secret are saved. Reloading…"
+msgstr "%s에 연결되었습니다. API 키와 웹훅 시크릿이 저장되었습니다. 다시 불러오는 중…"
+
+msgid "Receivify is hidden at checkout."
+msgstr "Receivify가 결제 화면에 표시되지 않습니다."
+
+msgid "Customers cannot pay because none of your accepted coins has a payout address. To fix it: add a payout address for at least one coin in your Receivify dashboard (for safety it cannot be changed from the store), then click Refresh in Receivify settings → Connection → \"Where your money goes\"."
+msgstr "허용한 코인 중 출금 주소가 있는 코인이 없어 고객이 결제할 수 없습니다. 해결 방법: Receivify 대시보드에서 최소 한 개 코인의 출금 주소를 추가하세요 (안전을 위해 스토어에서는 변경할 수 없습니다). 그런 다음 Receivify 설정 → 연결 → \"자금이 들어오는 곳\"에서 새로고침을 클릭하세요."
+
+msgid "Open the Receivify dashboard"
+msgstr "Receivify 대시보드 열기"
+
+msgid "Open Receivify settings"
+msgstr "Receivify 설정 열기"
+
+msgid "The Receivify gateway is not loaded."
+msgstr "Receivify 게이트웨이가 로드되지 않았습니다."
+
+msgid "Sample product"
+msgstr "샘플 상품"
+
+msgid "Another sample"
+msgstr "또 다른 샘플"
+
+#. translators: %s: design name
+msgid "Preview: %s"
+msgstr "미리보기: %s"
+
+msgid "Preview controls"
+msgstr "미리보기 컨트롤"
+
+msgid "Preview (your theme's header and footer will surround this on the real page)"
+msgstr "미리보기 (실제 페이지에서는 테마의 헤더와 푸터가 이 화면을 둘러쌉니다)"
+
+msgid "Design"
+msgstr "디자인"
+
+msgid "State"
+msgstr "상태"
+
+msgid "Waiting"
+msgstr "대기 중"
+
+msgid "Wallet sent"
+msgstr "지갑에서 전송됨"
+
+msgid "Confirming"
+msgstr "확인 중"
+
+msgid "Paid"
+msgstr "결제 완료"
+
+msgid "Expired"
+msgstr "만료됨"
+
+msgid "Sample data only. Nothing is sent to Receivify; do not pay the sample address."
+msgstr "샘플 데이터일 뿐입니다. Receivify로는 아무것도 전송되지 않으니 샘플 주소로 결제하지 마세요."
+
+msgid "That is not valid JSON."
+msgstr "올바른 JSON이 아닙니다."
+
+#. translators: %d: number of settings
+msgid "%d settings imported. Reloading…"
+msgstr "설정 %d개를 가져왔습니다. 다시 불러오는 중…"
+
+msgid "Not reported by this Receivify version"
+msgstr "이 Receivify 버전에서는 보고되지 않음"
+
+msgid "Yes"
+msgstr "예"
+
+msgid "No"
+msgstr "아니요"
+
+msgid "Plugin version"
+msgstr "플러그인 버전"
+
+msgid "Settings version"
+msgstr "설정 버전"
+
+msgid "Enabled"
+msgstr "사용"
+
+msgid "API URL"
+msgstr "API URL"
+
+msgid "API key saved"
+msgstr "API 키 저장됨"
+
+msgid "Webhook secret"
+msgstr "웹훅 시크릿"
+
+msgid "Saved, format OK"
+msgstr "저장됨, 형식 정상"
+
+msgid "Saved, format WRONG"
+msgstr "저장됨, 형식 오류"
+
+msgid "Webhook URL"
+msgstr "웹훅 URL"
+
+msgid "Last webhook received"
+msgstr "마지막 웹훅 수신"
+
+msgid "Never"
+msgstr "없음"
+
+msgid "Last webhook result"
+msgstr "마지막 웹훅 결과"
+
+msgid "Checkout display"
+msgstr "결제 화면 표시"
+
+msgid "Payment page design"
+msgstr "결제 페이지 디자인"
+
+msgid "Return after payment"
+msgstr "결제 후 이동"
+
+msgid "Button only"
+msgstr "버튼만"
+
+msgid "Payout-ready coins"
+msgstr "출금 가능한 코인"
+
+msgid "Accepted coins"
+msgstr "허용한 코인"
+
+msgid "Sandbox (testnet coins)"
+msgstr "샌드박스 (테스트넷 코인)"
+
+msgid "Debug log"
+msgstr "디버그 로그"
+
+msgid "HPOS (custom order tables) in use"
+msgstr "HPOS(사용자 지정 주문 테이블) 사용 중"
+
+msgid "Store token"
+msgstr "스토어 토큰"
+
+msgid "Receivify"
+msgstr "Receivify"
+
+#. translators: %d: HTTP status code
+msgid "Receivify returned HTTP %d."
+msgstr "Receivify가 HTTP %d를 반환했습니다."
+
+msgid "Popular"
+msgstr "인기"
+
+msgid "Stablecoins"
+msgstr "스테이블코인"
+
+msgid "Bitcoin & payments coins"
+msgstr "비트코인 및 결제용 코인"
+
+msgid "Ethereum & L2 native"
+msgstr "이더리움 및 L2 네이티브"
+
+msgid "DeFi & other tokens"
+msgstr "DeFi 및 기타 토큰"
+
+msgid "Wrapped & bridged"
+msgstr "래핑 및 브리지 토큰"
+
+msgid "Meme"
+msgstr "밈"
+
+msgid "Testnet (sandbox)"
+msgstr "테스트넷 (샌드박스)"
+
+msgid "Original"
+msgstr "기본"
+
+msgid "The standard page: QR code next to the amount and address. Default."
+msgstr "표준 페이지: 금액과 주소 옆에 QR 코드가 표시됩니다. 기본값."
+
+msgid "Classic card"
+msgstr "클래식 카드"
+
+msgid "One centred box: QR code on top, amount and address below."
+msgstr "가운데 정렬된 하나의 상자: 위에 QR 코드, 아래에 금액과 주소가 표시됩니다."
+
+msgid "Split"
+msgstr "분할"
+
+msgid "Order summary on the left, payment on the right. Stacks on narrow screens."
+msgstr "왼쪽에 주문 요약, 오른쪽에 결제가 표시됩니다. 좁은 화면에서는 위아래로 쌓입니다."
+
+msgid "Receipt"
+msgstr "영수증"
+
+msgid "Looks like a paper receipt listing the order and the amount to pay."
+msgstr "주문 내역과 결제할 금액이 나열된 종이 영수증처럼 보입니다."
+
+msgid "Steps"
+msgstr "단계"
+
+msgid "Shows the payment as three steps: Send, Confirming, Paid."
+msgstr "결제를 전송, 확인 중, 결제 완료의 세 단계로 보여 줍니다."
+
+msgid "Compact"
+msgstr "컴팩트"
+
+msgid "Small and tidy, for narrow themes. The QR code opens when tapped."
+msgstr "작고 깔끔하여 폭이 좁은 테마에 적합합니다. QR 코드는 탭하면 열립니다."
+
+#. translators: 1: transaction id, 2: amount and coin, e.g. "25.123 USDC", 3: network, e.g. "Base"
+msgid "Receivify: payment transaction %1$s (%2$s on %3$s)."
+msgstr "Receivify: 결제 트랜잭션 %1$s (%3$s의 %2$s)."
+
+msgid "View on the block explorer"
+msgstr "블록 탐색기에서 보기"
+
+msgid "Receivify payment"
+msgstr "Receivify 결제"
+
+msgid "No payment recorded yet. Details appear here when Receivify reports the payment."
+msgstr "아직 기록된 결제가 없습니다. Receivify가 결제를 보고하면 세부 정보가 여기에 표시됩니다."
+
+msgid "Order total (locked)"
+msgstr "주문 합계 (고정)"
+
+#. translators: 1: amount and coin, e.g. "25.123 USDC", 2: network, e.g. "Base"
+msgid "Crypto amount"
+msgstr "암호화폐 금액"
+
+#. translators: 1: amount and coin, e.g. "25.123 USDC", 2: network, e.g. "Base"
+msgid "%1$s on %2$s"
+msgstr "%2$s의 %1$s"
+
+msgid "Received"
+msgstr "수신됨"
+
+msgid "Status"
+msgstr "상태"
+
+msgid "Paid at"
+msgstr "결제 시각"
+
+msgid "Transactions"
+msgstr "트랜잭션"
+
+msgid "Forwarded to the store"
+msgstr "스토어로 전달됨"
+
+msgid "Each order gets its own deposit address, so every payment can be matched to its order. Receivify then forwards the payment to the store's wallet automatically; the forward transaction is shown here once it is sent."
+msgstr "각 주문에는 고유한 입금 주소가 부여되므로 모든 결제를 주문과 대조할 수 있습니다. 그런 다음 Receivify가 결제 금액을 스토어의 지갑으로 자동 전달하며, 전달 트랜잭션은 전송되는 즉시 여기에 표시됩니다."
+
+msgid "Each order gets its own deposit address, so every payment is matched to its order. Receivify forwards it to your wallet automatically; the forward transaction appears here once it is sent."
+msgstr "각 주문에는 고유한 입금 주소가 부여되므로 모든 결제가 주문과 대조됩니다. Receivify가 결제 금액을 지갑으로 자동 전달하며, 전달 트랜잭션은 전송되는 즉시 여기에 표시됩니다."
+
+msgid "No transaction seen yet."
+msgstr "아직 확인된 트랜잭션이 없습니다."
+
+msgid "Copied"
+msgstr "복사됨"
+
+msgid "Copy"
+msgstr "복사"
+
+msgid "Awaiting payment"
+msgstr "결제 대기 중"
+
+msgid "Payment detected, confirming"
+msgstr "결제 감지됨, 확인 중"
+
+msgid "Underpaid"
+msgstr "부족 결제"
+
+msgid "Cancelled"
+msgstr "취소됨"
+
+msgid "Failed"
+msgstr "실패"
+
+#. translators: 1: confirmations so far, 2: confirmations needed
+msgid "Confirmed"
+msgstr "확인됨"
+
+#. translators: 1: confirmations so far, 2: confirmations needed translators: 1: confirmations so far, 2: confirmations needed. Keep %1$d and %2$d.
+msgid "%1$d of %2$d confirmations"
+msgstr "%2$d회 중 %1$d회 확인"
+
+#. translators: %s: the missing amount, e.g. "0.5 USDC ($0.50)"
+msgid "Underpaid: %s short."
+msgstr "부족 결제: %s 모자랍니다."
+
+#. translators: %s: the extra amount, e.g. "0.5 USDC ($0.50)"
+msgid "Overpaid: %s extra."
+msgstr "초과 결제: %s 더 받았습니다."
+
+msgid "No API key saved."
+msgstr "저장된 API 키가 없습니다."
+
+msgid "Do not change the status (note only)"
+msgstr "상태를 변경하지 않음 (메모만 남김)"
+
+msgid "WooCommerce default (Processing, or Completed for virtual/downloadable orders)"
+msgstr "WooCommerce 기본값 (처리 중, 가상/다운로드 상품 주문은 완료)"
+
+msgctxt "Order status"
+msgid "Processing"
+msgstr "처리 중"
+
+msgctxt "Order status"
+msgid "Completed"
+msgstr "완료"
+
+msgctxt "Order status"
+msgid "On hold"
+msgstr "보류 중"
+
+msgctxt "Order status"
+msgid "Failed"
+msgstr "실패"
+
+msgctxt "Order status"
+msgid "Cancelled"
+msgstr "취소됨"
+
+msgid "Connection"
+msgstr "연결"
+
+msgid "Coins"
+msgstr "코인"
+
+msgid "Checkout"
+msgstr "결제"
+
+msgid "Appearance"
+msgstr "디자인"
+
+msgid "Order handling"
+msgstr "주문 처리"
+
+msgid "Advanced"
+msgstr "고급"
+
+msgid "Your Receivify account"
+msgstr "내 Receivify 계정"
+
+msgid "Click Connect and sign in with your email and a one-time code: the API key and webhook secret are created and saved for you. Or paste them from your Receivify dashboard, click Save changes, then click Test connection."
+msgstr "연결을 클릭하고 이메일과 일회용 코드로 로그인하면 API 키와 웹훅 시크릿이 자동으로 생성되어 저장됩니다. 또는 Receivify 대시보드에서 복사해 붙여넣은 후 변경 사항 저장을 클릭하고 연결 테스트를 클릭하세요."
+
+msgid "Offer crypto at checkout"
+msgstr "결제 화면에서 암호화폐 결제 제공"
+
+msgid "Customers see \"Pay with crypto\" as a payment option."
+msgstr "고객에게 결제 수단으로 \"암호화폐로 결제\"가 표시됩니다."
+
+msgid "Default: off. Turn it on once Test connection says everything is OK."
+msgstr "기본값: 끔. 연결 테스트에서 모두 정상으로 나오면 켜세요."
+
+msgid "Connect this store"
+msgstr "이 스토어 연결"
+
+msgid "API key"
+msgstr "API 키"
+
+msgid "Starts with rcv_live_. Find it in your Receivify dashboard under Settings → API keys. It stays on your server and is never shown to customers."
+msgstr "rcv_live_로 시작합니다. Receivify 대시보드의 설정 → API 키에서 확인하세요. 서버에만 보관되며 고객에게는 표시되지 않습니다."
+
+#. translators: %s: this store's webhook address
+msgid "Starts with whsec_. Lets this store check that payment updates really come from Receivify. In your Receivify dashboard, add a webhook for this address: %s"
+msgstr "whsec_로 시작합니다. 결제 업데이트가 실제로 Receivify에서 온 것인지 이 스토어가 확인할 수 있게 해 줍니다. Receivify 대시보드에서 다음 주소로 웹훅을 추가하세요: %s"
+
+msgid "Starts with whsec_. Lets this store check that payment updates really come from Receivify."
+msgstr "whsec_로 시작합니다. 결제 업데이트가 실제로 Receivify에서 온 것인지 이 스토어가 확인할 수 있게 해 줍니다."
+
+msgid "Check the connection"
+msgstr "연결 확인"
+
+msgid "Account summary"
+msgstr "계정 요약"
+
+msgid "Where your money goes"
+msgstr "자금이 들어오는 곳"
+
+msgid "Each coin is paid out to the address you set in your Receivify dashboard. Coins without an address are hidden from customers."
+msgstr "각 코인은 Receivify 대시보드에서 설정한 주소로 출금됩니다. 주소가 없는 코인은 고객에게 표시되지 않습니다."
+
+msgid "Receivify address"
+msgstr "Receivify 주소"
+
+msgid "Only change this if Receivify gave you a different address. Must start with https:// and be a public address. Default: https://receivify.io"
+msgstr "Receivify에서 다른 주소를 안내한 경우에만 변경하세요. https://로 시작하는 공개 주소여야 합니다. 기본값: https://receivify.io"
+
+msgid "Old webhook secret (while switching)"
+msgstr "이전 웹훅 시크릿 (전환 중)"
+
+msgid "Only for the 24 hours after you create a new webhook secret: paste the old one here so payments already under way still update. Empty it afterwards."
+msgstr "새 웹훅 시크릿을 만든 후 24시간 동안만 사용합니다. 이미 진행 중인 결제가 계속 업데이트되도록 이전 시크릿을 여기에 붙여넣으세요. 이후에는 비워 두세요."
+
+msgid "Which coins you accept"
+msgstr "허용할 코인"
+
+msgid "Tick the coins customers can pay with. A coin marked \"needs payout address\" stays hidden until you add an address for it in Receivify."
+msgstr "고객이 결제에 사용할 수 있는 코인을 선택하세요. \"출금 주소 필요\"로 표시된 코인은 Receivify에서 주소를 추가할 때까지 숨겨집니다."
+
+msgid "How customers pick a coin"
+msgstr "고객이 코인을 선택하는 방식"
+
+msgid "Customers choose"
+msgstr "고객이 선택"
+
+msgid "One coin only"
+msgstr "한 가지 코인만"
+
+msgid "They pick from the coins you tick below. Recommended."
+msgstr "아래에서 선택한 코인 중에서 고객이 고릅니다. 권장."
+
+msgid "No choice: every order is paid in the one coin you pick."
+msgstr "선택 없음: 모든 주문이 선택한 한 가지 코인으로 결제됩니다."
+
+msgid "The one coin"
+msgstr "지정 코인"
+
+msgid "Every order is paid in this coin. Default: Bitcoin."
+msgstr "모든 주문이 이 코인으로 결제됩니다. 기본값: 비트코인."
+
+msgid "Each coin on its network, in groups. Coins your Receivify account cannot accept right now are hidden from customers automatically."
+msgstr "각 코인을 네트워크별로 그룹으로 표시합니다. Receivify 계정에서 현재 받을 수 없는 코인은 고객에게 자동으로 숨겨집니다."
+
+msgid "Where customers pay"
+msgstr "고객이 결제하는 곳"
+
+msgid "Choose whether customers pay on Receivify's secure page or stay on your store."
+msgstr "고객이 Receivify의 보안 페이지에서 결제할지, 내 스토어에 머무를지 선택하세요."
+
+msgid "On Receivify's page"
+msgstr "Receivify 페이지에서"
+
+msgid "On your store"
+msgstr "내 스토어에서"
+
+msgid "Customers go to a secure Receivify page to pay, then come back to your store. Default."
+msgstr "고객이 안전한 Receivify 페이지로 이동해 결제한 후 스토어로 돌아옵니다. 기본값."
+
+msgid "Customers stay on your site and pay on your order page instead of going to Receivify."
+msgstr "고객이 Receivify로 이동하지 않고 내 사이트의 주문 페이지에서 결제합니다."
+
+msgid "WooCommerce order summary above the payment"
+msgstr "결제 위에 표시되는 WooCommerce 주문 요약"
+
+msgid "Hide it"
+msgstr "숨기기"
+
+msgid "Show it as cards"
+msgstr "카드로 표시"
+
+msgid "WooCommerce's own list (order number, date, total, payment method) is hidden, because the payment box already shows the order. Default."
+msgstr "WooCommerce 기본 목록(주문 번호, 날짜, 합계, 결제 수단)은 결제 상자에 이미 주문 정보가 표시되므로 숨겨집니다. 기본값."
+
+msgid "Shows that list as a neat row of labelled cards in your theme's style, above the payment box."
+msgstr "이 목록을 테마 스타일에 맞춘 라벨 카드 한 줄로 결제 상자 위에 표시합니다."
+
+msgid "How the payment page looks when customers pay on your store. It sits inside your theme, between your own header and footer."
+msgstr "고객이 내 스토어에서 결제할 때 결제 페이지가 보이는 모습입니다. 테마 안의 헤더와 푸터 사이에 표시됩니다."
+
+msgid "Pick a card, then Save changes. \"Preview\" opens a sample with made-up data in a new tab. Colours and texts come from the Appearance tab. Default: Original."
+msgstr "카드를 고른 후 변경 사항 저장을 클릭하세요. \"미리보기\"는 가상의 데이터로 만든 샘플을 새 탭에서 엽니다. 색상과 문구는 디자인 탭에서 가져옵니다. 기본값: 기본."
+
+msgid "After payment"
+msgstr "결제 후"
+
+msgid "Where customers end up once they have paid."
+msgstr "결제를 마친 고객이 이동하는 곳입니다."
+
+msgid "Back to your store after"
+msgstr "결제 후 스토어로 돌아가기까지"
+
+msgid "seconds"
+msgstr "초"
+
+msgid "On Receivify's page, the \"Paid\" message shows this long before customers are sent back automatically. 0 = show a \"Back to store\" button instead. Default: 3 seconds."
+msgstr "Receivify 페이지에서 \"결제 완료\" 메시지가 표시된 후 고객이 자동으로 돌아가기까지의 시간입니다. 0 = 대신 \"스토어로 돌아가기\" 버튼을 표시합니다. 기본값: 3초."
+
+msgid "Page they come back to"
+msgstr "돌아갈 페이지"
+
+msgid "Your thank-you page"
+msgstr "내 감사 페이지"
+
+msgid "A page you choose"
+msgstr "직접 선택한 페이지"
+
+msgid "WooCommerce's normal \"Order received\" page. Default."
+msgstr "WooCommerce의 기본 \"주문 접수\" 페이지입니다. 기본값."
+
+msgid "Any https page on your site, e.g. a special thank-you page."
+msgstr "내 사이트의 모든 https 페이지, 예: 별도의 감사 페이지."
+
+msgid "Your page's address"
+msgstr "페이지 주소"
+
+msgid "e.g. https://yourshop.com/thanks/?order={order}. {order} becomes the order number and {key} the order key. Must start with https://."
+msgstr "예: https://yourshop.com/thanks/?order={order}. {order}는 주문 번호, {key}는 주문 키로 바뀝니다. https://로 시작해야 합니다."
+
+msgid "Live status"
+msgstr "실시간 상태"
+
+msgid "Extra detail on the payment page on your store while the customer waits for their payment to go through. Only when customers pay on your store."
+msgstr "고객이 결제가 처리되기를 기다리는 동안 내 스토어의 결제 페이지에 표시되는 추가 정보입니다. 고객이 내 스토어에서 결제할 때만 적용됩니다."
+
+msgid "Transaction ID"
+msgstr "트랜잭션 ID"
+
+msgid "Show the transaction ID once payment is seen."
+msgstr "결제가 감지되면 트랜잭션 ID를 표시합니다."
+
+msgid "A short version of the ID with a Copy button and a \"View on explorer\" link, so customers can see their payment on the network. Default: off."
+msgstr "복사 버튼과 \"탐색기에서 보기\" 링크가 있는 짧은 ID로, 고객이 네트워크에서 결제를 확인할 수 있습니다. 기본값: 끔."
+
+msgid "Progress bar"
+msgstr "진행 표시줄"
+
+msgid "Show a confirmations progress bar."
+msgstr "확인 횟수 진행 표시줄을 표시합니다."
+
+msgid "e.g. \"2 of 6 confirmations\". For networks that finalise instead of counting (Ethereum, Solana, Tron…) it shows \"Waiting for the network to finalise\". Default: off."
+msgstr "예: \"6회 중 2회 확인\". 확인 횟수를 세지 않고 최종 확정되는 네트워크(Ethereum, Solana, Tron…)에서는 \"네트워크 확정을 기다리는 중\"이 표시됩니다. 기본값: 끔."
+
+msgid "Celebrate when paid"
+msgstr "결제 완료 시 효과"
+
+msgid "Nothing"
+msgstr "없음"
+
+msgid "Confetti"
+msgstr "색종이"
+
+msgid "Checkmark"
+msgstr "체크 표시"
+
+msgid "Just the \"Payment received\" message. Default."
+msgstr "\"결제가 완료되었습니다\" 메시지만 표시합니다. 기본값."
+
+msgid "A short burst of confetti (a checkmark for customers who prefer less motion)."
+msgstr "짧게 색종이가 터집니다 (움직임을 줄이고 싶은 고객에게는 체크 표시)."
+
+msgid "A green tick that draws itself."
+msgstr "스스로 그려지는 녹색 체크 표시입니다."
+
+msgid "You can use {confirmations}, {required} and {txid}. Empty = the standard text."
+msgstr "{confirmations}, {required}, {txid}를 사용할 수 있습니다. 비워 두면 표준 문구를 사용합니다."
+
+msgid "Message: payment seen"
+msgstr "메시지: 결제 감지됨"
+
+msgid "Payment detected — waiting for confirmations."
+msgstr "결제가 감지되었습니다. 확인을 기다리는 중입니다."
+
+#. translators: %s: the list of placeholders
+msgid "Shown as soon as the payment appears on the network. %s"
+msgstr "결제가 네트워크에 나타나는 즉시 표시됩니다. %s"
+
+msgid "Message: confirming"
+msgstr "메시지: 확인 중"
+
+#. translators: %s: the list of placeholders
+msgid "Shown once it has at least one confirmation, e.g. \"Confirming: {confirmations} of {required}\". %s"
+msgstr "확인이 한 번 이상 되면 표시됩니다. 예: \"확인 중: {required}회 중 {confirmations}회\". %s"
+
+msgid "Message: paid"
+msgstr "메시지: 결제 완료"
+
+msgid "Payment received! Taking you to your order…"
+msgstr "결제가 완료되었습니다! 주문 페이지로 이동합니다…"
+
+#. translators: %s: the list of placeholders
+msgid "Shown when the payment is complete. %s"
+msgstr "결제가 끝나면 표시됩니다. %s"
+
+msgid "Message: time ran out"
+msgstr "메시지: 시간 초과"
+
+msgid "This payment window has closed."
+msgstr "이 결제 시간이 종료되었습니다."
+
+#. translators: %s: the list of placeholders
+msgid "Shown when nobody paid in time. %s"
+msgstr "시간 내에 결제하지 않았을 때 표시됩니다. %s"
+
+msgid "At checkout"
+msgstr "결제 화면"
+
+msgid "What customers see in your list of payment methods."
+msgstr "고객에게 결제 수단 목록에서 보이는 내용입니다."
+
+msgid "Name at checkout"
+msgstr "결제 화면 이름"
+
+msgid "Pay with crypto"
+msgstr "암호화폐로 결제"
+
+msgid "The name of this payment option, e.g. \"Pay with crypto\". Default: Pay with crypto."
+msgstr "이 결제 수단의 이름입니다. 예: \"암호화폐로 결제\". 기본값: 암호화폐로 결제."
+
+msgid "Text under the name"
+msgstr "이름 아래 문구"
+
+msgid "Pay with Bitcoin, USDT, USDC or another cryptocurrency."
+msgstr "비트코인, USDT, USDC 또는 다른 암호화폐로 결제하세요."
+
+msgid "One short sentence customers see when they choose crypto."
+msgstr "고객이 암호화폐를 선택할 때 보이는 짧은 한 문장입니다."
+
+msgid "Icon next to the name"
+msgstr "이름 옆 아이콘"
+
+msgid "No icon"
+msgstr "아이콘 없음"
+
+msgid "Coin logos"
+msgstr "코인 로고"
+
+msgid "My own image"
+msgstr "내 이미지"
+
+msgid "Just the name. Default."
+msgstr "이름만 표시합니다. 기본값."
+
+msgid "Small logos of the first coins you accept."
+msgstr "허용한 코인 중 앞쪽 코인의 작은 로고입니다."
+
+msgid "An image from a web address."
+msgstr "웹 주소의 이미지입니다."
+
+msgid "Image address"
+msgstr "이미지 주소"
+
+msgid "An https image about 24 pixels high, e.g. one from your Media Library."
+msgstr "높이가 약 24픽셀인 https 이미지입니다. 예: 미디어 라이브러리의 이미지."
+
+msgid "Order button text"
+msgstr "주문 버튼 문구"
+
+msgid "Place order"
+msgstr "주문하기"
+
+msgid "Text on the order button when crypto is chosen, e.g. \"Continue to payment\". Empty keeps \"Place order\"."
+msgstr "암호화폐를 선택했을 때 주문 버튼에 표시되는 문구입니다. 예: \"결제 계속하기\". 비워 두면 \"주문하기\"가 유지됩니다."
+
+msgid "Colours"
+msgstr "색상"
+
+msgid "By default everything uses your theme's font and colours. Set a colour only to change it."
+msgstr "기본적으로 모든 요소는 테마의 글꼴과 색상을 사용합니다. 바꾸고 싶은 색상만 지정하세요."
+
+msgid "Light or dark"
+msgstr "밝게 또는 어둡게"
+
+msgid "Match my theme"
+msgstr "내 테마와 동일"
+
+msgid "Dark"
+msgstr "어둡게"
+
+msgid "Follow the device"
+msgstr "기기 설정 따르기"
+
+msgid "Uses your theme's colours. Best for most shops. Default."
+msgstr "테마의 색상을 사용합니다. 대부분의 스토어에 적합합니다. 기본값."
+
+msgid "Dark boxes with light text, for dark themes."
+msgstr "어두운 상자에 밝은 글자로, 어두운 테마에 적합합니다."
+
+msgid "Dark when the customer's phone or computer is set to dark mode."
+msgstr "고객의 휴대폰이나 컴퓨터가 다크 모드로 설정된 경우 어둡게 표시합니다."
+
+msgid "Main colour"
+msgstr "주 색상"
+
+msgid "Buttons and the chosen coin, e.g. your brand colour #2271b1. Button text turns black or white by itself so it stays readable. Empty = theme default."
+msgstr "버튼과 선택한 코인에 사용됩니다. 예: 브랜드 색상 #2271b1. 버튼 글자는 읽기 쉽도록 자동으로 검은색 또는 흰색이 됩니다. 비워 두면 테마 기본값을 사용합니다."
+
+msgid "Text colour"
+msgstr "글자 색상"
+
+msgid "Empty = your theme's text colour."
+msgstr "비워 두면 테마의 글자 색상을 사용합니다."
+
+msgid "Background colour"
+msgstr "배경 색상"
+
+msgid "Behind the coin list and payment page. Empty = no background of its own."
+msgstr "코인 목록과 결제 페이지의 뒤쪽 배경입니다. 비워 두면 별도의 배경이 없습니다."
+
+msgid "Coin list"
+msgstr "코인 목록"
+
+msgid "How the coins look when customers choose one."
+msgstr "고객이 코인을 선택할 때 코인이 보이는 방식입니다."
+
+msgid "Layout"
+msgstr "레이아웃"
+
+msgid "Cards"
+msgstr "카드"
+
+msgid "List"
+msgstr "목록"
+
+msgid "Dropdown"
+msgstr "드롭다운"
+
+msgid "A grid of coin cards. Default."
+msgstr "코인 카드 그리드입니다. 기본값."
+
+msgid "One coin per row."
+msgstr "한 줄에 코인 하나씩 표시합니다."
+
+msgid "A single dropdown, saves space."
+msgstr "하나의 드롭다운으로 공간을 절약합니다."
+
+msgid "Show logos next to coins."
+msgstr "코인 옆에 로고를 표시합니다."
+
+msgid "Default: on."
+msgstr "기본값: 켬."
+
+msgid "Network marks"
+msgstr "네트워크 표시"
+
+msgid "Show a small network mark on tokens, e.g. the Tron mark on USDT, so customers pick the right network."
+msgstr "토큰에 작은 네트워크 표시를 보여 줍니다. 예: USDT에 Tron 표시를 붙여 고객이 올바른 네트워크를 고르게 합니다."
+
+msgid "Full coin names"
+msgstr "코인 전체 이름"
+
+msgid "Show the full name under the symbol, e.g. \"Tether\" under USDT."
+msgstr "심볼 아래에 전체 이름을 표시합니다. 예: USDT 아래에 \"Tether\"."
+
+msgid "Default: off."
+msgstr "기본값: 끔."
+
+msgid "Coin groups"
+msgstr "코인 그룹"
+
+msgid "Sort coins into groups such as Popular and Stablecoins."
+msgstr "코인을 인기, 스테이블코인 등의 그룹으로 나눕니다."
+
+msgid "Default: off. A search box appears by itself when more than 8 coins are shown."
+msgstr "기본값: 끔. 코인이 8개를 넘게 표시되면 검색창이 자동으로 나타납니다."
+
+msgid "Payment page"
+msgstr "결제 페이지"
+
+msgid "What the payment page on your store shows (only when customers pay on your store, see the Checkout tab)."
+msgstr "내 스토어의 결제 페이지에 표시되는 내용입니다 (고객이 내 스토어에서 결제할 때만 해당, 결제 탭 참조)."
+
+msgid "QR code"
+msgstr "QR 코드"
+
+msgid "Show a QR code customers can scan with their wallet app."
+msgstr "고객이 지갑 앱으로 스캔할 수 있는 QR 코드를 표시합니다."
+
+msgid "Copy buttons"
+msgstr "복사 버튼"
+
+msgid "Show \"Copy\" buttons next to the amount and address."
+msgstr "금액과 주소 옆에 \"복사\" 버튼을 표시합니다."
+
+msgid "Time limit"
+msgstr "제한 시간"
+
+msgid "Show how long the customer has left to pay."
+msgstr "고객에게 결제까지 남은 시간을 표시합니다."
+
+msgid "Show the time limit as"
+msgstr "제한 시간 표시 방식"
+
+msgid "Countdown"
+msgstr "카운트다운"
+
+msgid "Clock time"
+msgstr "시계 시각"
+
+msgid "Both"
+msgstr "둘 다"
+
+msgid "e.g. 14:59 left. Default."
+msgstr "예: 14:59 남음. 기본값."
+
+msgid "e.g. \"Expires at 14:32\"."
+msgstr "예: \"14:32에 만료\"."
+
+msgid "The countdown and the clock time."
+msgstr "카운트다운과 시계 시각을 모두 표시합니다."
+
+msgid "Show \"Waiting for payment\", \"Confirming…\" and \"Paid\" as it happens."
+msgstr "\"결제 대기 중\", \"확인 중…\", \"결제 완료\"를 진행되는 대로 표시합니다."
+
+msgid "\"Open in wallet\" link"
+msgstr "\"지갑에서 열기\" 링크"
+
+msgid "Show a link that opens the customer's wallet app with the payment filled in."
+msgstr "결제 정보가 채워진 상태로 고객의 지갑 앱을 여는 링크를 표시합니다."
+
+msgid "Block explorer link"
+msgstr "블록 탐색기 링크"
+
+msgid "Show a link to view the payment address on a public block explorer."
+msgstr "공개 블록 탐색기에서 결제 주소를 볼 수 있는 링크를 표시합니다."
+
+msgid "Text"
+msgstr "문구"
+
+msgid "Your own wording. Leave a box empty to use the standard text, translated into the customer's language."
+msgstr "원하는 문구를 입력하세요. 상자를 비워 두면 고객의 언어로 번역된 표준 문구를 사용합니다."
+
+msgid "Payment page heading"
+msgstr "결제 페이지 제목"
+
+msgid "Pay with {coin}"
+msgstr "{coin}(으)로 결제"
+
+msgid "e.g. \"Pay {amount} {symbol} for order {order}\". You can use {coin}, {symbol}, {amount} and {order}."
+msgstr "예: \"주문 {order}의 {amount} {symbol} 결제\". {coin}, {symbol}, {amount}, {order}를 사용할 수 있습니다."
+
+msgid "Payment instructions"
+msgstr "결제 안내"
+
+msgid "Send exactly this amount. Network fees are on top."
+msgstr "정확히 이 금액을 보내세요. 네트워크 수수료는 별도입니다."
+
+msgid "Shown under the amount. Same {placeholders} as the heading. Simple HTML such as <strong> is allowed."
+msgstr "금액 아래에 표시됩니다. 제목과 같은 {placeholders}를 사용할 수 있습니다. <strong> 같은 간단한 HTML도 사용할 수 있습니다."
+
+msgid "Thank-you page message"
+msgstr "감사 페이지 메시지"
+
+msgid "Extra text on the \"Order received\" page for crypto orders, e.g. \"Thanks! Your order {order} ships today.\" Empty = nothing extra."
+msgstr "암호화폐 주문의 \"주문 접수\" 페이지에 표시되는 추가 문구입니다. 예: \"감사합니다! 주문 {order}은(는) 오늘 발송됩니다.\" 비워 두면 추가 문구가 없습니다."
+
+msgid "Corner roundness"
+msgstr "모서리 둥글기"
+
+msgid "pixels"
+msgstr "픽셀"
+
+msgid "0 = square corners, 32 = very round. Empty = 10 pixels."
+msgstr "0 = 직각 모서리, 32 = 매우 둥글게. 비워 두면 10픽셀입니다."
+
+msgid "Text size"
+msgstr "글자 크기"
+
+msgid "Smaller (90%)"
+msgstr "작게 (90%)"
+
+msgid "Same as my theme (100%)"
+msgstr "테마와 동일 (100%)"
+
+msgid "Larger (110%)"
+msgstr "크게 (110%)"
+
+msgid "Largest (125%)"
+msgstr "가장 크게 (125%)"
+
+msgid "Default: same as your theme."
+msgstr "기본값: 테마와 동일."
+
+msgid "Order status"
+msgstr "주문 상태"
+
+msgid "What happens to the WooCommerce order at each step. An order that is already paid is never moved back."
+msgstr "각 단계에서 WooCommerce 주문에 일어나는 일입니다. 이미 결제 완료된 주문은 이전 상태로 돌아가지 않습니다."
+
+msgid "When the payment is complete"
+msgstr "결제가 완료되었을 때"
+
+msgid "Default: WooCommerce decides (Processing, or Completed for downloads and virtual products)."
+msgstr "기본값: WooCommerce가 결정합니다 (처리 중, 다운로드 및 가상 상품은 완료)."
+
+msgid "When a payment is on its way"
+msgstr "결제가 진행 중일 때"
+
+msgid "The customer has paid but the network is still confirming it. Default: On hold."
+msgstr "고객이 결제했지만 네트워크에서 아직 확인 중입니다. 기본값: 보류 중."
+
+msgid "When the time to pay runs out"
+msgstr "결제 시간이 만료되었을 때"
+
+msgid "Nobody paid in time. Default: Cancelled (stock goes back)."
+msgstr "시간 내에 아무도 결제하지 않았습니다. 기본값: 취소됨 (재고가 복원됩니다)."
+
+msgid "When the customer paid too little"
+msgstr "고객이 금액을 부족하게 결제했을 때"
+
+msgid "Default: On hold, so you can contact the customer."
+msgstr "기본값: 보류 중. 고객에게 연락할 수 있습니다."
+
+msgid "When the payment is cancelled"
+msgstr "결제가 취소되었을 때"
+
+msgid "Default: Cancelled."
+msgstr "기본값: 취소됨."
+
+msgid "When the payment fails"
+msgstr "결제가 실패했을 때"
+
+msgid "Rare: Receivify could not complete the payout. Default: Failed."
+msgstr "드문 경우입니다: Receivify가 출금을 완료하지 못했습니다. 기본값: 실패."
+
+msgid "When to offer crypto"
+msgstr "암호화폐 결제 제공 조건"
+
+msgid "Hide crypto payments for some orders. Leave a box empty to always offer it."
+msgstr "일부 주문에서는 암호화폐 결제를 숨깁니다. 상자를 비워 두면 항상 제공합니다."
+
+msgid "Smallest order total"
+msgstr "최소 주문 합계"
+
+msgid "No minimum"
+msgstr "최소 금액 없음"
+
+msgid "Hide crypto for orders below this amount, in your store currency, e.g. 5."
+msgstr "이 금액 미만의 주문에서는 암호화폐를 숨깁니다. 스토어 통화 기준, 예: 5."
+
+msgid "Largest order total"
+msgstr "최대 주문 합계"
+
+msgid "No maximum"
+msgstr "최대 금액 없음"
+
+msgid "Hide crypto for orders above this amount, e.g. 5000."
+msgstr "이 금액을 초과하는 주문에서는 암호화폐를 숨깁니다. 예: 5000."
+
+msgid "Only for these countries"
+msgstr "다음 국가에만 제공"
+
+msgid "Uses the billing country. Empty = every country."
+msgstr "청구 국가를 기준으로 합니다. 비워 두면 모든 국가에 제공합니다."
+
+msgid "Emails and notes"
+msgstr "이메일 및 메모"
+
+msgid "Keep you and your customer informed."
+msgstr "나와 고객에게 진행 상황을 알려 줍니다."
+
+msgid "Payment details email"
+msgstr "결제 안내 이메일"
+
+msgid "Email the customer how to pay (coin, amount, address and a payment link) as soon as the order is placed."
+msgstr "주문이 접수되는 즉시 고객에게 결제 방법(코인, 금액, 주소, 결제 링크)을 이메일로 보냅니다."
+
+msgid "Default: off. Change its subject under WooCommerce → Settings → Emails → \"Receivify payment instructions\"."
+msgstr "기본값: 끔. 제목은 WooCommerce → 설정 → 이메일 → \"Receivify 결제 안내\"에서 변경할 수 있습니다."
+
+msgid "Order notes"
+msgstr "주문 메모"
+
+msgid "Add a note to the order for every payment update."
+msgstr "결제 업데이트마다 주문에 메모를 추가합니다."
+
+msgid "Default: on. Off = a note only when the order status changes."
+msgstr "기본값: 켬. 끄면 주문 상태가 바뀔 때만 메모를 남깁니다."
+
+msgid "Accept a small underpayment"
+msgstr "소액 부족 결제 허용"
+
+msgid "Up to this percentage short still counts as paid (0 to 5, e.g. 0.5 covers a wallet that rounds down). Empty: your Receivify account setting."
+msgstr "부족액이 이 비율 이하이면 결제 완료로 간주합니다(0~5, 예: 0.5는 금액을 내림하는 지갑에 대응). 비워 두면 Receivify 계정 설정을 사용합니다."
+
+msgid "Time to pay"
+msgstr "결제 시간"
+
+msgid "minutes"
+msgstr "분"
+
+msgid "How long the customer has to send the payment (15 to 1440 minutes). Empty: your Receivify account setting."
+msgstr "고객이 결제를 보낼 수 있는 시간입니다(15~1440분). 비워 두면 Receivify 계정 설정을 사용합니다."
+
+msgid "Take items out of stock"
+msgstr "재고 차감"
+
+msgid "When the order is placed"
+msgstr "주문이 접수될 때"
+
+msgid "When the payment arrives"
+msgstr "결제가 도착할 때"
+
+msgid "Items are reserved straight away. Default."
+msgstr "상품이 즉시 확보됩니다. 기본값."
+
+msgid "Items stay available until the customer has paid."
+msgstr "고객이 결제할 때까지 상품이 재고로 유지됩니다."
+
+msgid "Only for these currencies"
+msgstr "다음 통화에만 제공"
+
+msgid "For shops with a currency switcher. Empty = every currency."
+msgstr "통화 전환기가 있는 스토어용입니다. 비워 두면 모든 통화에 제공합니다."
+
+msgid "Only for these shipping methods"
+msgstr "다음 배송 방법에만 제공"
+
+msgid "e.g. hide crypto for \"Cash on pickup\". Empty = any shipping method."
+msgstr "예: \"방문 수령 시 현금\"에서는 암호화폐를 숨깁니다. 비워 두면 모든 배송 방법에 제공합니다."
+
+msgid "Testing and problems"
+msgstr "테스트 및 문제 해결"
+
+msgid "Switch these on only while you test or when Receivify support asks you to."
+msgstr "테스트 중이거나 Receivify 지원팀이 요청할 때만 켜세요."
+
+msgid "Test coins"
+msgstr "테스트 코인"
+
+msgid "Offer free test-network coins (Sepolia, Base Sepolia, Polygon Amoy) to logged-in shop managers only."
+msgstr "무료 테스트 네트워크 코인(Sepolia, Base Sepolia, Polygon Amoy)을 로그인한 스토어 관리자에게만 제공합니다."
+
+msgid "Default: off. Customers never see them. Only works for Receivify test accounts; tick the coins under Coins → group \"Testnet\"."
+msgstr "기본값: 끔. 고객에게는 표시되지 않습니다. Receivify 테스트 계정에서만 작동합니다. 코인 → \"테스트넷\" 그룹에서 코인을 선택하세요."
+
+msgid "Write every Receivify request and update to WooCommerce → Status → Logs (source \"receivify\")."
+msgstr "모든 Receivify 요청과 업데이트를 WooCommerce → 상태 → 로그에 기록합니다 (소스 \"receivify\")."
+
+msgid "Default: off. Keys and secrets are never written. Turn it off when you are done."
+msgstr "기본값: 끔. 키와 시크릿은 기록되지 않습니다. 사용이 끝나면 끄세요."
+
+msgid "Receivify tells this store about payments through a webhook. This shows the last one that arrived."
+msgstr "Receivify는 웹훅을 통해 이 스토어에 결제를 알립니다. 여기에는 마지막으로 도착한 웹훅이 표시됩니다."
+
+msgid "Last update received"
+msgstr "마지막 업데이트 수신"
+
+msgid "Back up or copy settings"
+msgstr "설정 백업 또는 복사"
+
+msgid "Save these settings to a file, or copy them to another shop. The API key and secrets are never included."
+msgstr "이 설정을 파일로 저장하거나 다른 스토어로 복사합니다. API 키와 시크릿은 포함되지 않습니다."
+
+msgid "Export and import"
+msgstr "내보내기 및 가져오기"
+
+msgid "For developers"
+msgstr "개발자용"
+
+msgid "The payment page sends browser events (receivify:detected, receivify:confirming, receivify:paid, receivify:underpaid, receivify:expired, receivify:cancelled, receivify:wallet_sent, receivify:status) on document. Listen to them from your own theme or analytics code, e.g. document.addEventListener('receivify:paid', e => { /* e.detail */ }). See the plugin README."
+msgstr "결제 페이지는 document에서 브라우저 이벤트(receivify:detected, receivify:confirming, receivify:paid, receivify:underpaid, receivify:expired, receivify:cancelled, receivify:wallet_sent, receivify:status)를 보냅니다. 테마나 분석 코드에서 수신하세요. 예: document.addEventListener('receivify:paid', e => { /* e.detail */ }). 플러그인 README를 참고하세요."
+
+msgid "When you delete the plugin"
+msgstr "플러그인을 삭제할 때"
+
+msgid "Also delete these Receivify settings."
+msgstr "이 Receivify 설정도 함께 삭제합니다."
+
+msgid "Default: off. Orders and their payment details are always kept."
+msgstr "기본값: 끔. 주문과 결제 세부 정보는 항상 보존됩니다."
+
+msgid "Your subscription has renewed. Crypto payments cannot be taken from your wallet automatically, so please pay this renewal yourself using the link below. Your subscription continues as soon as the payment is confirmed."
+msgstr "구독이 갱신되었습니다. 암호화폐 결제는 지갑에서 자동으로 출금할 수 없으므로 아래 링크로 이번 갱신 결제를 직접 진행해 주세요. 결제가 확인되는 즉시 구독이 계속됩니다."
+
+msgid "Pay now:"
+msgstr "지금 결제:"
+
+msgid "Pay this renewal"
+msgstr "이 갱신 결제하기"
+
+msgid "Receivify (Crypto)"
+msgstr "Receivify (암호화폐)"
+
+msgid "Accept Bitcoin, USDT, USDC and other crypto via Receivify. Non-custodial."
+msgstr "Receivify를 통해 비트코인, USDT, USDC 및 기타 암호화폐를 받으세요. 비수탁형."
+
+#. translators: %s: error message
+msgid "Receivify: could not create the renewal invoice (%s). The customer can still pay from the link in the email."
+msgstr "Receivify: 갱신 인보이스를 생성할 수 없습니다 (%s). 고객은 이메일의 링크로 계속 결제할 수 있습니다."
+
+msgid "Receivify: renewal due. Crypto cannot be charged automatically, so the customer was emailed a link to pay this renewal. The order is marked paid when the payment confirms."
+msgstr "Receivify: 갱신 결제 기한입니다. 암호화폐는 자동으로 청구할 수 없어 고객에게 갱신 결제 링크를 이메일로 보냈습니다. 결제가 확인되면 주문이 결제 완료로 표시됩니다."
+
+msgid "Receivify: renewal due. Crypto cannot be charged automatically, and no renewal email could be sent (check WooCommerce → Settings → Emails). Send the customer the order's payment link."
+msgstr "Receivify: 갱신 결제 기한입니다. 암호화폐는 자동으로 청구할 수 없으며 갱신 이메일도 보낼 수 없었습니다 (WooCommerce → 설정 → 이메일을 확인하세요). 고객에게 주문의 결제 링크를 보내 주세요."
+
+msgid "This coin isn't available right now, please choose another."
+msgstr "이 코인은 지금 사용할 수 없습니다. 다른 코인을 선택하세요."
+
+#. translators: %s: error message
+msgid "Payment error: %s"
+msgstr "결제 오류: %s"
+
+msgid "Pay with"
+msgstr "결제 수단"
+
+msgid "Please choose one of the listed coins to pay with."
+msgstr "목록에서 결제할 코인을 선택하세요."
+
+msgid "Search coins or networks…"
+msgstr "코인 또는 네트워크 검색…"
+
+msgid "Search coins"
+msgstr "코인 검색"
+
+msgid "Select all"
+msgstr "모두 선택"
+
+msgid "None"
+msgstr "없음"
+
+msgid "needs payout address"
+msgstr "출금 주소 필요"
+
+#. translators: %s: design name
+msgid "Preview %s"
+msgstr "미리보기 %s"
+
+msgid "Test connection"
+msgstr "연결 테스트"
+
+msgid "Send test webhook"
+msgstr "테스트 웹훅 보내기"
+
+msgid "Click Save changes first: both buttons use the saved settings. \"Test connection\" checks your API key, secret and coins. \"Send test webhook\" asks Receivify to send a test payment update to this store."
+msgstr "먼저 변경 사항 저장을 클릭하세요. 두 버튼 모두 저장된 설정을 사용합니다. \"연결 테스트\"는 API 키, 시크릿, 코인을 확인합니다. \"테스트 웹훅 보내기\"는 Receivify가 이 스토어로 테스트 결제 업데이트를 보내도록 요청합니다."
+
+msgid "Export settings (JSON)"
+msgstr "설정 내보내기 (JSON)"
+
+msgid "API key and webhook secrets are never exported."
+msgstr "API 키와 웹훅 시크릿은 내보내지 않습니다."
+
+msgid "Settings JSON to import"
+msgstr "가져올 설정 JSON"
+
+msgid "Paste an exported settings JSON here…"
+msgstr "내보낸 설정 JSON을 여기에 붙여넣으세요…"
+
+msgid "Import settings"
+msgstr "설정 가져오기"
+
+msgid "This store is connected. Connect again to replace the saved API key (the old Connect key for this store stops working)."
+msgstr "이 스토어는 연결되어 있습니다. 다시 연결하면 저장된 API 키가 교체됩니다 (이 스토어의 이전 연결 키는 더 이상 작동하지 않습니다)."
+
+msgid "Your Receivify email"
+msgstr "Receivify 이메일"
+
+msgid "Connect again"
+msgstr "다시 연결"
+
+msgid "Connect"
+msgstr "연결"
+
+msgid "6-digit code from the email"
+msgstr "이메일로 받은 6자리 코드"
+
+msgid "6-digit code"
+msgstr "6자리 코드"
+
+msgid "Two-factor code"
+msgstr "2단계 인증 코드"
+
+msgid "Finish connecting"
+msgstr "연결 완료"
+
+msgid "We email you a one-time code. No account yet? Create one at receivify.io first. The key and secret are sent to this server once over HTTPS and stored in these settings; you can still paste them by hand below."
+msgstr "일회용 코드를 이메일로 보내 드립니다. 아직 계정이 없다면 먼저 receivify.io에서 만드세요. 키와 시크릿은 HTTPS를 통해 이 서버로 한 번 전송되어 이 설정에 저장되며, 아래에 직접 붙여넣을 수도 있습니다."
+
+msgid "Signature valid, processed"
+msgstr "서명 유효, 처리됨"
+
+msgid "Rejected: bad or missing signature (check the webhook secret and the server clock)"
+msgstr "거부됨: 서명이 잘못되었거나 없음 (웹훅 시크릿과 서버 시계를 확인하세요)"
+
+msgid "Rejected: signed, but not a Receivify event"
+msgstr "거부됨: 서명은 되었지만 Receivify 이벤트가 아님"
+
+msgid "No webhook has reached this store yet."
+msgstr "아직 이 스토어에 도착한 웹훅이 없습니다."
+
+#. translators: %s: date and time
+msgid "Last received: %s"
+msgstr "마지막 수신: %s"
+
+#. translators: %s: result description
+msgid "Result: %s"
+msgstr "결과: %s"
+
+#. translators: %s: date and time
+msgid "Last valid signature: %s"
+msgstr "마지막 유효 서명: %s"
+
+msgid "Network"
+msgstr "네트워크"
+
+msgid "Address"
+msgstr "주소"
+
+msgid "Set"
+msgstr "설정됨"
+
+#. translators: %s: date and time
+msgid "Change pending until %s"
+msgstr "%s까지 변경 대기 중"
+
+msgid "Change pending"
+msgstr "변경 대기 중"
+
+msgid "Missing"
+msgstr "없음"
+
+msgid "Receivify did not report payout addresses for this account."
+msgstr "Receivify가 이 계정의 출금 주소를 보고하지 않았습니다."
+
+#. translators: %s: error message
+msgid "Could not read the payout addresses: %s"
+msgstr "출금 주소를 읽을 수 없습니다: %s"
+
+msgid "No coin is offered at checkout until they can be read again."
+msgstr "다시 읽을 수 있을 때까지 결제 화면에 코인이 제공되지 않습니다."
+
+msgid "Change in your Receivify dashboard"
+msgstr "Receivify 대시보드에서 변경"
+
+#. translators: %s: date and time
+msgid "Checked %s"
+msgstr "%s에 확인함"
+
+msgid "Read-only on purpose. Payout addresses can only be changed in your Receivify dashboard: the API key is stored on this store's server, and anything that can read it must never be able to redirect your funds. Coins without an active payout address are hidden at checkout; if none of your accepted coins has one, Receivify is hidden entirely."
+msgstr "의도적으로 읽기 전용입니다. 출금 주소는 Receivify 대시보드에서만 변경할 수 있습니다. API 키는 이 스토어의 서버에 저장되며, 이를 읽을 수 있는 어떤 것도 자금을 다른 곳으로 보낼 수 없어야 하기 때문입니다. 활성 출금 주소가 없는 코인은 결제 화면에서 숨겨지며, 허용한 코인 중 주소가 있는 것이 하나도 없으면 Receivify가 완전히 숨겨집니다."
+
+msgid "Needs fixing"
+msgstr "수정 필요"
+
+msgid "Receivify settings"
+msgstr "Receivify 설정"
+
+msgid "Right now:"
+msgstr "현재 상태:"
+
+msgid "More options"
+msgstr "추가 옵션"
+
+msgid "Not connected"
+msgstr "연결되지 않음"
+
+msgid "Needs webhook secret"
+msgstr "웹훅 시크릿 필요"
+
+msgid "No payout-ready coins"
+msgstr "출금 가능한 코인 없음"
+
+msgid "Updates failing"
+msgstr "업데이트 실패"
+
+msgid "on"
+msgstr "켬"
+
+msgid "off"
+msgstr "끔"
+
+msgid "Not connected yet. Paste your API key and webhook secret below, then click Save changes."
+msgstr "아직 연결되지 않았습니다. 아래에 API 키와 웹훅 시크릿을 붙여넣고 변경 사항 저장을 클릭하세요."
+
+#. translators: %s: Receivify host, e.g. receivify.io
+msgid "Connected to %s. Customers can pay with crypto."
+msgstr "%s에 연결되었습니다. 고객이 암호화폐로 결제할 수 있습니다."
+
+#. translators: %s: Receivify host, e.g. receivify.io
+msgid "Connected to %s, but crypto is switched off, so customers do not see it yet."
+msgstr "%s에 연결되었지만 암호화폐가 꺼져 있어 고객에게 아직 표시되지 않습니다."
+
+#. translators: %s: coin name
+msgid "Every order is paid in %s."
+msgstr "모든 주문이 %s(으)로 결제됩니다."
+
+#. translators: %d: number of coins
+msgid "Customers choose from %d coin."
+msgid_plural "Customers choose from %d coins."
+msgstr[0] "고객이 코인 %d개 중에서 선택합니다."
+
+#. translators: %d: number of coins
+msgid "%d of them has a payout address and is shown."
+msgid_plural "%d of them have a payout address and are shown."
+msgstr[0] "그중 %d개에 출금 주소가 있어 표시됩니다."
+
+msgid "your own page"
+msgstr "내 페이지"
+
+msgid "your thank-you page"
+msgstr "내 감사 페이지"
+
+#. translators: 1: design name, 2: "your thank-you page" or "your own page"
+msgid "Customers pay on your store (design \"%1$s\"), then go to %2$s."
+msgstr "고객은 내 스토어에서 결제(\"%1$s\" 디자인)한 후 %2$s(으)로 이동합니다."
+
+#. translators: %s: "your thank-you page" or "your own page"
+msgid "Customers pay on Receivify's page, then click \"Back to store\" to return to %s."
+msgstr "고객은 Receivify 페이지에서 결제한 후 \"스토어로 돌아가기\"를 클릭해 %s(으)로 돌아갑니다."
+
+#. translators: 1: "your thank-you page" or "your own page", 2: seconds
+msgid "Customers pay on Receivify's page and come back to %1$s %2$d second after paying."
+msgid_plural "Customers pay on Receivify's page and come back to %1$s %2$d seconds after paying."
+msgstr[0] "고객은 Receivify 페이지에서 결제하고 결제 후 %2$d초 뒤에 %1$s(으)로 돌아옵니다."
+
+msgid "your theme's colours"
+msgstr "테마의 색상"
+
+msgid "dark colours"
+msgstr "어두운 색상"
+
+msgid "light or dark colours to match the device"
+msgstr "기기에 맞춘 밝은 색상 또는 어두운 색상"
+
+msgid "cards"
+msgstr "카드"
+
+msgid "a list"
+msgstr "목록"
+
+msgid "a dropdown"
+msgstr "드롭다운"
+
+#. translators: 1: payment method name, 2: colour description, 3: layout description
+msgid "Shown as \"%1$s\" at checkout, in %2$s, with coins as %3$s."
+msgstr "결제 화면에 \"%1$s\"(으)로 표시되며, %2$s을(를) 사용하고 코인은 %3$s 형태로 표시됩니다."
+
+msgid "Processing (or Completed for downloads)"
+msgstr "처리 중 (다운로드 상품은 완료)"
+
+msgid "when the payment arrives"
+msgstr "결제가 도착할 때"
+
+msgid "when the order is placed"
+msgstr "주문이 접수될 때"
+
+#. translators: 1: order status, 2: "when the order is placed" or "when the payment arrives"
+msgid "Paid orders become %1$s. Items leave stock %2$s."
+msgstr "결제 완료된 주문은 %1$s 상태가 됩니다. 재고는 %2$s 차감됩니다."
+
+msgid "Crypto is only offered for some orders (see \"When to offer crypto\")."
+msgstr "암호화폐는 일부 주문에서만 제공됩니다 (\"암호화폐 결제 제공 조건\" 참조)."
+
+msgid "Crypto is offered for every order."
+msgstr "모든 주문에서 암호화폐를 제공합니다."
+
+#. translators: 1: on/off, 2: on/off
+msgid "Debug log is %1$s. Test coins are %2$s."
+msgstr "디버그 로그: %1$s. 테스트 코인: %2$s."
+
+msgid "Crypto is switched on, but there is no API key, so customers cannot pay. To fix it: paste your API key on the Connection tab and click Save changes."
+msgstr "암호화폐가 켜져 있지만 API 키가 없어 고객이 결제할 수 없습니다. 해결 방법: 연결 탭에 API 키를 붙여넣고 변경 사항 저장을 클릭하세요."
+
+msgid "The API key does not look right: it should start with rcv_live_. To fix it: copy it again from your Receivify dashboard (Settings → API keys) and paste it on the Connection tab."
+msgstr "API 키가 올바르지 않은 것 같습니다. rcv_live_로 시작해야 합니다. 해결 방법: Receivify 대시보드(설정 → API 키)에서 다시 복사해 연결 탭에 붙여넣으세요."
+
+msgid "The webhook secret does not look right: it should start with whsec_. To fix it: copy it again from your Receivify dashboard (Webhooks) and paste it on the Connection tab."
+msgstr "웹훅 시크릿이 올바르지 않은 것 같습니다. whsec_로 시작해야 합니다. 해결 방법: Receivify 대시보드(웹훅)에서 다시 복사해 연결 탭에 붙여넣으세요."
+
+msgid "There is no webhook secret, so paid orders will not update by themselves. To fix it: paste the webhook secret from your Receivify dashboard (Webhooks) on the Connection tab."
+msgstr "웹훅 시크릿이 없어 결제 완료된 주문이 자동으로 업데이트되지 않습니다. 해결 방법: Receivify 대시보드(웹훅)의 웹훅 시크릿을 연결 탭에 붙여넣으세요."
+
+msgid "You chose \"My own image\" as the icon but gave no image address. To fix it: paste an https image address on the Appearance tab, or choose \"No icon\"."
+msgstr "아이콘으로 \"내 이미지\"를 선택했지만 이미지 주소를 입력하지 않았습니다. 해결 방법: 디자인 탭에 https 이미지 주소를 붙여넣거나 \"아이콘 없음\"을 선택하세요."
+
+msgid "You chose \"A page you choose\" after payment but gave no address, so customers go to your thank-you page. To fix it: paste the page's https address on the Checkout tab."
+msgstr "결제 후 이동으로 \"직접 선택한 페이지\"를 선택했지만 주소를 입력하지 않아 고객이 감사 페이지로 이동합니다. 해결 방법: 결제 탭에 해당 페이지의 https 주소를 붙여넣으세요."
+
+msgid "\"Largest order total\" is smaller than \"Smallest order total\", so crypto is never offered. To fix it: make the largest total bigger, or empty it, on the Order handling tab."
+msgstr "\"최대 주문 합계\"가 \"최소 주문 합계\"보다 작아 암호화폐가 제공되지 않습니다. 해결 방법: 주문 처리 탭에서 최대 합계를 더 크게 하거나 비워 두세요."
+
+msgid "Crypto is switched on, but none of your accepted coins has a payout address, so it is hidden at checkout. To fix it: add a payout address for at least one coin in your Receivify dashboard, then click Refresh under Connection → \"Where your money goes\"."
+msgstr "암호화폐가 켜져 있지만 허용한 코인 중 출금 주소가 있는 코인이 없어 결제 화면에서 숨겨집니다. 해결 방법: Receivify 대시보드에서 최소 한 개 코인의 출금 주소를 추가한 후 연결 → \"자금이 들어오는 곳\"에서 새로고침을 클릭하세요."
+
+msgid "Awaiting crypto payment via Receivify."
+msgstr "Receivify를 통한 암호화폐 결제 대기 중입니다."
+
+msgid "No invoice returned."
+msgstr "반환된 인보이스가 없습니다."
+
+#. translators: 1: attempt number, 2: coin
+msgid "Receivify: new payment attempt %1$d (%2$s)."
+msgstr "Receivify: 새 결제 시도 %1$d (%2$s)."
+
+msgid "That coin is not available."
+msgstr "사용할 수 없는 코인입니다."
+
+msgid "Invalid order."
+msgstr "잘못된 주문입니다."
+
+msgid "This link has expired. Go back and try again."
+msgstr "이 링크가 만료되었습니다. 돌아가서 다시 시도하세요."
+
+msgid "Please choose one of the listed coins."
+msgstr "목록에서 코인을 선택하세요."
+
+msgid "Receivify: the customer started a new payment after the time to pay ran out."
+msgstr "Receivify: 결제 시간이 만료된 후 고객이 새 결제를 시작했습니다."
+
+#. translators: %s: coin, e.g. "Tether USDT — Tron (TRC-20)" translators: %s: coin
+msgid "Pay with %s"
+msgstr "%s(으)로 결제"
+
+msgid "Payment confirmed ✓"
+msgstr "결제가 확인되었습니다 ✓"
+
+msgid "View your order"
+msgstr "주문 보기"
+
+msgid "Choose how you want to pay"
+msgstr "결제 방법을 선택하세요"
+
+msgid "Waiting for your payment…"
+msgstr "결제를 기다리는 중…"
+
+msgid "Part of the amount has arrived. Send the rest to the same address."
+msgstr "금액의 일부가 도착했습니다. 나머지를 같은 주소로 보내세요."
+
+msgid "This payment was cancelled."
+msgstr "이 결제가 취소되었습니다."
+
+#. translators: %d: number of confirmations
+msgid "%d confirmation(s)"
+msgstr "확인 %d회"
+
+#. translators: %s: a clock time, e.g. 14:32
+msgid "Expires at %s"
+msgstr "%s에 만료"
+
+msgid "Payment sent, confirming…"
+msgstr "결제가 전송되었습니다. 확인 중…"
+
+msgid "Transaction"
+msgstr "트랜잭션"
+
+msgid "View on explorer"
+msgstr "탐색기에서 보기"
+
+msgid "Waiting for the network to finalise"
+msgstr "네트워크 확정을 기다리는 중"
+
+#. translators: %s: event name
+msgid "Receivify: payment confirmed on-chain (%s)."
+msgstr "Receivify: 결제가 온체인에서 확인되었습니다 (%s)."
+
+msgid "Receivify: status set by the plugin's status mapping."
+msgstr "Receivify: 플러그인의 상태 매핑에 따라 상태가 설정되었습니다."
+
+msgid "Receivify: payment detected, awaiting confirmations. Do not ship yet."
+msgstr "Receivify: 결제가 감지되어 확인을 기다리는 중입니다. 아직 발송하지 마세요."
+
+#. translators: 1: amount received, 2: amount expected (base units)
+msgid "Receivify: underpaid — received %1$s of %2$s base units. Needs a human."
+msgstr "Receivify: 부족 결제 — 기본 단위 %2$s 중 %1$s을(를) 받았습니다. 직접 확인이 필요합니다."
+
+#. translators: 1: invoice id, 2: what happened (expired, cancelled, failed)
+msgid "Receivify: an earlier payment attempt (%1$s) %2$s — ignored, a newer attempt is active."
+msgstr "Receivify: 이전 결제 시도(%1$s)가 %2$s — 더 최근 시도가 진행 중이므로 무시됩니다."
+
+msgid "Receivify: invoice expired unpaid."
+msgstr "Receivify: 인보이스가 결제 없이 만료되었습니다."
+
+msgid "Receivify: invoice cancelled unpaid."
+msgstr "Receivify: 인보이스가 결제 없이 취소되었습니다."
+
+msgid "Receivify: settlement failed — needs review."
+msgstr "Receivify: 정산에 실패했습니다 — 검토가 필요합니다."
+
+msgid "Pay with Bitcoin or another cryptocurrency."
+msgstr "비트코인 또는 다른 암호화폐로 결제하세요."
+
+msgid "Please choose a coin to pay with."
+msgstr "결제할 코인을 선택하세요."
+
+msgid "Receivify payment instructions"
+msgstr "Receivify 결제 안내"
+
+msgid "Sent to the customer when a Receivify crypto invoice is created, if \"Payment instructions email\" is on in the Receivify gateway settings."
+msgstr "Receivify 암호화폐 인보이스가 생성될 때 고객에게 발송됩니다. Receivify 게이트웨이 설정에서 \"결제 안내 이메일\"이 켜져 있어야 합니다."
+
+msgid "How to pay for order {order_number}"
+msgstr "주문 {order_number} 결제 방법"
+
+msgid "Your crypto payment details"
+msgstr "암호화폐 결제 정보"
+
+#. translators: 1: required PHP version, 2: current PHP version
+msgid "PHP %1$s or newer (this server runs %2$s)."
+msgstr "PHP %1$s 이상 (이 서버는 %2$s 실행 중)."
+
+#. translators: 1: required WordPress version, 2: current version
+msgid "WordPress %1$s or newer (this site runs %2$s)."
+msgstr "WordPress %1$s 이상 (이 사이트는 %2$s 실행 중)."
+
+msgid "WooCommerce, installed and active."
+msgstr "WooCommerce 설치 및 활성화."
+
+#. translators: 1: required WooCommerce version, 2: current version
+msgid "WooCommerce %1$s or newer (this site runs %2$s)."
+msgstr "WooCommerce %1$s 이상 (이 사이트는 %2$s 실행 중)."
+
+msgid "Receivify Payments is inactive. It needs:"
+msgstr "Receivify Payments가 비활성 상태입니다. 다음이 필요합니다:"
+
+#. translators: %s: order number
+msgid "Thanks for your order %s. To complete it, send the exact amount below."
+msgstr "주문해 주셔서 감사합니다, %s. 주문을 완료하려면 아래 금액을 정확히 보내 주세요."
+
+msgid "Coin"
+msgstr "코인"
+
+msgid "Amount"
+msgstr "금액"
+
+msgid "Pay before"
+msgstr "결제 기한"
+
+msgid "Send on the network shown only, and send exactly this amount: network fees are on top. After the time above this address is no longer watched."
+msgstr "표시된 네트워크로만 보내고, 정확히 이 금액을 보내세요. 네트워크 수수료는 별도입니다. 위 시간이 지나면 이 주소는 더 이상 확인되지 않습니다."
+
+msgid "Payment page:"
+msgstr "결제 페이지:"
+
+msgid "Open the payment page (QR code and live status)"
+msgstr "결제 페이지 열기 (QR 코드 및 실시간 상태)"
+
+#. translators: 1: coin symbol, 2: network name
+msgid "Send %1$s on the %2$s network only. Coins sent on another network are lost."
+msgstr "%1$s은(는) %2$s 네트워크로만 보내세요. 다른 네트워크로 보낸 코인은 사라집니다."
+
+msgid "Payment QR code"
+msgstr "결제 QR 코드"
+
+msgid "QR code unavailable. Copy the payment address instead."
+msgstr "QR 코드를 사용할 수 없습니다. 대신 결제 주소를 복사하세요."
+
+msgid "Pay with wallet"
+msgstr "지갑으로 결제"
+
+msgid "Open in wallet"
+msgstr "지갑에서 열기"
+
+msgid "View the address on a block explorer"
+msgstr "블록 탐색기에서 주소 보기"
+
+msgid "Pay with a different coin"
+msgstr "다른 코인으로 결제"
+
+msgid "This payment window has closed"
+msgstr "이 결제 시간이 종료되었습니다"
+
+msgid "Do not send funds to the address shown before — it is no longer watched. Start a new payment for this order instead."
+msgstr "이전에 표시된 주소로 자금을 보내지 마세요. 더 이상 확인되지 않습니다. 대신 이 주문의 새 결제를 시작하세요."
+
+msgid "Start a new payment"
+msgstr "새 결제 시작"
+
+msgid "Choose a coin…"
+msgstr "코인 선택…"
+
+msgid "Choose another coin. Don't send to the previous address."
+msgstr "다른 코인을 선택하세요. 이전 주소로 보내지 마세요."
+
+msgid "The previous payment window closed. Do not send funds to its address — start a new payment below."
+msgstr "이전 결제 시간이 종료되었습니다. 그 주소로 자금을 보내지 말고 아래에서 새 결제를 시작하세요."
+
+msgid "Crypto payments are temporarily unavailable. Please try again shortly or contact us."
+msgstr "암호화폐 결제를 일시적으로 사용할 수 없습니다. 잠시 후 다시 시도하거나 문의해 주세요."
+
+msgid "Continue to payment"
+msgstr "결제 계속하기"
+
+msgid "Your crypto payment for this order is still open."
+msgstr "이 주문의 암호화폐 결제가 아직 진행 중입니다."
+
+msgid "amount"
+msgstr "금액"
+
+msgid "address"
+msgstr "주소"
+
+msgid "View on a block explorer"
+msgstr "블록 탐색기에서 보기"
+
+msgid "Payment received"
+msgstr "결제 완료"
+
+msgid "Taking you to your order…"
+msgstr "주문 페이지로 이동합니다…"
+
+msgid "send on this network only"
+msgstr "이 네트워크로만 보내세요"
+
+msgid "Show QR code"
+msgstr "QR 코드 표시"
+
+msgid "Explorer"
+msgstr "탐색기"
+
+msgid "Different coin"
+msgstr "다른 코인"
+
+msgid "Payment received."
+msgstr "결제가 완료되었습니다."
+
+msgid "Do not send funds to the address shown before — it is no longer watched."
+msgstr "이전에 표시된 주소로 자금을 보내지 마세요. 더 이상 확인되지 않습니다."
+
+#. translators: %s: order number
+msgid "Order #%s"
+msgstr "주문 #%s"
+
+msgid "Order summary"
+msgstr "주문 요약"
+
+msgid "Shipping"
+msgstr "배송"
+
+msgid "Tax"
+msgstr "세금"
+
+msgid "Total"
+msgstr "합계"
+
+msgid "Amount due"
+msgstr "결제할 금액"
+
+msgid "To address"
+msgstr "받는 주소"
+
+msgid "Expires"
+msgstr "만료"
+
+msgid "Payment received. Taking you to your order…"
+msgstr "결제가 완료되었습니다. 주문 페이지로 이동합니다…"
+
+msgid "Void"
+msgstr "무효"
+
+msgid "You pay"
+msgstr "결제 금액"
+
+msgid "Block explorer"
+msgstr "블록 탐색기"
+
+msgid "Send the payment"
+msgstr "결제 보내기"
+
+msgid "Confirming on the network"
+msgstr "네트워크에서 확인 중"
+
+msgid "Once your payment is seen, it is confirmed automatically."
+msgstr "결제가 감지되면 자동으로 확인됩니다."

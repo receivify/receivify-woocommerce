@@ -1,0 +1,1866 @@
+# Receivify Payments translation (ja). Distributed under the GPLv2 or later license, like the plugin.
+msgid ""
+msgstr "Project-Id-Version: Receivify Payments 1.7.0\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nLanguage: ja\nPlural-Forms: nplurals=1; plural=(0);\nX-Domain: receivify-payments\n"
+
+msgid "Payment emails to your customers"
+msgstr "お客様への支払いメール"
+
+msgid "Your branding instead of Receivify's"
+msgstr "Receivify ではなくご自身のブランドを使用"
+
+msgid "Emails from your own domain"
+msgstr "ご自身のドメインからメールを送信"
+
+#. translators: %s: fee, e.g. "1%"
+msgid "%s fee"
+msgstr "手数料 %s"
+
+#. translators: 1: amount in dollars, 2: lower fee, e.g. "0.65%"
+msgid "%1$s more this month for %2$s."
+msgstr "今月は %2$s の手数料率で %1$s 多くなります。"
+
+msgid "Progress to the next fee level"
+msgstr "次の手数料レベルまでの進捗"
+
+#. translators: %s: number of credits
+msgid "Credits left: %s"
+msgstr "残りクレジット:%s"
+
+msgid "Unlocked"
+msgstr "解除済み"
+
+msgid "Locked"
+msgstr "未解除"
+
+msgid "Progress"
+msgstr "進捗"
+
+msgid "Settings"
+msgstr "設定"
+
+msgid "How to unlock"
+msgstr "解除方法"
+
+#. translators: 1: number of networks ready, 2: number of networks without an address
+msgid "%1$d networks ready, %2$d without an address"
+msgstr "%1$d 個のネットワークが準備完了、%2$d 個はアドレス未設定"
+
+#. translators: %d: number of held payments
+msgid "%d payment is held until you confirm a payout address."
+msgid_plural "%d payments are held until you confirm a payout address."
+msgstr[0] "%d 件の支払いは、受取アドレスを確認するまで保留されています。"
+
+msgid "Payouts"
+msgstr "入金"
+
+#. translators: %s: date and time
+msgid "Last update sent %s"
+msgstr "最後の更新送信:%s"
+
+#. translators: %s: date and time
+msgid "No update sent yet"
+msgstr "まだ更新は送信されていません"
+
+#. translators: %d: failed deliveries in the last 24 hours
+msgid "Failing: %d failed in the last 24 hours. Check the webhook secret on this page and the webhook address in your dashboard."
+msgstr "失敗中:過去 24 時間に %d 件の送信が失敗しました。このページの Webhook シークレットと、ダッシュボードの Webhook アドレスをご確認ください。"
+
+msgid "Payment updates"
+msgstr "支払い更新"
+
+#. translators: 1: number of payments, 2: volume in dollars
+msgid "%1$s payments, %2$s in the last 30 days"
+msgstr "%1$s 件の支払い、過去 30 日間で %2$s"
+
+#. translators: %s: date and time
+msgid "Last payment %s"
+msgstr "最後の支払い:%s"
+
+msgid "Activity"
+msgstr "アクティビティ"
+
+msgid "Open"
+msgstr "開く"
+
+msgid "Dashboard"
+msgstr "ダッシュボード"
+
+msgid "Payout addresses"
+msgstr "受取アドレス"
+
+msgid "Plan and billing"
+msgstr "プランと請求"
+
+msgid "Webhooks"
+msgstr "Webhooks"
+
+msgid "Customer emails"
+msgstr "お客様向けメール"
+
+msgid "Refresh"
+msgstr "更新"
+
+#. translators: %d: number of coins selected
+msgid "%d selected"
+msgstr "%d 件選択中"
+
+msgid "Testing…"
+msgstr "テスト中…"
+
+msgid "Sending…"
+msgstr "送信中…"
+
+msgid "Importing…"
+msgstr "インポート中…"
+
+msgid "Request failed. Check your connection and try again."
+msgstr "リクエストに失敗しました。接続を確認して、もう一度お試しください。"
+
+msgid "Replace the current non-secret settings with the imported ones?"
+msgstr "現在の機密でない設定を、インポートした設定で置き換えますか?"
+
+msgid "Sections"
+msgstr "セクション"
+
+msgid "No coin matches."
+msgstr "一致するコインがありません。"
+
+msgid "Refreshing…"
+msgstr "更新中…"
+
+msgid "Connecting…"
+msgstr "接続中…"
+
+msgid "Your session expired. Reload the page and try again."
+msgstr "セッションの有効期限が切れました。ページを再読み込みして、もう一度お試しください。"
+
+msgid "You are not allowed to do this."
+msgstr "この操作を行う権限がありません。"
+
+msgid "Save an API key first."
+msgstr "先に API キーを保存してください。"
+
+msgid "The API key does not look like rcv_live_… — check it was pasted whole."
+msgstr "API キーが rcv_live_… の形式ではないようです — 全体が貼り付けられているかご確認ください。"
+
+#. translators: %s: error message from Receivify
+msgid "Account: %s"
+msgstr "アカウント:%s"
+
+#. translators: 1: account email, 2: currency code, 3: fee percentage
+msgid "Connected to %1$s (display currency %2$s, fee %3$s)."
+msgstr "%1$s に接続しました(表示通貨 %2$s、手数料 %3$s)。"
+
+msgid "Could not read the live coin list (GET /api/v1/assets)."
+msgstr "最新のコイン一覧を取得できませんでした(GET /api/v1/assets)。"
+
+#. translators: 1: number of coins, 2: comma-separated coin names
+msgid "%1$d accepted coin(s) can settle now: %2$s"
+msgstr "受け付けているコインのうち %1$d 個が現在決済可能です:%2$s"
+
+#. translators: %s: comma-separated coin names
+msgid "Hidden from customers (your account cannot settle them right now): %s"
+msgstr "お客様には表示されません(現在、お使いのアカウントでは決済できません):%s"
+
+msgid "No webhook secret saved: orders will never be marked paid."
+msgstr "Webhook シークレットが保存されていません。注文が支払い済みになることはありません。"
+
+msgid "The webhook secret does not look like whsec_… (32 characters after the prefix)."
+msgstr "Webhook シークレットが whsec_… の形式ではないようです(プレフィックスの後に 32 文字)。"
+
+msgid "Webhook secret format looks right."
+msgstr "Webhook シークレットの形式は正しいようです。"
+
+msgid "The previous webhook secret does not look like whsec_…."
+msgstr "以前の Webhook シークレットが whsec_… の形式ではないようです。"
+
+#. translators: %s: webhook URL
+msgid "Webhook URL to register in Receivify: %s"
+msgstr "Receivify に登録する Webhook URL:%s"
+
+#. translators: %s: webhook URL
+msgid "Register %s as a webhook endpoint in Receivify first, then try again."
+msgstr "先に Receivify で %s を Webhook エンドポイントとして登録してから、もう一度お試しください。"
+
+#. translators: %d: HTTP status
+msgid "Delivered: your store answered HTTP %d."
+msgstr "配信しました:ストアは HTTP %d を返しました。"
+
+msgid "Your store answered 401 (bad signature): the saved webhook secret does not match the account's, or the server clock is more than 5 minutes off."
+msgstr "ストアが 401(署名が不正)を返しました。保存されている Webhook シークレットがアカウントのものと一致しないか、サーバーの時計が 5 分以上ずれています。"
+
+#. translators: %s: HTTP status or error
+msgid "Not delivered: %s."
+msgstr "配信できませんでした:%s。"
+
+msgid "Receivify sent nothing."
+msgstr "Receivify から何も送信されませんでした。"
+
+msgid "Enter the email address of your Receivify account."
+msgstr "Receivify アカウントのメールアドレスを入力してください。"
+
+msgid "Connect needs an https Receivify address (More options → Receivify address)."
+msgstr "接続には https の Receivify アドレスが必要です(詳細オプション → Receivify アドレス)。"
+
+msgid "Unreadable response from Receivify."
+msgstr "Receivify からの応答を読み取れません。"
+
+#. translators: %s: email address
+msgid "If %s has a Receivify account, a 6-digit code is on its way. Enter it below (it expires in 10 minutes)."
+msgstr "%s に Receivify アカウントがある場合、6 桁のコードをお送りしました。下に入力してください(10 分間有効です)。"
+
+msgid "That attempt expired. Click Connect again."
+msgstr "この試行は期限切れです。もう一度「接続」をクリックしてください。"
+
+msgid "Enter the 6-digit code from the email."
+msgstr "メールに記載された 6 桁のコードを入力してください。"
+
+msgid "This account uses two-factor sign-in: also enter a code from your authenticator app."
+msgstr "このアカウントは二要素認証を使用しています。認証アプリのコードも入力してください。"
+
+#. translators: %s: account email
+msgid "Connected to %s. The API key and webhook secret are saved. Reloading…"
+msgstr "%s に接続しました。API キーと Webhook シークレットを保存しました。再読み込みしています…"
+
+msgid "Receivify is hidden at checkout."
+msgstr "Receivify はチェックアウトで非表示になっています。"
+
+msgid "Customers cannot pay because none of your accepted coins has a payout address. To fix it: add a payout address for at least one coin in your Receivify dashboard (for safety it cannot be changed from the store), then click Refresh in Receivify settings → Connection → \"Where your money goes\"."
+msgstr "受け付けているコインのいずれにも受取アドレスがないため、お客様は支払えません。対処方法:Receivify ダッシュボードで少なくとも 1 つのコインの受取アドレスを追加し(安全のため、ストアからは変更できません)、Receivify 設定 → 接続 →「お金の行き先」で「更新」をクリックしてください。"
+
+msgid "Open the Receivify dashboard"
+msgstr "Receivify ダッシュボードを開く"
+
+msgid "Open Receivify settings"
+msgstr "Receivify 設定を開く"
+
+msgid "The Receivify gateway is not loaded."
+msgstr "Receivify ゲートウェイが読み込まれていません。"
+
+msgid "Sample product"
+msgstr "サンプル商品"
+
+msgid "Another sample"
+msgstr "別のサンプル"
+
+#. translators: %s: design name
+msgid "Preview: %s"
+msgstr "プレビュー:%s"
+
+msgid "Preview controls"
+msgstr "プレビュー操作"
+
+msgid "Preview (your theme's header and footer will surround this on the real page)"
+msgstr "プレビュー(実際のページでは、テーマのヘッダーとフッターがこの周囲に表示されます)"
+
+msgid "Design"
+msgstr "デザイン"
+
+msgid "State"
+msgstr "状態"
+
+msgid "Waiting"
+msgstr "待機中"
+
+msgid "Wallet sent"
+msgstr "ウォレットから送信済み"
+
+msgid "Confirming"
+msgstr "承認待ち"
+
+msgid "Paid"
+msgstr "支払い済み"
+
+msgid "Expired"
+msgstr "期限切れ"
+
+msgid "Sample data only. Nothing is sent to Receivify; do not pay the sample address."
+msgstr "サンプルデータのみです。Receivify には何も送信されません。サンプルのアドレスには支払わないでください。"
+
+msgid "That is not valid JSON."
+msgstr "有効な JSON ではありません。"
+
+#. translators: %d: number of settings
+msgid "%d settings imported. Reloading…"
+msgstr "%d 件の設定をインポートしました。再読み込みしています…"
+
+msgid "Not reported by this Receivify version"
+msgstr "この Receivify のバージョンでは報告されません"
+
+msgid "Yes"
+msgstr "はい"
+
+msgid "No"
+msgstr "いいえ"
+
+msgid "Plugin version"
+msgstr "プラグインのバージョン"
+
+msgid "Settings version"
+msgstr "設定のバージョン"
+
+msgid "Enabled"
+msgstr "有効"
+
+msgid "API URL"
+msgstr "API URL"
+
+msgid "API key saved"
+msgstr "API キー保存済み"
+
+msgid "Webhook secret"
+msgstr "Webhook シークレット"
+
+msgid "Saved, format OK"
+msgstr "保存済み、形式 OK"
+
+msgid "Saved, format WRONG"
+msgstr "保存済み、形式が不正"
+
+msgid "Webhook URL"
+msgstr "Webhook URL"
+
+msgid "Last webhook received"
+msgstr "最後に受信した Webhook"
+
+msgid "Never"
+msgstr "なし"
+
+msgid "Last webhook result"
+msgstr "最後の Webhook の結果"
+
+msgid "Checkout display"
+msgstr "チェックアウトの表示"
+
+msgid "Payment page design"
+msgstr "支払いページのデザイン"
+
+msgid "Return after payment"
+msgstr "支払い後の移動先"
+
+msgid "Button only"
+msgstr "ボタンのみ"
+
+msgid "Payout-ready coins"
+msgstr "受け取り可能なコイン"
+
+msgid "Accepted coins"
+msgstr "受け付けているコイン"
+
+msgid "Sandbox (testnet coins)"
+msgstr "サンドボックス(テストネットのコイン)"
+
+msgid "Debug log"
+msgstr "デバッグログ"
+
+msgid "HPOS (custom order tables) in use"
+msgstr "HPOS(カスタム注文テーブル)を使用中"
+
+msgid "Store token"
+msgstr "ストアトークン"
+
+msgid "Receivify"
+msgstr "Receivify"
+
+#. translators: %d: HTTP status code
+msgid "Receivify returned HTTP %d."
+msgstr "Receivify が HTTP %d を返しました。"
+
+msgid "Popular"
+msgstr "人気"
+
+msgid "Stablecoins"
+msgstr "ステーブルコイン"
+
+msgid "Bitcoin & payments coins"
+msgstr "Bitcoin と決済系コイン"
+
+msgid "Ethereum & L2 native"
+msgstr "Ethereum と L2 のネイティブコイン"
+
+msgid "DeFi & other tokens"
+msgstr "DeFi その他のトークン"
+
+msgid "Wrapped & bridged"
+msgstr "ラップド・ブリッジ済み"
+
+msgid "Meme"
+msgstr "ミーム"
+
+msgid "Testnet (sandbox)"
+msgstr "テストネット(サンドボックス)"
+
+msgid "Original"
+msgstr "オリジナル"
+
+msgid "The standard page: QR code next to the amount and address. Default."
+msgstr "標準のページ:金額とアドレスの横に QR コードを表示します。デフォルト。"
+
+msgid "Classic card"
+msgstr "クラシックカード"
+
+msgid "One centred box: QR code on top, amount and address below."
+msgstr "中央寄せの 1 つのボックス:上に QR コード、下に金額とアドレスを表示します。"
+
+msgid "Split"
+msgstr "分割"
+
+msgid "Order summary on the left, payment on the right. Stacks on narrow screens."
+msgstr "左に注文概要、右に支払いを表示します。幅の狭い画面では縦に並びます。"
+
+msgid "Receipt"
+msgstr "レシート"
+
+msgid "Looks like a paper receipt listing the order and the amount to pay."
+msgstr "紙のレシートのように、注文内容と支払い金額を一覧表示します。"
+
+msgid "Steps"
+msgstr "ステップ"
+
+msgid "Shows the payment as three steps: Send, Confirming, Paid."
+msgstr "支払いを「送信」「承認待ち」「支払い済み」の 3 ステップで表示します。"
+
+msgid "Compact"
+msgstr "コンパクト"
+
+msgid "Small and tidy, for narrow themes. The QR code opens when tapped."
+msgstr "小さくすっきりした表示で、幅の狭いテーマ向けです。QR コードはタップすると開きます。"
+
+#. translators: 1: transaction id, 2: amount and coin, e.g. "25.123 USDC", 3: network, e.g. "Base"
+msgid "Receivify: payment transaction %1$s (%2$s on %3$s)."
+msgstr "Receivify:支払いトランザクション %1$s(%3$s 上の %2$s)。"
+
+msgid "View on the block explorer"
+msgstr "ブロックエクスプローラーで見る"
+
+msgid "Receivify payment"
+msgstr "Receivify 支払い"
+
+msgid "No payment recorded yet. Details appear here when Receivify reports the payment."
+msgstr "まだ支払いは記録されていません。Receivify が支払いを報告すると、詳細がここに表示されます。"
+
+msgid "Order total (locked)"
+msgstr "注文合計(固定)"
+
+#. translators: 1: amount and coin, e.g. "25.123 USDC", 2: network, e.g. "Base"
+msgid "Crypto amount"
+msgstr "暗号資産の金額"
+
+#. translators: 1: amount and coin, e.g. "25.123 USDC", 2: network, e.g. "Base"
+msgid "%1$s on %2$s"
+msgstr "%2$s 上の %1$s"
+
+msgid "Received"
+msgstr "受領済み"
+
+msgid "Status"
+msgstr "ステータス"
+
+msgid "Paid at"
+msgstr "支払い日時"
+
+msgid "Transactions"
+msgstr "トランザクション"
+
+msgid "Forwarded to the store"
+msgstr "ストアへ転送済み"
+
+msgid "Each order gets its own deposit address, so every payment can be matched to its order. Receivify then forwards the payment to the store's wallet automatically; the forward transaction is shown here once it is sent."
+msgstr "注文ごとに専用の入金アドレスが割り当てられるため、すべての支払いを注文と照合できます。その後 Receivify が支払いをストアのウォレットへ自動的に転送します。転送トランザクションは送信されるとここに表示されます。"
+
+msgid "Each order gets its own deposit address, so every payment is matched to its order. Receivify forwards it to your wallet automatically; the forward transaction appears here once it is sent."
+msgstr "注文ごとに専用の入金アドレスが割り当てられるため、すべての支払いが注文と照合されます。Receivify が自動的にあなたのウォレットへ転送します。転送トランザクションは送信されるとここに表示されます。"
+
+msgid "No transaction seen yet."
+msgstr "まだトランザクションは確認されていません。"
+
+msgid "Copied"
+msgstr "コピーしました"
+
+msgid "Copy"
+msgstr "コピー"
+
+msgid "Awaiting payment"
+msgstr "支払い待ち"
+
+msgid "Payment detected, confirming"
+msgstr "支払いを検出、承認待ち"
+
+msgid "Underpaid"
+msgstr "不足"
+
+msgid "Cancelled"
+msgstr "キャンセル済み"
+
+msgid "Failed"
+msgstr "失敗"
+
+#. translators: 1: confirmations so far, 2: confirmations needed
+msgid "Confirmed"
+msgstr "承認済み"
+
+#. translators: 1: confirmations so far, 2: confirmations needed translators: 1: confirmations so far, 2: confirmations needed. Keep %1$d and %2$d.
+msgid "%1$d of %2$d confirmations"
+msgstr "%1$d / %2$d 承認"
+
+#. translators: %s: the missing amount, e.g. "0.5 USDC ($0.50)"
+msgid "Underpaid: %s short."
+msgstr "不足:%s が足りません。"
+
+#. translators: %s: the extra amount, e.g. "0.5 USDC ($0.50)"
+msgid "Overpaid: %s extra."
+msgstr "超過:%s 多く支払われました。"
+
+msgid "No API key saved."
+msgstr "API キーが保存されていません。"
+
+msgid "Do not change the status (note only)"
+msgstr "ステータスを変更しない(メモのみ)"
+
+msgid "WooCommerce default (Processing, or Completed for virtual/downloadable orders)"
+msgstr "WooCommerce のデフォルト(処理中。デジタル商品・ダウンロード商品の注文は完了)"
+
+msgctxt "Order status"
+msgid "Processing"
+msgstr "処理中"
+
+msgctxt "Order status"
+msgid "Completed"
+msgstr "完了"
+
+msgctxt "Order status"
+msgid "On hold"
+msgstr "保留中"
+
+msgctxt "Order status"
+msgid "Failed"
+msgstr "失敗"
+
+msgctxt "Order status"
+msgid "Cancelled"
+msgstr "キャンセル済み"
+
+msgid "Connection"
+msgstr "接続"
+
+msgid "Coins"
+msgstr "コイン"
+
+msgid "Checkout"
+msgstr "チェックアウト"
+
+msgid "Appearance"
+msgstr "外観"
+
+msgid "Order handling"
+msgstr "注文の処理"
+
+msgid "Advanced"
+msgstr "詳細設定"
+
+msgid "Your Receivify account"
+msgstr "あなたの Receivify アカウント"
+
+msgid "Click Connect and sign in with your email and a one-time code: the API key and webhook secret are created and saved for you. Or paste them from your Receivify dashboard, click Save changes, then click Test connection."
+msgstr "「接続」をクリックして、メールアドレスとワンタイムコードでサインインします。API キーと Webhook シークレットが自動的に作成・保存されます。または Receivify ダッシュボードから貼り付け、「変更を保存」をクリックしてから「接続をテスト」をクリックしてください。"
+
+msgid "Offer crypto at checkout"
+msgstr "チェックアウトで暗号資産を受け付ける"
+
+msgid "Customers see \"Pay with crypto\" as a payment option."
+msgstr "お客様の支払い方法に「暗号資産で支払う」が表示されます。"
+
+msgid "Default: off. Turn it on once Test connection says everything is OK."
+msgstr "デフォルト:オフ。「接続をテスト」ですべて問題なしと表示されてからオンにしてください。"
+
+msgid "Connect this store"
+msgstr "このストアを接続"
+
+msgid "API key"
+msgstr "API キー"
+
+msgid "Starts with rcv_live_. Find it in your Receivify dashboard under Settings → API keys. It stays on your server and is never shown to customers."
+msgstr "rcv_live_ で始まります。Receivify ダッシュボードの 設定 → API キー にあります。サーバー内に保管され、お客様には表示されません。"
+
+#. translators: %s: this store's webhook address
+msgid "Starts with whsec_. Lets this store check that payment updates really come from Receivify. In your Receivify dashboard, add a webhook for this address: %s"
+msgstr "whsec_ で始まります。支払い更新が本当に Receivify から届いたものであることをこのストアが確認するために使います。Receivify ダッシュボードで、次のアドレスの Webhook を追加してください:%s"
+
+msgid "Starts with whsec_. Lets this store check that payment updates really come from Receivify."
+msgstr "whsec_ で始まります。支払い更新が本当に Receivify から届いたものであることをこのストアが確認するために使います。"
+
+msgid "Check the connection"
+msgstr "接続を確認"
+
+msgid "Account summary"
+msgstr "アカウント概要"
+
+msgid "Where your money goes"
+msgstr "お金の行き先"
+
+msgid "Each coin is paid out to the address you set in your Receivify dashboard. Coins without an address are hidden from customers."
+msgstr "各コインは、Receivify ダッシュボードで設定したアドレスに支払われます。アドレスのないコインはお客様には表示されません。"
+
+msgid "Receivify address"
+msgstr "Receivify アドレス"
+
+msgid "Only change this if Receivify gave you a different address. Must start with https:// and be a public address. Default: https://receivify.io"
+msgstr "Receivify から別のアドレスを案内された場合のみ変更してください。https:// で始まる公開アドレスである必要があります。既定値: https://receivify.io"
+
+msgid "Old webhook secret (while switching)"
+msgstr "旧 Webhook シークレット(切り替え中)"
+
+msgid "Only for the 24 hours after you create a new webhook secret: paste the old one here so payments already under way still update. Empty it afterwards."
+msgstr "新しい Webhook シークレットを作成してから 24 時間のみ使用します。進行中の支払いが引き続き更新されるよう、旧シークレットをここに貼り付けてください。その後は空にしてください。"
+
+msgid "Which coins you accept"
+msgstr "受け付けるコイン"
+
+msgid "Tick the coins customers can pay with. A coin marked \"needs payout address\" stays hidden until you add an address for it in Receivify."
+msgstr "お客様が支払いに使えるコインにチェックを入れてください。「受取アドレスが必要」と表示されたコインは、Receivify でアドレスを追加するまで非表示のままです。"
+
+msgid "How customers pick a coin"
+msgstr "お客様のコインの選び方"
+
+msgid "Customers choose"
+msgstr "お客様が選ぶ"
+
+msgid "One coin only"
+msgstr "1 種類のコインのみ"
+
+msgid "They pick from the coins you tick below. Recommended."
+msgstr "下でチェックしたコインの中からお客様が選びます。おすすめ。"
+
+msgid "No choice: every order is paid in the one coin you pick."
+msgstr "選択なし:すべての注文が、選んだ 1 種類のコインで支払われます。"
+
+msgid "The one coin"
+msgstr "使用するコイン"
+
+msgid "Every order is paid in this coin. Default: Bitcoin."
+msgstr "すべての注文がこのコインで支払われます。デフォルト:Bitcoin。"
+
+msgid "Each coin on its network, in groups. Coins your Receivify account cannot accept right now are hidden from customers automatically."
+msgstr "各コインはネットワークごとにグループ分けして表示されます。Receivify アカウントで現在受け付けられないコインは、お客様に自動的に非表示になります。"
+
+msgid "Where customers pay"
+msgstr "お客様が支払う場所"
+
+msgid "Choose whether customers pay on Receivify's secure page or stay on your store."
+msgstr "お客様が Receivify の安全なページで支払うか、ストア内にとどまって支払うかを選びます。"
+
+msgid "On Receivify's page"
+msgstr "Receivify のページ"
+
+msgid "On your store"
+msgstr "ご自身のストア"
+
+msgid "Customers go to a secure Receivify page to pay, then come back to your store. Default."
+msgstr "お客様は Receivify の安全なページで支払い、その後ストアに戻ります。デフォルト。"
+
+msgid "Customers stay on your site and pay on your order page instead of going to Receivify."
+msgstr "お客様は Receivify へ移動せず、ストアのサイト内の注文ページで支払います。"
+
+msgid "WooCommerce order summary above the payment"
+msgstr "支払いの上に表示する WooCommerce の注文概要"
+
+msgid "Hide it"
+msgstr "非表示にする"
+
+msgid "Show it as cards"
+msgstr "カードで表示"
+
+msgid "WooCommerce's own list (order number, date, total, payment method) is hidden, because the payment box already shows the order. Default."
+msgstr "WooCommerce 標準の一覧(注文番号、日付、合計、支払い方法)は、支払いボックスに注文内容がすでに表示されるため非表示になります。デフォルト。"
+
+msgid "Shows that list as a neat row of labelled cards in your theme's style, above the payment box."
+msgstr "その一覧を、テーマのスタイルに合わせたラベル付きカードの列として、支払いボックスの上に表示します。"
+
+msgid "How the payment page looks when customers pay on your store. It sits inside your theme, between your own header and footer."
+msgstr "お客様がストアで支払うときの支払いページの見た目です。テーマ内の、ヘッダーとフッターの間に表示されます。"
+
+msgid "Pick a card, then Save changes. \"Preview\" opens a sample with made-up data in a new tab. Colours and texts come from the Appearance tab. Default: Original."
+msgstr "カードを選んで「変更を保存」をクリックしてください。「プレビュー」では、架空のデータを使ったサンプルが新しいタブで開きます。色とテキストは「外観」タブの設定が使われます。デフォルト:オリジナル。"
+
+msgid "After payment"
+msgstr "支払い後"
+
+msgid "Where customers end up once they have paid."
+msgstr "お客様が支払いを終えたあとの移動先です。"
+
+msgid "Back to your store after"
+msgstr "支払い後にストアへ戻るまで"
+
+msgid "seconds"
+msgstr "秒"
+
+msgid "On Receivify's page, the \"Paid\" message shows this long before customers are sent back automatically. 0 = show a \"Back to store\" button instead. Default: 3 seconds."
+msgstr "Receivify のページでは、「支払い済み」メッセージをこの時間表示してから、お客様を自動的に戻します。0 =「ストアに戻る」ボタンを表示します。デフォルト:3 秒。"
+
+msgid "Page they come back to"
+msgstr "戻り先のページ"
+
+msgid "Your thank-you page"
+msgstr "サンクスページ"
+
+msgid "A page you choose"
+msgstr "指定したページ"
+
+msgid "WooCommerce's normal \"Order received\" page. Default."
+msgstr "WooCommerce 標準の「注文を受け付けました」ページ。デフォルト。"
+
+msgid "Any https page on your site, e.g. a special thank-you page."
+msgstr "サイト内の任意の https ページ(例:専用のサンクスページ)。"
+
+msgid "Your page's address"
+msgstr "ページのアドレス"
+
+msgid "e.g. https://yourshop.com/thanks/?order={order}. {order} becomes the order number and {key} the order key. Must start with https://."
+msgstr "例:https://yourshop.com/thanks/?order={order}。{order} は注文番号に、{key} は注文キーに置き換えられます。https:// で始まる必要があります。"
+
+msgid "Live status"
+msgstr "ライブステータス"
+
+msgid "Extra detail on the payment page on your store while the customer waits for their payment to go through. Only when customers pay on your store."
+msgstr "お客様が支払いの完了を待っている間、ストア上の支払いページに表示する追加情報です。お客様がストアで支払う場合のみ有効です。"
+
+msgid "Transaction ID"
+msgstr "トランザクション ID"
+
+msgid "Show the transaction ID once payment is seen."
+msgstr "支払いを確認したらトランザクション ID を表示する。"
+
+msgid "A short version of the ID with a Copy button and a \"View on explorer\" link, so customers can see their payment on the network. Default: off."
+msgstr "ID の短縮版を、「コピー」ボタンと「エクスプローラーで見る」リンクとともに表示し、お客様がネットワーク上で支払いを確認できるようにします。デフォルト:オフ。"
+
+msgid "Progress bar"
+msgstr "進捗バー"
+
+msgid "Show a confirmations progress bar."
+msgstr "承認数の進捗バーを表示する。"
+
+msgid "e.g. \"2 of 6 confirmations\". For networks that finalise instead of counting (Ethereum, Solana, Tron…) it shows \"Waiting for the network to finalise\". Default: off."
+msgstr "例:「承認 2 / 6」。承認数を数えずに確定するネットワーク(Ethereum、Solana、Tron など)では「ネットワークでの確定を待っています」と表示されます。デフォルト:オフ。"
+
+msgid "Celebrate when paid"
+msgstr "支払い完了時の演出"
+
+msgid "Nothing"
+msgstr "なし"
+
+msgid "Confetti"
+msgstr "紙吹雪"
+
+msgid "Checkmark"
+msgstr "チェックマーク"
+
+msgid "Just the \"Payment received\" message. Default."
+msgstr "「支払いを受け取りました」メッセージのみ。デフォルト。"
+
+msgid "A short burst of confetti (a checkmark for customers who prefer less motion)."
+msgstr "短い紙吹雪(動きを抑えたいお客様にはチェックマーク)。"
+
+msgid "A green tick that draws itself."
+msgstr "自動的に描かれる緑のチェックマーク。"
+
+msgid "You can use {confirmations}, {required} and {txid}. Empty = the standard text."
+msgstr "{confirmations}、{required}、{txid} が使えます。空 = 標準のテキスト。"
+
+msgid "Message: payment seen"
+msgstr "メッセージ:支払いを検出"
+
+msgid "Payment detected — waiting for confirmations."
+msgstr "支払いを検出しました — 承認を待っています。"
+
+#. translators: %s: the list of placeholders
+msgid "Shown as soon as the payment appears on the network. %s"
+msgstr "支払いがネットワーク上に現れるとすぐに表示されます。%s"
+
+msgid "Message: confirming"
+msgstr "メッセージ:承認待ち"
+
+#. translators: %s: the list of placeholders
+msgid "Shown once it has at least one confirmation, e.g. \"Confirming: {confirmations} of {required}\". %s"
+msgstr "1 回以上の承認を得ると表示されます。例:「承認待ち:{confirmations} / {required}」。%s"
+
+msgid "Message: paid"
+msgstr "メッセージ:支払い済み"
+
+msgid "Payment received! Taking you to your order…"
+msgstr "お支払いを受け取りました。注文ページに移動します…"
+
+#. translators: %s: the list of placeholders
+msgid "Shown when the payment is complete. %s"
+msgstr "支払いが完了したときに表示されます。%s"
+
+msgid "Message: time ran out"
+msgstr "メッセージ:時間切れ"
+
+msgid "This payment window has closed."
+msgstr "この支払いの受付は終了しました。"
+
+#. translators: %s: the list of placeholders
+msgid "Shown when nobody paid in time. %s"
+msgstr "期限内に誰も支払わなかったときに表示されます。%s"
+
+msgid "At checkout"
+msgstr "チェックアウト時"
+
+msgid "What customers see in your list of payment methods."
+msgstr "お客様に表示される支払い方法の一覧の内容です。"
+
+msgid "Name at checkout"
+msgstr "チェックアウトでの名前"
+
+msgid "Pay with crypto"
+msgstr "暗号資産で支払う"
+
+msgid "The name of this payment option, e.g. \"Pay with crypto\". Default: Pay with crypto."
+msgstr "この支払いオプションの名前(例:「暗号資産で支払う」)。デフォルト:暗号資産で支払う。"
+
+msgid "Text under the name"
+msgstr "名前の下のテキスト"
+
+msgid "Pay with Bitcoin, USDT, USDC or another cryptocurrency."
+msgstr "Bitcoin、USDT、USDC などの暗号資産で支払います。"
+
+msgid "One short sentence customers see when they choose crypto."
+msgstr "お客様が暗号資産を選ぶときに表示される短い一文です。"
+
+msgid "Icon next to the name"
+msgstr "名前の横のアイコン"
+
+msgid "No icon"
+msgstr "アイコンなし"
+
+msgid "Coin logos"
+msgstr "コインのロゴ"
+
+msgid "My own image"
+msgstr "独自の画像"
+
+msgid "Just the name. Default."
+msgstr "名前のみ。デフォルト。"
+
+msgid "Small logos of the first coins you accept."
+msgstr "受け付けている最初の数種類のコインの小さなロゴ。"
+
+msgid "An image from a web address."
+msgstr "ウェブアドレスの画像。"
+
+msgid "Image address"
+msgstr "画像のアドレス"
+
+msgid "An https image about 24 pixels high, e.g. one from your Media Library."
+msgstr "高さ約 24 ピクセルの https 画像(例:メディアライブラリの画像)。"
+
+msgid "Order button text"
+msgstr "注文ボタンのテキスト"
+
+msgid "Place order"
+msgstr "注文する"
+
+msgid "Text on the order button when crypto is chosen, e.g. \"Continue to payment\". Empty keeps \"Place order\"."
+msgstr "暗号資産を選んだときの注文ボタンの文言(例:「支払いに進む」)。空のままだと「注文する」になります。"
+
+msgid "Colours"
+msgstr "色"
+
+msgid "By default everything uses your theme's font and colours. Set a colour only to change it."
+msgstr "デフォルトでは、すべてテーマのフォントと色が使われます。変更したい場合のみ色を設定してください。"
+
+msgid "Light or dark"
+msgstr "ライトまたはダーク"
+
+msgid "Match my theme"
+msgstr "テーマに合わせる"
+
+msgid "Dark"
+msgstr "ダーク"
+
+msgid "Follow the device"
+msgstr "デバイスに従う"
+
+msgid "Uses your theme's colours. Best for most shops. Default."
+msgstr "テーマの色を使います。ほとんどのショップに最適です。デフォルト。"
+
+msgid "Dark boxes with light text, for dark themes."
+msgstr "暗い背景に明るい文字。ダークテーマ向けです。"
+
+msgid "Dark when the customer's phone or computer is set to dark mode."
+msgstr "お客様のスマートフォンやパソコンがダークモードのときにダークになります。"
+
+msgid "Main colour"
+msgstr "メインカラー"
+
+msgid "Buttons and the chosen coin, e.g. your brand colour #2271b1. Button text turns black or white by itself so it stays readable. Empty = theme default."
+msgstr "ボタンと選択中のコインの色(例:ブランドカラー #2271b1)。ボタンの文字は読みやすいよう自動で黒か白になります。空 = テーマのデフォルト。"
+
+msgid "Text colour"
+msgstr "文字色"
+
+msgid "Empty = your theme's text colour."
+msgstr "空 = テーマの文字色。"
+
+msgid "Background colour"
+msgstr "背景色"
+
+msgid "Behind the coin list and payment page. Empty = no background of its own."
+msgstr "コイン一覧と支払いページの背景です。空 = 独自の背景なし。"
+
+msgid "Coin list"
+msgstr "コイン一覧"
+
+msgid "How the coins look when customers choose one."
+msgstr "お客様がコインを選ぶときの見た目です。"
+
+msgid "Layout"
+msgstr "レイアウト"
+
+msgid "Cards"
+msgstr "カード"
+
+msgid "List"
+msgstr "リスト"
+
+msgid "Dropdown"
+msgstr "ドロップダウン"
+
+msgid "A grid of coin cards. Default."
+msgstr "コインカードのグリッド。デフォルト。"
+
+msgid "One coin per row."
+msgstr "1 行に 1 コイン。"
+
+msgid "A single dropdown, saves space."
+msgstr "1 つのドロップダウン。省スペースです。"
+
+msgid "Show logos next to coins."
+msgstr "コインの横にロゴを表示します。"
+
+msgid "Default: on."
+msgstr "デフォルト:オン。"
+
+msgid "Network marks"
+msgstr "ネットワークマーク"
+
+msgid "Show a small network mark on tokens, e.g. the Tron mark on USDT, so customers pick the right network."
+msgstr "トークンに小さなネットワークマークを表示します(例:USDT に Tron のマーク)。お客様が正しいネットワークを選べます。"
+
+msgid "Full coin names"
+msgstr "コインの正式名称"
+
+msgid "Show the full name under the symbol, e.g. \"Tether\" under USDT."
+msgstr "シンボルの下に正式名称を表示します(例:USDT の下に「Tether」)。"
+
+msgid "Default: off."
+msgstr "デフォルト:オフ。"
+
+msgid "Coin groups"
+msgstr "コインのグループ"
+
+msgid "Sort coins into groups such as Popular and Stablecoins."
+msgstr "コインを「人気」や「ステーブルコイン」などのグループに分けます。"
+
+msgid "Default: off. A search box appears by itself when more than 8 coins are shown."
+msgstr "デフォルト:オフ。表示されるコインが 8 種類を超えると、検索ボックスが自動的に表示されます。"
+
+msgid "Payment page"
+msgstr "支払いページ"
+
+msgid "What the payment page on your store shows (only when customers pay on your store, see the Checkout tab)."
+msgstr "ストア上の支払いページに表示する内容です(お客様がストアで支払う場合のみ。「チェックアウト」タブを参照)。"
+
+msgid "QR code"
+msgstr "QR コード"
+
+msgid "Show a QR code customers can scan with their wallet app."
+msgstr "お客様がウォレットアプリでスキャンできる QR コードを表示します。"
+
+msgid "Copy buttons"
+msgstr "コピーボタン"
+
+msgid "Show \"Copy\" buttons next to the amount and address."
+msgstr "金額とアドレスの横に「コピー」ボタンを表示します。"
+
+msgid "Time limit"
+msgstr "制限時間"
+
+msgid "Show how long the customer has left to pay."
+msgstr "お客様の支払いの残り時間を表示します。"
+
+msgid "Show the time limit as"
+msgstr "制限時間の表示方法"
+
+msgid "Countdown"
+msgstr "カウントダウン"
+
+msgid "Clock time"
+msgstr "時刻"
+
+msgid "Both"
+msgstr "両方"
+
+msgid "e.g. 14:59 left. Default."
+msgstr "例:残り 14:59。デフォルト。"
+
+msgid "e.g. \"Expires at 14:32\"."
+msgstr "例:「14:32 まで」。"
+
+msgid "The countdown and the clock time."
+msgstr "カウントダウンと時刻の両方。"
+
+msgid "Show \"Waiting for payment\", \"Confirming…\" and \"Paid\" as it happens."
+msgstr "「支払い待ち」「承認待ち…」「支払い済み」を、進行に合わせて表示します。"
+
+msgid "\"Open in wallet\" link"
+msgstr "「ウォレットで開く」リンク"
+
+msgid "Show a link that opens the customer's wallet app with the payment filled in."
+msgstr "支払い内容が入力された状態でお客様のウォレットアプリを開くリンクを表示します。"
+
+msgid "Block explorer link"
+msgstr "ブロックエクスプローラーのリンク"
+
+msgid "Show a link to view the payment address on a public block explorer."
+msgstr "公開ブロックエクスプローラーで支払いアドレスを確認できるリンクを表示します。"
+
+msgid "Text"
+msgstr "テキスト"
+
+msgid "Your own wording. Leave a box empty to use the standard text, translated into the customer's language."
+msgstr "独自の文言を設定できます。ボックスを空にすると、お客様の言語に翻訳された標準のテキストが使われます。"
+
+msgid "Payment page heading"
+msgstr "支払いページの見出し"
+
+msgid "Pay with {coin}"
+msgstr "{coin} で支払う"
+
+msgid "e.g. \"Pay {amount} {symbol} for order {order}\". You can use {coin}, {symbol}, {amount} and {order}."
+msgstr "例:「注文 {order} の {amount} {symbol} を支払う」。{coin}、{symbol}、{amount}、{order} が使えます。"
+
+msgid "Payment instructions"
+msgstr "支払いの案内"
+
+msgid "Send exactly this amount. Network fees are on top."
+msgstr "ちょうどこの金額を送ってください。ネットワーク手数料は別途かかります。"
+
+msgid "Shown under the amount. Same {placeholders} as the heading. Simple HTML such as <strong> is allowed."
+msgstr "金額の下に表示されます。見出しと同じ {placeholders} が使えます。<strong> などの簡単な HTML も使えます。"
+
+msgid "Thank-you page message"
+msgstr "サンクスページのメッセージ"
+
+msgid "Extra text on the \"Order received\" page for crypto orders, e.g. \"Thanks! Your order {order} ships today.\" Empty = nothing extra."
+msgstr "暗号資産の注文の「注文を受け付けました」ページに表示する追加テキスト(例:「ありがとうございます。ご注文 {order} は本日発送します。」)。空 = 追加なし。"
+
+msgid "Corner roundness"
+msgstr "角の丸み"
+
+msgid "pixels"
+msgstr "ピクセル"
+
+msgid "0 = square corners, 32 = very round. Empty = 10 pixels."
+msgstr "0 = 角なし、32 = とても丸い。空 = 10 ピクセル。"
+
+msgid "Text size"
+msgstr "文字サイズ"
+
+msgid "Smaller (90%)"
+msgstr "小さめ(90%)"
+
+msgid "Same as my theme (100%)"
+msgstr "テーマと同じ(100%)"
+
+msgid "Larger (110%)"
+msgstr "大きめ(110%)"
+
+msgid "Largest (125%)"
+msgstr "最大(125%)"
+
+msgid "Default: same as your theme."
+msgstr "デフォルト:テーマと同じ。"
+
+msgid "Order status"
+msgstr "注文ステータス"
+
+msgid "What happens to the WooCommerce order at each step. An order that is already paid is never moved back."
+msgstr "各段階で WooCommerce の注文がどうなるかを設定します。支払い済みの注文が元のステータスに戻ることはありません。"
+
+msgid "When the payment is complete"
+msgstr "支払いが完了したとき"
+
+msgid "Default: WooCommerce decides (Processing, or Completed for downloads and virtual products)."
+msgstr "デフォルト:WooCommerce が判断します(処理中。ダウンロード商品とデジタル商品は完了)。"
+
+msgid "When a payment is on its way"
+msgstr "支払いが進行中のとき"
+
+msgid "The customer has paid but the network is still confirming it. Default: On hold."
+msgstr "お客様は支払い済みですが、ネットワークがまだ承認中です。デフォルト:保留中。"
+
+msgid "When the time to pay runs out"
+msgstr "支払い期限が切れたとき"
+
+msgid "Nobody paid in time. Default: Cancelled (stock goes back)."
+msgstr "期限内に誰も支払いませんでした。デフォルト:キャンセル済み(在庫は戻ります)。"
+
+msgid "When the customer paid too little"
+msgstr "お客様の支払いが不足していたとき"
+
+msgid "Default: On hold, so you can contact the customer."
+msgstr "デフォルト:保留中。お客様に連絡できます。"
+
+msgid "When the payment is cancelled"
+msgstr "支払いがキャンセルされたとき"
+
+msgid "Default: Cancelled."
+msgstr "デフォルト:キャンセル済み。"
+
+msgid "When the payment fails"
+msgstr "支払いが失敗したとき"
+
+msgid "Rare: Receivify could not complete the payout. Default: Failed."
+msgstr "まれなケース:Receivify が送金を完了できませんでした。デフォルト:失敗。"
+
+msgid "When to offer crypto"
+msgstr "暗号資産を提供する条件"
+
+msgid "Hide crypto payments for some orders. Leave a box empty to always offer it."
+msgstr "一部の注文では暗号資産での支払いを非表示にします。ボックスを空にすると常に提供します。"
+
+msgid "Smallest order total"
+msgstr "注文合計の下限"
+
+msgid "No minimum"
+msgstr "下限なし"
+
+msgid "Hide crypto for orders below this amount, in your store currency, e.g. 5."
+msgstr "この金額(ストアの通貨)未満の注文では暗号資産を非表示にします。例:5。"
+
+msgid "Largest order total"
+msgstr "注文合計の上限"
+
+msgid "No maximum"
+msgstr "上限なし"
+
+msgid "Hide crypto for orders above this amount, e.g. 5000."
+msgstr "この金額を超える注文では暗号資産を非表示にします。例:5000。"
+
+msgid "Only for these countries"
+msgstr "次の国のみ"
+
+msgid "Uses the billing country. Empty = every country."
+msgstr "請求先の国を使用します。空 = すべての国。"
+
+msgid "Emails and notes"
+msgstr "メールとメモ"
+
+msgid "Keep you and your customer informed."
+msgstr "あなたとお客様に最新の状況をお知らせします。"
+
+msgid "Payment details email"
+msgstr "支払い詳細メール"
+
+msgid "Email the customer how to pay (coin, amount, address and a payment link) as soon as the order is placed."
+msgstr "注文が行われたらすぐに、支払い方法(コイン、金額、アドレス、支払いリンク)をお客様にメールで送ります。"
+
+msgid "Default: off. Change its subject under WooCommerce → Settings → Emails → \"Receivify payment instructions\"."
+msgstr "デフォルト:オフ。件名は WooCommerce → 設定 → メール →「Receivify 支払い案内」で変更できます。"
+
+msgid "Order notes"
+msgstr "注文メモ"
+
+msgid "Add a note to the order for every payment update."
+msgstr "支払いの更新ごとに注文にメモを追加します。"
+
+msgid "Default: on. Off = a note only when the order status changes."
+msgstr "デフォルト:オン。オフ = 注文ステータスが変わったときのみメモを追加します。"
+
+msgid "Accept a small underpayment"
+msgstr "少額の不足を許容"
+
+msgid "Up to this percentage short still counts as paid (0 to 5, e.g. 0.5 covers a wallet that rounds down). Empty: your Receivify account setting."
+msgstr "不足額がこの割合以内なら支払い済みとみなします(0〜5、例: 0.5 で切り捨てるウォレットに対応)。空欄: Receivify アカウントの設定を使用します。"
+
+msgid "Time to pay"
+msgstr "支払い期限"
+
+msgid "minutes"
+msgstr "分"
+
+msgid "How long the customer has to send the payment (15 to 1440 minutes). Empty: your Receivify account setting."
+msgstr "お客様が支払いを送金できる時間です(15〜1440 分)。空欄: Receivify アカウントの設定を使用します。"
+
+msgid "Take items out of stock"
+msgstr "在庫を減らすタイミング"
+
+msgid "When the order is placed"
+msgstr "注文が行われたとき"
+
+msgid "When the payment arrives"
+msgstr "支払いが届いたとき"
+
+msgid "Items are reserved straight away. Default."
+msgstr "商品はすぐに確保されます。デフォルト。"
+
+msgid "Items stay available until the customer has paid."
+msgstr "お客様が支払うまで、商品は購入可能なままです。"
+
+msgid "Only for these currencies"
+msgstr "次の通貨のみ"
+
+msgid "For shops with a currency switcher. Empty = every currency."
+msgstr "通貨切り替え機能のあるショップ向け。空 = すべての通貨。"
+
+msgid "Only for these shipping methods"
+msgstr "次の配送方法のみ"
+
+msgid "e.g. hide crypto for \"Cash on pickup\". Empty = any shipping method."
+msgstr "例:「店頭受け取り(現金)」では暗号資産を非表示にする。空 = すべての配送方法。"
+
+msgid "Testing and problems"
+msgstr "テストと問題対応"
+
+msgid "Switch these on only while you test or when Receivify support asks you to."
+msgstr "テスト中、または Receivify サポートから依頼があったときのみオンにしてください。"
+
+msgid "Test coins"
+msgstr "テストコイン"
+
+msgid "Offer free test-network coins (Sepolia, Base Sepolia, Polygon Amoy) to logged-in shop managers only."
+msgstr "無料のテストネットのコイン(Sepolia、Base Sepolia、Polygon Amoy)を、ログイン中のショップ管理者にのみ提供します。"
+
+msgid "Default: off. Customers never see them. Only works for Receivify test accounts; tick the coins under Coins → group \"Testnet\"."
+msgstr "デフォルト:オフ。お客様には表示されません。Receivify のテストアカウントでのみ動作します。コイン →「テストネット」グループでコインにチェックを入れてください。"
+
+msgid "Write every Receivify request and update to WooCommerce → Status → Logs (source \"receivify\")."
+msgstr "Receivify へのすべてのリクエストと更新を WooCommerce → ステータス → ログ(ソース「receivify」)に書き込みます。"
+
+msgid "Default: off. Keys and secrets are never written. Turn it off when you are done."
+msgstr "デフォルト:オフ。キーやシークレットは書き込まれません。終わったらオフにしてください。"
+
+msgid "Receivify tells this store about payments through a webhook. This shows the last one that arrived."
+msgstr "Receivify は Webhook を通じてこのストアに支払いを通知します。ここには最後に届いたものが表示されます。"
+
+msgid "Last update received"
+msgstr "最後に受信した更新"
+
+msgid "Back up or copy settings"
+msgstr "設定のバックアップとコピー"
+
+msgid "Save these settings to a file, or copy them to another shop. The API key and secrets are never included."
+msgstr "これらの設定をファイルに保存するか、別のショップにコピーします。API キーとシークレットは含まれません。"
+
+msgid "Export and import"
+msgstr "エクスポートとインポート"
+
+msgid "For developers"
+msgstr "開発者向け"
+
+msgid "The payment page sends browser events (receivify:detected, receivify:confirming, receivify:paid, receivify:underpaid, receivify:expired, receivify:cancelled, receivify:wallet_sent, receivify:status) on document. Listen to them from your own theme or analytics code, e.g. document.addEventListener('receivify:paid', e => { /* e.detail */ }). See the plugin README."
+msgstr "支払いページは、ブラウザイベント(receivify:detected、receivify:confirming、receivify:paid、receivify:underpaid、receivify:expired、receivify:cancelled、receivify:wallet_sent、receivify:status)を document 上で発行します。テーマや分析用コードからこれらを受け取れます。例:document.addEventListener('receivify:paid', e => { /* e.detail */ })。プラグインの README をご覧ください。"
+
+msgid "When you delete the plugin"
+msgstr "プラグインを削除するとき"
+
+msgid "Also delete these Receivify settings."
+msgstr "これらの Receivify 設定も削除する。"
+
+msgid "Default: off. Orders and their payment details are always kept."
+msgstr "デフォルト:オフ。注文とその支払い詳細は常に保持されます。"
+
+msgid "Your subscription has renewed. Crypto payments cannot be taken from your wallet automatically, so please pay this renewal yourself using the link below. Your subscription continues as soon as the payment is confirmed."
+msgstr "サブスクリプションが更新されました。暗号資産の支払いはウォレットから自動的に引き落とせないため、下のリンクからこの更新分をお支払いください。支払いが確認され次第、サブスクリプションは継続されます。"
+
+msgid "Pay now:"
+msgstr "今すぐ支払う:"
+
+msgid "Pay this renewal"
+msgstr "この更新分を支払う"
+
+msgid "Receivify (Crypto)"
+msgstr "Receivify(暗号資産)"
+
+msgid "Accept Bitcoin, USDT, USDC and other crypto via Receivify. Non-custodial."
+msgstr "Receivify 経由で Bitcoin、USDT、USDC などの暗号資産を受け付けます。ノンカストディアル。"
+
+#. translators: %s: error message
+msgid "Receivify: could not create the renewal invoice (%s). The customer can still pay from the link in the email."
+msgstr "Receivify:更新用の請求書を作成できませんでした(%s)。お客様はメール内のリンクから引き続き支払えます。"
+
+msgid "Receivify: renewal due. Crypto cannot be charged automatically, so the customer was emailed a link to pay this renewal. The order is marked paid when the payment confirms."
+msgstr "Receivify:更新時期です。暗号資産は自動的に請求できないため、この更新分を支払うリンクをお客様にメールで送りました。支払いが確認されると注文は支払い済みになります。"
+
+msgid "Receivify: renewal due. Crypto cannot be charged automatically, and no renewal email could be sent (check WooCommerce → Settings → Emails). Send the customer the order's payment link."
+msgstr "Receivify:更新時期です。暗号資産は自動的に請求できず、更新メールも送信できませんでした(WooCommerce → 設定 → メール をご確認ください)。注文の支払いリンクをお客様に送ってください。"
+
+msgid "This coin isn't available right now, please choose another."
+msgstr "このコインは現在ご利用いただけません。別のコインを選んでください。"
+
+#. translators: %s: error message
+msgid "Payment error: %s"
+msgstr "支払いエラー:%s"
+
+msgid "Pay with"
+msgstr "支払い方法"
+
+msgid "Please choose one of the listed coins to pay with."
+msgstr "表示されているコインから 1 つ選んで支払ってください。"
+
+msgid "Search coins or networks…"
+msgstr "コインまたはネットワークを検索…"
+
+msgid "Search coins"
+msgstr "コインを検索"
+
+msgid "Select all"
+msgstr "すべて選択"
+
+msgid "None"
+msgstr "なし"
+
+msgid "needs payout address"
+msgstr "受取アドレスが必要"
+
+#. translators: %s: design name
+msgid "Preview %s"
+msgstr "プレビュー %s"
+
+msgid "Test connection"
+msgstr "接続をテスト"
+
+msgid "Send test webhook"
+msgstr "テスト Webhook を送信"
+
+msgid "Click Save changes first: both buttons use the saved settings. \"Test connection\" checks your API key, secret and coins. \"Send test webhook\" asks Receivify to send a test payment update to this store."
+msgstr "先に「変更を保存」をクリックしてください。どちらのボタンも保存済みの設定を使用します。「接続をテスト」は API キー、シークレット、コインを確認します。「テスト Webhook を送信」は、Receivify からこのストアにテスト用の支払い更新を送信してもらいます。"
+
+msgid "Export settings (JSON)"
+msgstr "設定をエクスポート(JSON)"
+
+msgid "API key and webhook secrets are never exported."
+msgstr "API キーと Webhook シークレットはエクスポートされません。"
+
+msgid "Settings JSON to import"
+msgstr "インポートする設定 JSON"
+
+msgid "Paste an exported settings JSON here…"
+msgstr "エクスポートした設定 JSON をここに貼り付けてください…"
+
+msgid "Import settings"
+msgstr "設定をインポート"
+
+msgid "This store is connected. Connect again to replace the saved API key (the old Connect key for this store stops working)."
+msgstr "このストアは接続済みです。もう一度接続すると、保存されている API キーが置き換えられます(このストアの古い接続キーは使えなくなります)。"
+
+msgid "Your Receivify email"
+msgstr "Receivify のメールアドレス"
+
+msgid "Connect again"
+msgstr "再接続"
+
+msgid "Connect"
+msgstr "接続"
+
+msgid "6-digit code from the email"
+msgstr "メールに記載の 6 桁のコード"
+
+msgid "6-digit code"
+msgstr "6 桁のコード"
+
+msgid "Two-factor code"
+msgstr "二要素認証コード"
+
+msgid "Finish connecting"
+msgstr "接続を完了"
+
+msgid "We email you a one-time code. No account yet? Create one at receivify.io first. The key and secret are sent to this server once over HTTPS and stored in these settings; you can still paste them by hand below."
+msgstr "ワンタイムコードをメールでお送りします。まだアカウントがない場合は、先に receivify.io で作成してください。キーとシークレットは HTTPS 経由で一度だけこのサーバーに送られ、この設定内に保存されます。下で手動で貼り付けることもできます。"
+
+msgid "Signature valid, processed"
+msgstr "署名は有効、処理済み"
+
+msgid "Rejected: bad or missing signature (check the webhook secret and the server clock)"
+msgstr "拒否:署名が不正または未指定です(Webhook シークレットとサーバーの時計を確認してください)"
+
+msgid "Rejected: signed, but not a Receivify event"
+msgstr "拒否:署名はありますが、Receivify のイベントではありません"
+
+msgid "No webhook has reached this store yet."
+msgstr "このストアにはまだ Webhook が届いていません。"
+
+#. translators: %s: date and time
+msgid "Last received: %s"
+msgstr "最後に受信:%s"
+
+#. translators: %s: result description
+msgid "Result: %s"
+msgstr "結果:%s"
+
+#. translators: %s: date and time
+msgid "Last valid signature: %s"
+msgstr "最後の有効な署名:%s"
+
+msgid "Network"
+msgstr "ネットワーク"
+
+msgid "Address"
+msgstr "アドレス"
+
+msgid "Set"
+msgstr "設定済み"
+
+#. translators: %s: date and time
+msgid "Change pending until %s"
+msgstr "%s まで変更保留中"
+
+msgid "Change pending"
+msgstr "変更保留中"
+
+msgid "Missing"
+msgstr "未設定"
+
+msgid "Receivify did not report payout addresses for this account."
+msgstr "Receivify はこのアカウントの受取アドレスを報告しませんでした。"
+
+#. translators: %s: error message
+msgid "Could not read the payout addresses: %s"
+msgstr "受取アドレスを読み取れませんでした:%s"
+
+msgid "No coin is offered at checkout until they can be read again."
+msgstr "再び読み取れるようになるまで、チェックアウトではコインが提供されません。"
+
+msgid "Change in your Receivify dashboard"
+msgstr "Receivify ダッシュボードで変更"
+
+#. translators: %s: date and time
+msgid "Checked %s"
+msgstr "確認日時:%s"
+
+msgid "Read-only on purpose. Payout addresses can only be changed in your Receivify dashboard: the API key is stored on this store's server, and anything that can read it must never be able to redirect your funds. Coins without an active payout address are hidden at checkout; if none of your accepted coins has one, Receivify is hidden entirely."
+msgstr "意図的に読み取り専用です。受取アドレスは Receivify ダッシュボードでのみ変更できます。API キーはこのストアのサーバーに保管されるため、それを読み取れる人が資金の送り先を変更できてはなりません。有効な受取アドレスのないコインはチェックアウトで非表示になります。受け付けているコインのどれにもアドレスがない場合、Receivify は完全に非表示になります。"
+
+msgid "Needs fixing"
+msgstr "要対応"
+
+msgid "Receivify settings"
+msgstr "Receivify 設定"
+
+msgid "Right now:"
+msgstr "現在の状態:"
+
+msgid "More options"
+msgstr "詳細オプション"
+
+msgid "Not connected"
+msgstr "未接続"
+
+msgid "Needs webhook secret"
+msgstr "Webhook シークレットが必要です"
+
+msgid "No payout-ready coins"
+msgstr "受け取り可能なコインがありません"
+
+msgid "Updates failing"
+msgstr "更新に失敗しています"
+
+msgid "on"
+msgstr "オン"
+
+msgid "off"
+msgstr "オフ"
+
+msgid "Not connected yet. Paste your API key and webhook secret below, then click Save changes."
+msgstr "まだ接続されていません。下に API キーと Webhook シークレットを貼り付けて、「変更を保存」をクリックしてください。"
+
+#. translators: %s: Receivify host, e.g. receivify.io
+msgid "Connected to %s. Customers can pay with crypto."
+msgstr "%s に接続しました。お客様は暗号資産で支払えます。"
+
+#. translators: %s: Receivify host, e.g. receivify.io
+msgid "Connected to %s, but crypto is switched off, so customers do not see it yet."
+msgstr "%s に接続しましたが、暗号資産がオフのため、お客様にはまだ表示されません。"
+
+#. translators: %s: coin name
+msgid "Every order is paid in %s."
+msgstr "すべての注文が %s で支払われます。"
+
+#. translators: %d: number of coins
+msgid "Customers choose from %d coin."
+msgid_plural "Customers choose from %d coins."
+msgstr[0] "お客様は %d 種類のコインから選べます。"
+
+#. translators: %d: number of coins
+msgid "%d of them has a payout address and is shown."
+msgid_plural "%d of them have a payout address and are shown."
+msgstr[0] "そのうち %d 種類に受取アドレスがあり、表示されます。"
+
+msgid "your own page"
+msgstr "ご自身のページ"
+
+msgid "your thank-you page"
+msgstr "サンクスページ"
+
+#. translators: 1: design name, 2: "your thank-you page" or "your own page"
+msgid "Customers pay on your store (design \"%1$s\"), then go to %2$s."
+msgstr "お客様はストアで支払い(デザイン「%1$s」)、その後 %2$s に移動します。"
+
+#. translators: %s: "your thank-you page" or "your own page"
+msgid "Customers pay on Receivify's page, then click \"Back to store\" to return to %s."
+msgstr "お客様は Receivify のページで支払い、「ストアに戻る」をクリックして %s に戻ります。"
+
+#. translators: 1: "your thank-you page" or "your own page", 2: seconds
+msgid "Customers pay on Receivify's page and come back to %1$s %2$d second after paying."
+msgid_plural "Customers pay on Receivify's page and come back to %1$s %2$d seconds after paying."
+msgstr[0] "お客様は Receivify のページで支払い、支払いの %2$d 秒後に %1$s に戻ります。"
+
+msgid "your theme's colours"
+msgstr "テーマの色"
+
+msgid "dark colours"
+msgstr "ダークカラー"
+
+msgid "light or dark colours to match the device"
+msgstr "デバイスに合わせたライトまたはダークカラー"
+
+msgid "cards"
+msgstr "カード"
+
+msgid "a list"
+msgstr "リスト"
+
+msgid "a dropdown"
+msgstr "ドロップダウン"
+
+#. translators: 1: payment method name, 2: colour description, 3: layout description
+msgid "Shown as \"%1$s\" at checkout, in %2$s, with coins as %3$s."
+msgstr "チェックアウトでは「%1$s」と表示され、色は%2$s、コインは%3$sで表示されます。"
+
+msgid "Processing (or Completed for downloads)"
+msgstr "処理中(ダウンロード商品は完了)"
+
+msgid "when the payment arrives"
+msgstr "支払いが届いたとき"
+
+msgid "when the order is placed"
+msgstr "注文が行われたとき"
+
+#. translators: 1: order status, 2: "when the order is placed" or "when the payment arrives"
+msgid "Paid orders become %1$s. Items leave stock %2$s."
+msgstr "支払い済みの注文は「%1$s」になります。在庫は%2$s減ります。"
+
+msgid "Crypto is only offered for some orders (see \"When to offer crypto\")."
+msgstr "暗号資産は一部の注文でのみ提供されます(「暗号資産を提供する条件」を参照)。"
+
+msgid "Crypto is offered for every order."
+msgstr "暗号資産はすべての注文で提供されます。"
+
+#. translators: 1: on/off, 2: on/off
+msgid "Debug log is %1$s. Test coins are %2$s."
+msgstr "デバッグログは%1$sです。テストコインは%2$sです。"
+
+msgid "Crypto is switched on, but there is no API key, so customers cannot pay. To fix it: paste your API key on the Connection tab and click Save changes."
+msgstr "暗号資産はオンですが、API キーがないため、お客様は支払えません。対処方法:「接続」タブに API キーを貼り付けて、「変更を保存」をクリックしてください。"
+
+msgid "The API key does not look right: it should start with rcv_live_. To fix it: copy it again from your Receivify dashboard (Settings → API keys) and paste it on the Connection tab."
+msgstr "API キーが正しくないようです。rcv_live_ で始まる必要があります。対処方法:Receivify ダッシュボード(設定 → API キー)からもう一度コピーして、「接続」タブに貼り付けてください。"
+
+msgid "The webhook secret does not look right: it should start with whsec_. To fix it: copy it again from your Receivify dashboard (Webhooks) and paste it on the Connection tab."
+msgstr "Webhook シークレットが正しくないようです。whsec_ で始まる必要があります。対処方法:Receivify ダッシュボード(Webhooks)からもう一度コピーして、「接続」タブに貼り付けてください。"
+
+msgid "There is no webhook secret, so paid orders will not update by themselves. To fix it: paste the webhook secret from your Receivify dashboard (Webhooks) on the Connection tab."
+msgstr "Webhook シークレットがないため、支払い済みの注文は自動的に更新されません。対処方法:Receivify ダッシュボード(Webhooks)の Webhook シークレットを「接続」タブに貼り付けてください。"
+
+msgid "You chose \"My own image\" as the icon but gave no image address. To fix it: paste an https image address on the Appearance tab, or choose \"No icon\"."
+msgstr "アイコンに「独自の画像」を選びましたが、画像のアドレスがありません。対処方法:「外観」タブに https の画像アドレスを貼り付けるか、「アイコンなし」を選んでください。"
+
+msgid "You chose \"A page you choose\" after payment but gave no address, so customers go to your thank-you page. To fix it: paste the page's https address on the Checkout tab."
+msgstr "支払い後の移動先に「指定したページ」を選びましたが、アドレスがないため、お客様はサンクスページに移動します。対処方法:「チェックアウト」タブにそのページの https アドレスを貼り付けてください。"
+
+msgid "\"Largest order total\" is smaller than \"Smallest order total\", so crypto is never offered. To fix it: make the largest total bigger, or empty it, on the Order handling tab."
+msgstr "「注文合計の上限」が「注文合計の下限」より小さいため、暗号資産は提供されません。対処方法:「注文の処理」タブで上限を大きくするか、空にしてください。"
+
+msgid "Crypto is switched on, but none of your accepted coins has a payout address, so it is hidden at checkout. To fix it: add a payout address for at least one coin in your Receivify dashboard, then click Refresh under Connection → \"Where your money goes\"."
+msgstr "暗号資産はオンですが、受け付けているコインのどれにも受取アドレスがないため、チェックアウトで非表示になっています。対処方法:Receivify ダッシュボードで少なくとも 1 つのコインの受取アドレスを追加してから、接続 →「お金の行き先」の「更新」をクリックしてください。"
+
+msgid "Awaiting crypto payment via Receivify."
+msgstr "Receivify による暗号資産の支払いを待っています。"
+
+msgid "No invoice returned."
+msgstr "請求書が返されませんでした。"
+
+#. translators: 1: attempt number, 2: coin
+msgid "Receivify: new payment attempt %1$d (%2$s)."
+msgstr "Receivify:新しい支払い試行 %1$d(%2$s)。"
+
+msgid "That coin is not available."
+msgstr "そのコインはご利用いただけません。"
+
+msgid "Invalid order."
+msgstr "無効な注文です。"
+
+msgid "This link has expired. Go back and try again."
+msgstr "このリンクは期限切れです。戻って、もう一度お試しください。"
+
+msgid "Please choose one of the listed coins."
+msgstr "表示されているコインから 1 つ選んでください。"
+
+msgid "Receivify: the customer started a new payment after the time to pay ran out."
+msgstr "Receivify:支払い期限が切れた後に、お客様が新しい支払いを開始しました。"
+
+#. translators: %s: coin, e.g. "Tether USDT — Tron (TRC-20)" translators: %s: coin
+msgid "Pay with %s"
+msgstr "%s で支払う"
+
+msgid "Payment confirmed ✓"
+msgstr "支払いを確認しました ✓"
+
+msgid "View your order"
+msgstr "注文を見る"
+
+msgid "Choose how you want to pay"
+msgstr "お支払い方法を選択してください"
+
+msgid "Waiting for your payment…"
+msgstr "お支払いを待っています…"
+
+msgid "Part of the amount has arrived. Send the rest to the same address."
+msgstr "金額の一部が届きました。残りは同じアドレスに送ってください。"
+
+msgid "This payment was cancelled."
+msgstr "この支払いはキャンセルされました。"
+
+#. translators: %d: number of confirmations
+msgid "%d confirmation(s)"
+msgstr "%d 承認"
+
+#. translators: %s: a clock time, e.g. 14:32
+msgid "Expires at %s"
+msgstr "%s まで"
+
+msgid "Payment sent, confirming…"
+msgstr "支払いを送信しました、承認待ち…"
+
+msgid "Transaction"
+msgstr "トランザクション"
+
+msgid "View on explorer"
+msgstr "エクスプローラーで見る"
+
+msgid "Waiting for the network to finalise"
+msgstr "ネットワークでの確定を待っています"
+
+#. translators: %s: event name
+msgid "Receivify: payment confirmed on-chain (%s)."
+msgstr "Receivify:支払いがオンチェーンで確認されました(%s)。"
+
+msgid "Receivify: status set by the plugin's status mapping."
+msgstr "Receivify:プラグインのステータス対応設定によりステータスが設定されました。"
+
+msgid "Receivify: payment detected, awaiting confirmations. Do not ship yet."
+msgstr "Receivify:支払いを検出、承認待ちです。まだ発送しないでください。"
+
+#. translators: 1: amount received, 2: amount expected (base units)
+msgid "Receivify: underpaid — received %1$s of %2$s base units. Needs a human."
+msgstr "Receivify:支払い不足 — %2$s 基本単位のうち %1$s を受領。人による対応が必要です。"
+
+#. translators: 1: invoice id, 2: what happened (expired, cancelled, failed)
+msgid "Receivify: an earlier payment attempt (%1$s) %2$s — ignored, a newer attempt is active."
+msgstr "Receivify:以前の支払い試行(%1$s)が%2$s — 無視しました。より新しい試行が有効です。"
+
+msgid "Receivify: invoice expired unpaid."
+msgstr "Receivify:請求書は未払いのまま期限切れになりました。"
+
+msgid "Receivify: invoice cancelled unpaid."
+msgstr "Receivify:請求書は未払いのままキャンセルされました。"
+
+msgid "Receivify: settlement failed — needs review."
+msgstr "Receivify:決済に失敗しました — 確認が必要です。"
+
+msgid "Pay with Bitcoin or another cryptocurrency."
+msgstr "Bitcoin などの暗号資産で支払います。"
+
+msgid "Please choose a coin to pay with."
+msgstr "支払いに使うコインを選んでください。"
+
+msgid "Receivify payment instructions"
+msgstr "Receivify 支払い案内"
+
+msgid "Sent to the customer when a Receivify crypto invoice is created, if \"Payment instructions email\" is on in the Receivify gateway settings."
+msgstr "Receivify の暗号資産の請求書が作成されたときにお客様へ送信されます(Receivify ゲートウェイ設定で「支払い案内メール」がオンの場合)。"
+
+msgid "How to pay for order {order_number}"
+msgstr "注文 {order_number} のお支払い方法"
+
+msgid "Your crypto payment details"
+msgstr "暗号資産のお支払い詳細"
+
+#. translators: 1: required PHP version, 2: current PHP version
+msgid "PHP %1$s or newer (this server runs %2$s)."
+msgstr "PHP %1$s 以降(このサーバーは %2$s で動作しています)。"
+
+#. translators: 1: required WordPress version, 2: current version
+msgid "WordPress %1$s or newer (this site runs %2$s)."
+msgstr "WordPress %1$s 以降(このサイトは %2$s で動作しています)。"
+
+msgid "WooCommerce, installed and active."
+msgstr "WooCommerce(インストール済みで有効化されていること)。"
+
+#. translators: 1: required WooCommerce version, 2: current version
+msgid "WooCommerce %1$s or newer (this site runs %2$s)."
+msgstr "WooCommerce %1$s 以降(このサイトは %2$s で動作しています)。"
+
+msgid "Receivify Payments is inactive. It needs:"
+msgstr "Receivify Payments は無効です。必要なもの:"
+
+#. translators: %s: order number
+msgid "Thanks for your order %s. To complete it, send the exact amount below."
+msgstr "ご注文ありがとうございます(%s)。完了するには、下記の金額をそのまま送ってください。"
+
+msgid "Coin"
+msgstr "コイン"
+
+msgid "Amount"
+msgstr "金額"
+
+msgid "Pay before"
+msgstr "お支払い期限"
+
+msgid "Send on the network shown only, and send exactly this amount: network fees are on top. After the time above this address is no longer watched."
+msgstr "表示されているネットワークでのみ、ちょうどこの金額を送ってください。ネットワーク手数料は別途かかります。上記の時間を過ぎると、このアドレスは監視されなくなります。"
+
+msgid "Payment page:"
+msgstr "支払いページ:"
+
+msgid "Open the payment page (QR code and live status)"
+msgstr "支払いページを開く(QR コードとライブステータス)"
+
+#. translators: 1: coin symbol, 2: network name
+msgid "Send %1$s on the %2$s network only. Coins sent on another network are lost."
+msgstr "%1$s は %2$s ネットワークでのみ送ってください。別のネットワークで送られたコインは失われます。"
+
+msgid "Payment QR code"
+msgstr "支払い用 QR コード"
+
+msgid "QR code unavailable. Copy the payment address instead."
+msgstr "QR コードを表示できません。代わりに支払いアドレスをコピーしてください。"
+
+msgid "Pay with wallet"
+msgstr "ウォレットで支払う"
+
+msgid "Open in wallet"
+msgstr "ウォレットで開く"
+
+msgid "View the address on a block explorer"
+msgstr "ブロックエクスプローラーでアドレスを見る"
+
+msgid "Pay with a different coin"
+msgstr "別のコインで支払う"
+
+msgid "This payment window has closed"
+msgstr "この支払いの受付は終了しました"
+
+msgid "Do not send funds to the address shown before — it is no longer watched. Start a new payment for this order instead."
+msgstr "以前に表示されたアドレスには送金しないでください — このアドレスは監視されなくなりました。代わりに、この注文の新しい支払いを開始してください。"
+
+msgid "Start a new payment"
+msgstr "新しい支払いを開始"
+
+msgid "Choose a coin…"
+msgstr "コインを選択…"
+
+msgid "Choose another coin. Don't send to the previous address."
+msgstr "別のコインを選んでください。以前のアドレスには送金しないでください。"
+
+msgid "The previous payment window closed. Do not send funds to its address — start a new payment below."
+msgstr "前回の支払いの受付は終了しました。そのアドレスには送金せず、下で新しい支払いを開始してください。"
+
+msgid "Crypto payments are temporarily unavailable. Please try again shortly or contact us."
+msgstr "暗号資産での支払いは一時的にご利用いただけません。しばらくしてからもう一度お試しいただくか、お問い合わせください。"
+
+msgid "Continue to payment"
+msgstr "支払いに進む"
+
+msgid "Your crypto payment for this order is still open."
+msgstr "この注文の暗号資産での支払いはまだ完了していません。"
+
+msgid "amount"
+msgstr "金額"
+
+msgid "address"
+msgstr "アドレス"
+
+msgid "View on a block explorer"
+msgstr "ブロックエクスプローラーで見る"
+
+msgid "Payment received"
+msgstr "支払いを受け取りました"
+
+msgid "Taking you to your order…"
+msgstr "注文ページに移動します…"
+
+msgid "send on this network only"
+msgstr "このネットワークでのみ送金"
+
+msgid "Show QR code"
+msgstr "QR コードを表示"
+
+msgid "Explorer"
+msgstr "エクスプローラー"
+
+msgid "Different coin"
+msgstr "別のコイン"
+
+msgid "Payment received."
+msgstr "支払いを受け取りました。"
+
+msgid "Do not send funds to the address shown before — it is no longer watched."
+msgstr "以前に表示されたアドレスには送金しないでください — このアドレスは監視されなくなりました。"
+
+#. translators: %s: order number
+msgid "Order #%s"
+msgstr "注文 #%s"
+
+msgid "Order summary"
+msgstr "注文概要"
+
+msgid "Shipping"
+msgstr "配送"
+
+msgid "Tax"
+msgstr "税"
+
+msgid "Total"
+msgstr "合計"
+
+msgid "Amount due"
+msgstr "お支払い金額"
+
+msgid "To address"
+msgstr "送金先アドレス"
+
+msgid "Expires"
+msgstr "有効期限"
+
+msgid "Payment received. Taking you to your order…"
+msgstr "支払いを受け取りました。注文ページに移動します…"
+
+msgid "Void"
+msgstr "無効"
+
+msgid "You pay"
+msgstr "お支払い額"
+
+msgid "Block explorer"
+msgstr "ブロックエクスプローラー"
+
+msgid "Send the payment"
+msgstr "支払いを送る"
+
+msgid "Confirming on the network"
+msgstr "ネットワークで承認中"
+
+msgid "Once your payment is seen, it is confirmed automatically."
+msgstr "お支払いが確認されると、自動的に承認されます。"

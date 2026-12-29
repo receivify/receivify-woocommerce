@@ -225,12 +225,12 @@ final class Receivify_Coins {
         $key = 'receivify_live_assets_' . md5($api_url);
         $cached = get_transient($key);
         if (is_array($cached)) return $cached;
-        $res = wp_remote_get(rtrim($api_url, '/') . '/api/v1/assets', array('timeout' => 8));
+        $res = wp_safe_remote_get(Receivify_Api::safe_base_url($api_url) . '/api/v1/assets', array('timeout' => 8));
         if (is_wp_error($res) || wp_remote_retrieve_response_code($res) !== 200) {
             Receivify_Logger::log('warning', 'Could not fetch the live asset list.', array('error' => is_wp_error($res) ? $res->get_error_message() : wp_remote_retrieve_response_code($res)));
             return null;
         }
-        $body = json_decode(wp_remote_retrieve_body($res), true);
+        $body = Receivify_Api::sanitize_payload(json_decode(wp_remote_retrieve_body($res), true));
         if (!is_array($body) || !isset($body['data']) || !is_array($body['data'])) return null;
         $live = array();
         foreach ($body['data'] as $a) {

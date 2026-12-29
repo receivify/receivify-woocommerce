@@ -145,7 +145,7 @@ class WC_Gateway_Receivify extends WC_Payment_Gateway {
 
     /** Settings that shape how the plugin looks (passed to templates, CSS and the block checkout). */
     const APPEARANCE_KEYS = array('picker_layout', 'show_logos', 'show_badges', 'show_names', 'theme', 'accent_color', 'text_color',
-        'bg_color', 'border_radius', 'font_scale', 'custom_css', 'checkout_group');
+        'bg_color', 'border_radius', 'font_scale', 'checkout_group');
 
     public function __construct() {
         $this->id = 'receivify';
@@ -154,6 +154,10 @@ class WC_Gateway_Receivify extends WC_Payment_Gateway {
         // The coin picker renders inside the payment box (payment_fields()).
         $this->has_fields = true;
         $this->supports = array('products');
+        // 1.7.0: WooCommerce Subscriptions. Renewals are invoiced and emailed, never charged (see the class).
+        if (class_exists('Receivify_Subscriptions') && Receivify_Subscriptions::active()) {
+            $this->supports = array_merge($this->supports, Receivify_Subscriptions::SUPPORTS);
+        }
 
         $this->init_form_fields();
         $this->init_settings();
@@ -172,6 +176,42 @@ class WC_Gateway_Receivify extends WC_Payment_Gateway {
         add_action('woocommerce_receipt_' . $this->id, array($this, 'receipt_page'));
         add_action('woocommerce_thankyou_' . $this->id, array($this, 'thankyou_message'));
         add_action('wp_enqueue_scripts', array($this, 'enqueue_assets'));
+        add_action('woocommerce_scheduled_subscription_payment_' . $this->id, array($this, 'scheduled_subscription_payment'), 10, 2);
+    }
+
+    /**
+     * WooCommerce Subscriptions asks for a renewal payment (1.7.0). Crypto
+     * cannot be pulled from a wallet, so: create the Receivify invoice for the
+     * renewal order, email the customer the pay link, and leave the order
+     * Pending payment. The signed webhook marks it paid, as for any order, and
+     * Subscriptions reactivates the subscription then.
+     *
+     * @param float    $amount        the renewal total (the order's own total is what is invoiced)
+     * @param WC_Order $renewal_order
+     */
+    public function scheduled_subscription_payment($amount, $renewal_order) {
+        if (!$renewal_order instanceof WC_Order || $renewal_order->is_paid()) return;
+        $ticker = $this->fixed_ticker();
+        if ($ticker === '') {
+            $previous = Receivify_Subscriptions::previous_ticker($renewal_order);
+            if ($previous !== '' && isset($this->offered_coins()[$previous])) $ticker = $previous;
+        }
+        $pay_url = $renewal_order->get_checkout_payment_url();
+        if ($ticker !== '' && (string) $this->get_option('api_key', '') !== '') {
+            $invoice = $this->ensure_invoice($renewal_order, $ticker);
+            if (is_wp_error($invoice)) {
+                /* translators: %s: error message */
+                $this->note($renewal_order, sprintf(__('Receivify: could not create the renewal invoice (%s). The customer can still pay from the link in the email.', 'receivify-payments'), $invoice->get_error_message()));
+            } elseif ($this->display_mode() === 'redirect' && !empty($invoice['checkout_url'])) {
+                $pay_url = (string) $invoice['checkout_url'];
+            }
+        }
+        $renewal_order->update_meta_data('_receivify_renewal_pay_url', esc_url_raw($pay_url, array('https', 'http')));
+        $renewal_order->save();
+        $sent = Receivify_Subscriptions::send_renewal_email($renewal_order);
+        $this->note($renewal_order, $sent
+            ? __('Receivify: renewal due. Crypto cannot be charged automatically, so the customer was emailed a link to pay this renewal. The order is marked paid when the payment confirms.', 'receivify-payments')
+            : __('Receivify: renewal due. Crypto cannot be charged automatically, and no renewal email could be sent (check WooCommerce → Settings → Emails). Send the customer the order\'s payment link.', 'receivify-payments'));
     }
 
     public function init_form_fields() {
@@ -213,8 +253,7 @@ class WC_Gateway_Receivify extends WC_Payment_Gateway {
     /* ------------------------------------------------------------- checkout */
 
     private function api_url() {
-        $url = (string) $this->get_option('api_url', 'https://receivify.io');
-        return rtrim($url !== '' ? $url : 'https://receivify.io', '/');
+        return Receivify_Api::safe_base_url((string) $this->get_option('api_url', Receivify_Api::DEFAULT_URL));
     }
 
     private function display_mode() {
@@ -547,8 +586,17 @@ class WC_Gateway_Receivify extends WC_Payment_Gateway {
     public function validate_number_field($key, $value) {
         $value = trim((string) (is_scalar($value) ? $value : ''));
         if ($key === 'return_delay') return (string) self::clamp_delay($value);
+        if ($key === 'underpay_tolerance_pct') return self::clamp_tolerance($value);
+        if ($key === 'expires_in_minutes') return ($value === '' || !is_numeric($value)) ? '' : (string) max(15, min(1440, (int) $value));
         if ($value === '' || !is_numeric($value)) return '';
         return (string) max(0, min(32, (int) $value));
+    }
+
+    /** An underpayment tolerance as a decimal string 0–5 with at most two decimals; '' = the account's setting (1.7.0). */
+    public static function clamp_tolerance($value) {
+        $value = trim((string) (is_scalar($value) ? $value : ''));
+        if ($value === '' || !is_numeric($value)) return '';
+        return rtrim(rtrim(number_format(max(0, min(5, round((float) $value, 2))), 2, '.', ''), '0'), '.');
     }
 
     /** A return delay as an int 0–30; '' or not a whole number = 3 (the hosted page's default). */
@@ -620,19 +668,11 @@ class WC_Gateway_Receivify extends WC_Payment_Gateway {
         // Status message overrides are shown with textContent: plain text only.
         if (in_array($key, array('msg_detected', 'msg_confirming', 'msg_paid', 'msg_expired'), true)) return sanitize_text_field($value);
         if (in_array($key, array('api_url', 'icon_url', 'redirect_url'), true)) {
-            $url = esc_url_raw($value, array('https', 'http'));
-            if ($key === 'api_url' && $url === '') return 'https://receivify.io';
-            return $key === 'api_url' ? untrailingslashit($url) : $url;
+            if ($key === 'api_url') return Receivify_Api::safe_base_url(sanitize_text_field((string) $value));
+            return esc_url_raw($value, array('https', 'http'));
         }
         return wp_kses_post($value);
     }
-
-    /** The custom CSS textarea: cleaned (no tags, no @import); scoping happens on output. */
-    public function validate_textarea_field($key, $value) {
-        if ($key === 'custom_css') return Receivify_Appearance::clean_css(is_null($value) ? '' : wp_unslash((string) $value));
-        return parent::validate_textarea_field($key, $value);
-    }
-
 
     /** Multiselects: only values that are real options. */
     public function validate_multiselect_field($key, $value) {
@@ -692,6 +732,48 @@ class WC_Gateway_Receivify extends WC_Payment_Gateway {
     }
 
     public function validate_receivify_tools_field($key, $value) {
+        return '';
+    }
+
+    /**
+     * "Connect this store" (1.7.0): email -> one-time code -> the API key and
+     * webhook secret are created on Receivify and saved here by
+     * Receivify_Admin::ajax_connect_verify(). They never reach the browser.
+     */
+    public function generate_receivify_connect_html($key, $data) {
+        $connected = (string) $this->get_option('api_key', '') !== '' && (string) $this->get_option('webhook_secret', '') !== '';
+        $email = wp_get_current_user() ? (string) wp_get_current_user()->user_email : '';
+        ob_start();
+        ?>
+        <tr valign="top">
+            <th scope="row" class="titledesc"><?php echo esc_html($data['title']); ?></th>
+            <td class="forminp receivify-tools receivify-connect" data-receivify-connect>
+                <?php if ($connected) : ?>
+                <p class="description"><?php esc_html_e('This store is connected. Connect again to replace the saved API key (the old Connect key for this store stops working).', 'receivify-payments'); ?></p>
+                <?php endif; ?>
+                <p data-receivify-connect-step="email">
+                    <label for="receivify-connect-email" class="screen-reader-text"><?php esc_html_e('Your Receivify email', 'receivify-payments'); ?></label>
+                    <input type="email" id="receivify-connect-email" class="regular-text" autocomplete="email" value="<?php echo esc_attr($email); ?>" placeholder="<?php esc_attr_e('Your Receivify email', 'receivify-payments'); ?>">
+                    <button type="button" class="button button-primary" data-receivify-connect-start><?php echo $connected ? esc_html__('Connect again', 'receivify-payments') : esc_html__('Connect', 'receivify-payments'); ?></button>
+                </p>
+                <p data-receivify-connect-step="code" hidden>
+                    <label for="receivify-connect-code" class="screen-reader-text"><?php esc_html_e('6-digit code from the email', 'receivify-payments'); ?></label>
+                    <input type="text" id="receivify-connect-code" inputmode="numeric" autocomplete="one-time-code" maxlength="6" size="8" placeholder="<?php esc_attr_e('6-digit code', 'receivify-payments'); ?>">
+                    <span data-receivify-connect-totp hidden>
+                        <label for="receivify-connect-totp" class="screen-reader-text"><?php esc_html_e('Two-factor code', 'receivify-payments'); ?></label>
+                        <input type="text" id="receivify-connect-totp" inputmode="numeric" autocomplete="one-time-code" maxlength="8" size="10" placeholder="<?php esc_attr_e('Two-factor code', 'receivify-payments'); ?>">
+                    </span>
+                    <button type="button" class="button button-primary" data-receivify-connect-verify><?php esc_html_e('Finish connecting', 'receivify-payments'); ?></button>
+                </p>
+                <p class="description"><?php esc_html_e('We email you a one-time code. No account yet? Create one at receivify.io first. The key and secret are sent to this server once over HTTPS and stored in these settings; you can still paste them by hand below.', 'receivify-payments'); ?></p>
+                <ul class="receivify-tools__result" data-receivify-tool-result aria-live="polite"></ul>
+            </td>
+        </tr>
+        <?php
+        return ob_get_clean();
+    }
+
+    public function validate_receivify_connect_field($key, $value) {
         return '';
     }
 
@@ -1182,13 +1264,15 @@ class WC_Gateway_Receivify extends WC_Payment_Gateway {
             if (!is_wp_error($state) && isset($state['status'])) {
                 $open = self::is_live($state);
                 $money_seen = isset($state['amount_received']) && (string) $state['amount_received'] !== '0';
-                if ($open && ($current_ticker === $ticker || $current_ticker === '' || $money_seen || $state['status'] !== 'pending')) {
+                // 1.7.1: the order total changed since this invoice was made: never reuse its price.
+                $covers = self::paid_problem($order, array('id' => $current_id) + $state) === '';
+                if ($open && ((($current_ticker === $ticker || $current_ticker === '') && $covers) || $money_seen || $state['status'] !== 'pending')) {
                     Receivify_Order_Payment::record($order, $state);
                     return $state;   // still payable (or already being paid): reuse it
                 }
                 if ($open) {
                     // Pending, nothing received, and the customer chose another
-                    // coin: close the old one so only one address is live. A
+                    // coin (or the order total changed): close the old one so only one address is live. A
                     // refusal means a payment just arrived — keep that invoice.
                     $cancel = $this->api('POST', '/api/v1/invoices/' . rawurlencode($current_id) . '/cancel');
                     if (is_wp_error($cancel)) return $state;
@@ -1199,6 +1283,7 @@ class WC_Gateway_Receivify extends WC_Payment_Gateway {
             // deterministic, so Receivify replays rather than duplicating.
         }
 
+        $made_for = array((string) $order->get_total(), (string) $order->get_currency());
         $data = null;
         for ($try = 0; $try < 2; $try++) {
             $data = $this->create_invoice($order, $ticker, $attempt);
@@ -1212,6 +1297,13 @@ class WC_Gateway_Receivify extends WC_Payment_Gateway {
         if (empty($data['id'])) return new WP_Error('bad_response', __('No invoice returned.', 'receivify-payments'));
 
         $order->update_meta_data('_receivify_invoice_id', $data['id']);
+        $terms = $order->get_meta(self::TERMS_META);
+        $terms = is_array($terms) ? $terms : array();
+        // A replayed invoice keeps the total it was first made for.
+        if (!isset($terms[$data['id']])) {
+            $terms[$data['id']] = array($made_for[0], $made_for[1]);
+            $order->update_meta_data(self::TERMS_META, array_slice($terms, -20, null, true));
+        }
         $order->update_meta_data('_receivify_ticker', $ticker);
         $order->update_meta_data('_receivify_attempt', $attempt);
         $order->save();
@@ -1281,6 +1373,11 @@ class WC_Gateway_Receivify extends WC_Payment_Gateway {
             'metadata' => array('order_id' => $order->get_id(), 'source' => 'woocommerce', 'attempt' => $attempt),
         );
         if ($coin[1]) $body['chain'] = $coin[1];
+        // 1.7.0: per-invoice payment rules, only when set here (empty = the account's own setting).
+        $tolerance = self::clamp_tolerance($this->get_option('underpay_tolerance_pct', ''));
+        if ($tolerance !== '') $body['underpay_tolerance_pct'] = $tolerance;
+        $expiry = (string) $this->get_option('expires_in_minutes', '');
+        if ($expiry !== '' && is_numeric($expiry)) $body['expires_in_minutes'] = max(15, min(1440, (int) $expiry));
         // Back to the store after paying (hosted checkout only). https only —
         // Receivify refuses anything else, so a plain-http dev store omits them.
         $return = $this->paid_url($order);
@@ -1739,7 +1836,8 @@ class WC_Gateway_Receivify extends WC_Payment_Gateway {
         // changes key order and escaping, and the HMAC will not match.
         $body = file_get_contents('php://input');
         $body = is_string($body) ? $body : '';
-        $header = isset($_SERVER['HTTP_X_RECEIVIFY_SIGNATURE']) ? (string) wp_unslash($_SERVER['HTTP_X_RECEIVIFY_SIGNATURE']) : ''; // phpcs:ignore WordPress.Security.ValidatedSanitizedInput.InputNotSanitized -- compared with hash_equals, never output.
+        $header = isset($_SERVER['HTTP_X_RECEIVIFY_SIGNATURE']) ? sanitize_text_field(wp_unslash($_SERVER['HTTP_X_RECEIVIFY_SIGNATURE'])) : '';
+        $header = (string) preg_replace('/[^A-Za-z0-9=,]/', '', $header);   // "t=<unix>,v1=<hex>" only
         if (!$this->verify_signature($body, $header)) {
             self::record_health('bad_signature');
             Receivify_Logger::log('warning', 'Webhook rejected: bad or missing signature.', array('bytes' => strlen($body), 'has_header' => $header !== ''));
@@ -1748,7 +1846,8 @@ class WC_Gateway_Receivify extends WC_Payment_Gateway {
             exit;
         }
 
-        $event = json_decode($body, true);
+        // The raw body was only needed for the HMAC above; everything used from here on is sanitized.
+        $event = Receivify_Api::sanitize_payload(json_decode($body, true));
         if (!is_array($event) || empty($event['event'])) {
             self::record_health('bad_envelope');
             status_header(400);
@@ -1756,7 +1855,13 @@ class WC_Gateway_Receivify extends WC_Payment_Gateway {
             exit;
         }
 
-        $type = (string) $event['event'];
+        $type = (string) preg_replace('/[^a-z0-9._\-]/', '', strtolower((string) $event['event']));
+        if ($type === '') {
+            self::record_health('bad_envelope');
+            status_header(400);
+            echo 'bad envelope';
+            exit;
+        }
         $sequence = isset($event['sequence']) ? (int) $event['sequence'] : 0;
         $data = (isset($event['data']) && is_array($event['data'])) ? $event['data'] : array();
         $order_id = isset($data['reference']) ? (int) self::order_id_from_reference((string) $data['reference']) : 0;
@@ -1780,13 +1885,15 @@ class WC_Gateway_Receivify extends WC_Payment_Gateway {
                 $this->apply_event($order, $type, $data);
                 if (strpos($type, 'invoice.') === 0) {
                     $status = isset($data['status']) && is_string($data['status']) ? $data['status'] : substr($type, 8);
+                    // Paid, but not enough for this order (1.7.1): never announced as paid.
+                    if (in_array($status, array('paid', 'swept'), true) && !$order->is_paid() && self::paid_problem($order, $data) !== '') $status = 'review';
                     /**
                      * A signed, de-duplicated webhook changed this order's payment status.
                      * Runs after the plugin has updated the order.
                      *
                      * @since 1.6.0
                      * @param WC_Order $order  The order (re-read: reflects the plugin's change).
-                     * @param string   $status The invoice status: confirming, partial, paid, swept, expired, cancelled, failed…
+                     * @param string   $status The invoice status: confirming, partial, paid, swept, review (paid, but not enough for this order), expired, cancelled, failed…
                      * @param array    $data   The webhook's `data` (the invoice), plus `event` (e.g. invoice.paid).
                      */
                     do_action('receivify_payment_status', wc_get_order($order->get_id()), $status, array_merge($data, array('event' => $type)));
@@ -1823,8 +1930,62 @@ class WC_Gateway_Receivify extends WC_Payment_Gateway {
         });
     }
 
+    /** The order total and currency an invoice was made for, by invoice id (1.7.1). */
+    const TERMS_META = '_receivify_invoice_terms';
+
+    /**
+     * '' when a price in $currency covers the order's current total, else why not.
+     * One cent of rounding is allowed.
+     */
+    private static function price_problem($order, $price, $currency) {
+        $currency = strtoupper(trim((string) $currency));
+        $total = $order->get_total();
+        if ($currency === '' || !is_numeric($price) || !is_numeric($total)) return __('its price is unknown', 'receivify-payments');
+        if ($currency !== strtoupper((string) $order->get_currency()) || round((float) $price * 100) + 1 < round((float) $total * 100)) {
+            /* translators: 1: invoice price, 2: order total */
+            return sprintf(__('invoice for %1$s, order total %2$s', 'receivify-payments'), $price . ' ' . $currency, $total . ' ' . $order->get_currency());
+        }
+        return '';
+    }
+
+    /**
+     * Does this paid invoice cover the order as it is NOW? (1.7.1) The total can
+     * change after an invoice was made, and the earlier link stays payable.
+     * Covered: the invoice was made for this total (a store may lower the price
+     * it sends with `receivify_invoice_request`), or its own locked price
+     * reaches the total. Anything else, a missing price included, is not.
+     */
+    private static function paid_problem($order, array $invoice) {
+        $id = isset($invoice['id']) ? (string) $invoice['id'] : '';
+        $terms = $order->get_meta(self::TERMS_META);
+        if ($id !== '' && is_array($terms) && isset($terms[$id][0], $terms[$id][1])
+            && self::price_problem($order, $terms[$id][0], $terms[$id][1]) === '') return '';
+        return self::price_problem($order, isset($invoice['amount_fiat']) ? $invoice['amount_fiat'] : '', isset($invoice['fiat_currency']) ? $invoice['fiat_currency'] : '');
+    }
+
+    /** A part payment: `partial_expired` status or a `partial_settlement` field. Never paid. (1.7.2) */
+    private static function is_partial_payload(array $data) {
+        return (isset($data['status']) && $data['status'] === 'partial_expired') || isset($data['partial_settlement']);
+    }
+
+    /**
+     * Does the payload agree with a "paid" event name? (1.7.2) The same rule as
+     * Receivify::isPaidEvent() in the PHP SDK: the status must be paid or swept;
+     * without one, invoice.paid / invoice.swept count and sweep.sent does not.
+     */
+    private static function is_paid_payload($type, array $data) {
+        if (self::is_partial_payload($data)) return false;
+        $status = isset($data['status']) && is_string($data['status']) ? $data['status'] : '';
+        if ($status === '') return $type !== 'sweep.sent';
+        return $status === 'paid' || $status === 'swept';
+    }
+
     /** Apply one (new) webhook event to its order. */
     private function apply_event($order, $type, $data) {
+        if (in_array($type, array('invoice.paid', 'invoice.swept', 'sweep.sent'), true) && !self::is_paid_payload($type, $data)) {
+            if (!self::is_partial_payload($data)) return;
+            $type = 'invoice.partial_expired';   // money was forwarded, but the invoice is underpaid
+        }
         $invoice_id = isset($data['id']) ? (string) $data['id'] : '';
         // An event for an EARLIER attempt (its invoice expired, the
         // customer retried) must not cancel the order the new attempt is
@@ -1833,7 +1994,15 @@ class WC_Gateway_Receivify extends WC_Payment_Gateway {
         $superseded = $current !== '' && $invoice_id !== '' && $invoice_id !== $current;
 
         if (in_array($type, array('invoice.paid', 'invoice.swept', 'sweep.sent'), true)) {
-            if (!$order->is_paid()) {
+            $problem = self::is_protected($order) ? '' : self::paid_problem($order, $data);
+            if ($problem !== '') {
+                // 1.7.1: the invoice does not cover the order as it is now. Real
+                // money arrived, but it does not pay this order: a person decides.
+                /* translators: 1: invoice id, 2: why it does not cover the order */
+                $message = sprintf(__('Receivify: invoice %1$s was paid, but it does not cover this order (%2$s). Do not ship. Needs a human.', 'receivify-payments'), $invoice_id, $problem);
+                if ($type === 'invoice.paid' && !$order->has_status('on-hold')) $order->update_status('on-hold', $message);
+                else $this->note($order, $message);
+            } elseif (!$order->is_paid()) {
                 $order->payment_complete($invoice_id);
                 /* translators: %s: event name */
                 $this->note($order, sprintf(__('Receivify: payment confirmed on-chain (%s).', 'receivify-payments'), $type));

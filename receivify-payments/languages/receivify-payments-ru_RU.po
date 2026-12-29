@@ -1,0 +1,1874 @@
+# Receivify Payments translation (ru_RU). Distributed under the GPLv2 or later license, like the plugin.
+msgid ""
+msgstr "Project-Id-Version: Receivify Payments 1.7.0\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nLanguage: ru_RU\nPlural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\nX-Domain: receivify-payments\n"
+
+msgid "Payment emails to your customers"
+msgstr "Письма клиентам о платежах"
+
+msgid "Your branding instead of Receivify's"
+msgstr "Ваш бренд вместо Receivify"
+
+msgid "Emails from your own domain"
+msgstr "Письма с вашего собственного домена"
+
+#. translators: %s: fee, e.g. "1%"
+msgid "%s fee"
+msgstr "Комиссия %s"
+
+#. translators: 1: amount in dollars, 2: lower fee, e.g. "0.65%"
+msgid "%1$s more this month for %2$s."
+msgstr "Ещё %1$s в этом месяце при комиссии %2$s."
+
+msgid "Progress to the next fee level"
+msgstr "Прогресс до следующего уровня комиссии"
+
+#. translators: %s: number of credits
+msgid "Credits left: %s"
+msgstr "Осталось кредитов: %s"
+
+msgid "Unlocked"
+msgstr "Открыто"
+
+msgid "Locked"
+msgstr "Закрыто"
+
+msgid "Progress"
+msgstr "Прогресс"
+
+msgid "Settings"
+msgstr "Настройки"
+
+msgid "How to unlock"
+msgstr "Как открыть"
+
+#. translators: 1: number of networks ready, 2: number of networks without an address
+msgid "%1$d networks ready, %2$d without an address"
+msgstr "Сетей готово: %1$d, без адреса: %2$d"
+
+#. translators: %d: number of held payments
+msgid "%d payment is held until you confirm a payout address."
+msgid_plural "%d payments are held until you confirm a payout address."
+msgstr[0] "%d платёж удерживается, пока вы не подтвердите адрес для выплат."
+msgstr[1] "%d платежа удерживаются, пока вы не подтвердите адрес для выплат."
+msgstr[2] "%d платежей удерживаются, пока вы не подтвердите адрес для выплат."
+
+msgid "Payouts"
+msgstr "Выплаты"
+
+#. translators: %s: date and time
+msgid "Last update sent %s"
+msgstr "Последнее обновление отправлено: %s"
+
+#. translators: %s: date and time
+msgid "No update sent yet"
+msgstr "Обновления ещё не отправлялись"
+
+#. translators: %d: failed deliveries in the last 24 hours
+msgid "Failing: %d failed in the last 24 hours. Check the webhook secret on this page and the webhook address in your dashboard."
+msgstr "Сбои: за последние 24 часа неудачных доставок — %d. Проверьте секрет webhook на этой странице и адрес webhook в вашей панели."
+
+msgid "Payment updates"
+msgstr "Обновления платежей"
+
+#. translators: 1: number of payments, 2: volume in dollars
+msgid "%1$s payments, %2$s in the last 30 days"
+msgstr "Платежей: %1$s, за последние 30 дней: %2$s"
+
+#. translators: %s: date and time
+msgid "Last payment %s"
+msgstr "Последний платёж: %s"
+
+msgid "Activity"
+msgstr "Активность"
+
+msgid "Open"
+msgstr "Открыть"
+
+msgid "Dashboard"
+msgstr "Панель"
+
+msgid "Payout addresses"
+msgstr "Адреса для выплат"
+
+msgid "Plan and billing"
+msgstr "Тариф и оплата"
+
+msgid "Webhooks"
+msgstr "Webhooks"
+
+msgid "Customer emails"
+msgstr "Письма клиентам"
+
+msgid "Refresh"
+msgstr "Обновить"
+
+#. translators: %d: number of coins selected
+msgid "%d selected"
+msgstr "Выбрано: %d"
+
+msgid "Testing…"
+msgstr "Проверка…"
+
+msgid "Sending…"
+msgstr "Отправка…"
+
+msgid "Importing…"
+msgstr "Импорт…"
+
+msgid "Request failed. Check your connection and try again."
+msgstr "Запрос не выполнен. Проверьте подключение и повторите попытку."
+
+msgid "Replace the current non-secret settings with the imported ones?"
+msgstr "Заменить текущие несекретные настройки импортированными?"
+
+msgid "Sections"
+msgstr "Разделы"
+
+msgid "No coin matches."
+msgstr "Подходящих монет нет."
+
+msgid "Refreshing…"
+msgstr "Обновление…"
+
+msgid "Connecting…"
+msgstr "Подключение…"
+
+msgid "Your session expired. Reload the page and try again."
+msgstr "Сессия истекла. Перезагрузите страницу и повторите попытку."
+
+msgid "You are not allowed to do this."
+msgstr "У вас нет прав на это действие."
+
+msgid "Save an API key first."
+msgstr "Сначала сохраните ключ API."
+
+msgid "The API key does not look like rcv_live_… — check it was pasted whole."
+msgstr "Ключ API не похож на rcv_live_… — проверьте, что он вставлен целиком."
+
+#. translators: %s: error message from Receivify
+msgid "Account: %s"
+msgstr "Аккаунт: %s"
+
+#. translators: 1: account email, 2: currency code, 3: fee percentage
+msgid "Connected to %1$s (display currency %2$s, fee %3$s)."
+msgstr "Подключено к %1$s (валюта отображения %2$s, комиссия %3$s)."
+
+msgid "Could not read the live coin list (GET /api/v1/assets)."
+msgstr "Не удалось получить актуальный список монет (GET /api/v1/assets)."
+
+#. translators: 1: number of coins, 2: comma-separated coin names
+msgid "%1$d accepted coin(s) can settle now: %2$s"
+msgstr "Принимаемых монет, доступных для расчёта сейчас: %1$d — %2$s"
+
+#. translators: %s: comma-separated coin names
+msgid "Hidden from customers (your account cannot settle them right now): %s"
+msgstr "Скрыто от клиентов (ваш аккаунт сейчас не может выполнять по ним расчёты): %s"
+
+msgid "No webhook secret saved: orders will never be marked paid."
+msgstr "Секрет webhook не сохранён: заказы никогда не будут отмечены как оплаченные."
+
+msgid "The webhook secret does not look like whsec_… (32 characters after the prefix)."
+msgstr "Секрет webhook не похож на whsec_… (после префикса должно быть 32 символа)."
+
+msgid "Webhook secret format looks right."
+msgstr "Формат секрета webhook выглядит верным."
+
+msgid "The previous webhook secret does not look like whsec_…."
+msgstr "Предыдущий секрет webhook не похож на whsec_…."
+
+#. translators: %s: webhook URL
+msgid "Webhook URL to register in Receivify: %s"
+msgstr "Адрес webhook для регистрации в Receivify: %s"
+
+#. translators: %s: webhook URL
+msgid "Register %s as a webhook endpoint in Receivify first, then try again."
+msgstr "Сначала зарегистрируйте %s как endpoint webhook в Receivify, затем повторите попытку."
+
+#. translators: %d: HTTP status
+msgid "Delivered: your store answered HTTP %d."
+msgstr "Доставлено: ваш магазин ответил HTTP %d."
+
+msgid "Your store answered 401 (bad signature): the saved webhook secret does not match the account's, or the server clock is more than 5 minutes off."
+msgstr "Ваш магазин ответил 401 (неверная подпись): сохранённый секрет webhook не совпадает с секретом аккаунта либо часы сервера отстают или спешат более чем на 5 минут."
+
+#. translators: %s: HTTP status or error
+msgid "Not delivered: %s."
+msgstr "Не доставлено: %s."
+
+msgid "Receivify sent nothing."
+msgstr "Receivify ничего не отправил."
+
+msgid "Enter the email address of your Receivify account."
+msgstr "Введите адрес электронной почты вашего аккаунта Receivify."
+
+msgid "Connect needs an https Receivify address (More options → Receivify address)."
+msgstr "Для подключения нужен https-адрес Receivify (Дополнительные параметры → Адрес Receivify)."
+
+msgid "Unreadable response from Receivify."
+msgstr "Не удалось прочитать ответ Receivify."
+
+#. translators: %s: email address
+msgid "If %s has a Receivify account, a 6-digit code is on its way. Enter it below (it expires in 10 minutes)."
+msgstr "Если у %s есть аккаунт Receivify, на почту отправлен 6-значный код. Введите его ниже (код действует 10 минут)."
+
+msgid "That attempt expired. Click Connect again."
+msgstr "Время попытки истекло. Нажмите «Подключить» ещё раз."
+
+msgid "Enter the 6-digit code from the email."
+msgstr "Введите 6-значный код из письма."
+
+msgid "This account uses two-factor sign-in: also enter a code from your authenticator app."
+msgstr "Для этого аккаунта включена двухфакторная аутентификация: введите также код из приложения-аутентификатора."
+
+#. translators: %s: account email
+msgid "Connected to %s. The API key and webhook secret are saved. Reloading…"
+msgstr "Подключено к %s. Ключ API и секрет webhook сохранены. Перезагрузка…"
+
+msgid "Receivify is hidden at checkout."
+msgstr "Receivify скрыт на странице оформления заказа."
+
+msgid "Customers cannot pay because none of your accepted coins has a payout address. To fix it: add a payout address for at least one coin in your Receivify dashboard (for safety it cannot be changed from the store), then click Refresh in Receivify settings → Connection → \"Where your money goes\"."
+msgstr "Клиенты не могут оплатить заказ, потому что ни для одной из принимаемых вами монет не указан адрес для выплат. Как исправить: добавьте адрес для выплат хотя бы для одной монеты в панели Receivify (из соображений безопасности его нельзя изменить из магазина), затем нажмите «Обновить» в Настройки Receivify → Подключение → «Куда поступают ваши деньги»."
+
+msgid "Open the Receivify dashboard"
+msgstr "Открыть панель Receivify"
+
+msgid "Open Receivify settings"
+msgstr "Открыть настройки Receivify"
+
+msgid "The Receivify gateway is not loaded."
+msgstr "Шлюз Receivify не загружен."
+
+msgid "Sample product"
+msgstr "Пример товара"
+
+msgid "Another sample"
+msgstr "Ещё один пример"
+
+#. translators: %s: design name
+msgid "Preview: %s"
+msgstr "Предпросмотр: %s"
+
+msgid "Preview controls"
+msgstr "Управление предпросмотром"
+
+msgid "Preview (your theme's header and footer will surround this on the real page)"
+msgstr "Предпросмотр (на реальной странице вокруг будут шапка и подвал вашей темы)"
+
+msgid "Design"
+msgstr "Дизайн"
+
+msgid "State"
+msgstr "Состояние"
+
+msgid "Waiting"
+msgstr "Ожидание"
+
+msgid "Wallet sent"
+msgstr "Кошелёк отправил"
+
+msgid "Confirming"
+msgstr "Подтверждение"
+
+msgid "Paid"
+msgstr "Оплачено"
+
+msgid "Expired"
+msgstr "Истекло"
+
+msgid "Sample data only. Nothing is sent to Receivify; do not pay the sample address."
+msgstr "Только пример данных. В Receivify ничего не отправляется; не оплачивайте пример адреса."
+
+msgid "That is not valid JSON."
+msgstr "Это некорректный JSON."
+
+#. translators: %d: number of settings
+msgid "%d settings imported. Reloading…"
+msgstr "Настроек импортировано: %d. Перезагрузка…"
+
+msgid "Not reported by this Receivify version"
+msgstr "Эта версия Receivify не сообщает"
+
+msgid "Yes"
+msgstr "Да"
+
+msgid "No"
+msgstr "Нет"
+
+msgid "Plugin version"
+msgstr "Версия плагина"
+
+msgid "Settings version"
+msgstr "Версия настроек"
+
+msgid "Enabled"
+msgstr "Включено"
+
+msgid "API URL"
+msgstr "URL API"
+
+msgid "API key saved"
+msgstr "Ключ API сохранён"
+
+msgid "Webhook secret"
+msgstr "Секрет webhook"
+
+msgid "Saved, format OK"
+msgstr "Сохранён, формат верный"
+
+msgid "Saved, format WRONG"
+msgstr "Сохранён, формат НЕВЕРНЫЙ"
+
+msgid "Webhook URL"
+msgstr "URL webhook"
+
+msgid "Last webhook received"
+msgstr "Последний полученный webhook"
+
+msgid "Never"
+msgstr "Никогда"
+
+msgid "Last webhook result"
+msgstr "Результат последнего webhook"
+
+msgid "Checkout display"
+msgstr "Отображение при оформлении заказа"
+
+msgid "Payment page design"
+msgstr "Дизайн страницы оплаты"
+
+msgid "Return after payment"
+msgstr "Возврат после оплаты"
+
+msgid "Button only"
+msgstr "Только кнопка"
+
+msgid "Payout-ready coins"
+msgstr "Монеты, готовые к выплате"
+
+msgid "Accepted coins"
+msgstr "Принимаемые монеты"
+
+msgid "Sandbox (testnet coins)"
+msgstr "Песочница (монеты тестовой сети)"
+
+msgid "Debug log"
+msgstr "Журнал отладки"
+
+msgid "HPOS (custom order tables) in use"
+msgstr "HPOS (пользовательские таблицы заказов) используется"
+
+msgid "Store token"
+msgstr "Токен магазина"
+
+msgid "Receivify"
+msgstr "Receivify"
+
+#. translators: %d: HTTP status code
+msgid "Receivify returned HTTP %d."
+msgstr "Receivify вернул HTTP %d."
+
+msgid "Popular"
+msgstr "Популярные"
+
+msgid "Stablecoins"
+msgstr "Стейблкоины"
+
+msgid "Bitcoin & payments coins"
+msgstr "Bitcoin и платёжные монеты"
+
+msgid "Ethereum & L2 native"
+msgstr "Ethereum и нативные монеты L2"
+
+msgid "DeFi & other tokens"
+msgstr "DeFi и другие токены"
+
+msgid "Wrapped & bridged"
+msgstr "Обёрнутые и мостовые"
+
+msgid "Meme"
+msgstr "Мем-монеты"
+
+msgid "Testnet (sandbox)"
+msgstr "Тестовая сеть (песочница)"
+
+msgid "Original"
+msgstr "Оригинальный"
+
+msgid "The standard page: QR code next to the amount and address. Default."
+msgstr "Стандартная страница: QR-код рядом с суммой и адресом. По умолчанию."
+
+msgid "Classic card"
+msgstr "Классическая карточка"
+
+msgid "One centred box: QR code on top, amount and address below."
+msgstr "Один блок по центру: QR-код сверху, сумма и адрес ниже."
+
+msgid "Split"
+msgstr "Разделённый"
+
+msgid "Order summary on the left, payment on the right. Stacks on narrow screens."
+msgstr "Состав заказа слева, оплата справа. На узких экранах блоки идут друг под другом."
+
+msgid "Receipt"
+msgstr "Чек"
+
+msgid "Looks like a paper receipt listing the order and the amount to pay."
+msgstr "Выглядит как бумажный чек со списком заказа и суммой к оплате."
+
+msgid "Steps"
+msgstr "Шаги"
+
+msgid "Shows the payment as three steps: Send, Confirming, Paid."
+msgstr "Показывает оплату в три шага: отправка, подтверждение, оплачено."
+
+msgid "Compact"
+msgstr "Компактный"
+
+msgid "Small and tidy, for narrow themes. The QR code opens when tapped."
+msgstr "Небольшой и аккуратный, для узких тем. QR-код открывается по нажатию."
+
+#. translators: 1: transaction id, 2: amount and coin, e.g. "25.123 USDC", 3: network, e.g. "Base"
+msgid "Receivify: payment transaction %1$s (%2$s on %3$s)."
+msgstr "Receivify: транзакция платежа %1$s (%2$s в сети %3$s)."
+
+msgid "View on the block explorer"
+msgstr "Посмотреть в обозревателе блоков"
+
+msgid "Receivify payment"
+msgstr "Платёж Receivify"
+
+msgid "No payment recorded yet. Details appear here when Receivify reports the payment."
+msgstr "Платёж пока не зафиксирован. Сведения появятся здесь, когда Receivify сообщит о платеже."
+
+msgid "Order total (locked)"
+msgstr "Сумма заказа (зафиксирована)"
+
+#. translators: 1: amount and coin, e.g. "25.123 USDC", 2: network, e.g. "Base"
+msgid "Crypto amount"
+msgstr "Сумма в криптовалюте"
+
+#. translators: 1: amount and coin, e.g. "25.123 USDC", 2: network, e.g. "Base"
+msgid "%1$s on %2$s"
+msgstr "%1$s в сети %2$s"
+
+msgid "Received"
+msgstr "Получено"
+
+msgid "Status"
+msgstr "Статус"
+
+msgid "Paid at"
+msgstr "Оплачено"
+
+msgid "Transactions"
+msgstr "Транзакции"
+
+msgid "Forwarded to the store"
+msgstr "Переведено в магазин"
+
+msgid "Each order gets its own deposit address, so every payment can be matched to its order. Receivify then forwards the payment to the store's wallet automatically; the forward transaction is shown here once it is sent."
+msgstr "Для каждого заказа создаётся отдельный адрес для депозита, поэтому каждый платёж можно сопоставить с заказом. Затем Receivify автоматически переводит платёж на кошелёк магазина; транзакция перевода отображается здесь после отправки."
+
+msgid "Each order gets its own deposit address, so every payment is matched to its order. Receivify forwards it to your wallet automatically; the forward transaction appears here once it is sent."
+msgstr "Для каждого заказа создаётся отдельный адрес для депозита, поэтому каждый платёж сопоставляется с заказом. Receivify автоматически переводит его на ваш кошелёк; транзакция перевода появится здесь после отправки."
+
+msgid "No transaction seen yet."
+msgstr "Транзакций пока не видно."
+
+msgid "Copied"
+msgstr "Скопировано"
+
+msgid "Copy"
+msgstr "Копировать"
+
+msgid "Awaiting payment"
+msgstr "Ожидает оплаты"
+
+msgid "Payment detected, confirming"
+msgstr "Платёж обнаружен, идёт подтверждение"
+
+msgid "Underpaid"
+msgstr "Недоплата"
+
+msgid "Cancelled"
+msgstr "Отменён"
+
+msgid "Failed"
+msgstr "Не удался"
+
+#. translators: 1: confirmations so far, 2: confirmations needed
+msgid "Confirmed"
+msgstr "Подтверждено"
+
+#. translators: 1: confirmations so far, 2: confirmations needed translators: 1: confirmations so far, 2: confirmations needed. Keep %1$d and %2$d.
+msgid "%1$d of %2$d confirmations"
+msgstr "Подтверждений: %1$d из %2$d"
+
+#. translators: %s: the missing amount, e.g. "0.5 USDC ($0.50)"
+msgid "Underpaid: %s short."
+msgstr "Недоплата: не хватает %s."
+
+#. translators: %s: the extra amount, e.g. "0.5 USDC ($0.50)"
+msgid "Overpaid: %s extra."
+msgstr "Переплата: лишние %s."
+
+msgid "No API key saved."
+msgstr "Ключ API не сохранён."
+
+msgid "Do not change the status (note only)"
+msgstr "Не менять статус (только примечание)"
+
+msgid "WooCommerce default (Processing, or Completed for virtual/downloadable orders)"
+msgstr "По умолчанию WooCommerce (Обработка или Выполнен для виртуальных и загружаемых заказов)"
+
+msgctxt "Order status"
+msgid "Processing"
+msgstr "Обработка"
+
+msgctxt "Order status"
+msgid "Completed"
+msgstr "Выполнен"
+
+msgctxt "Order status"
+msgid "On hold"
+msgstr "На удержании"
+
+msgctxt "Order status"
+msgid "Failed"
+msgstr "Неудачно"
+
+msgctxt "Order status"
+msgid "Cancelled"
+msgstr "Отменён"
+
+msgid "Connection"
+msgstr "Подключение"
+
+msgid "Coins"
+msgstr "Монеты"
+
+msgid "Checkout"
+msgstr "Оформление заказа"
+
+msgid "Appearance"
+msgstr "Внешний вид"
+
+msgid "Order handling"
+msgstr "Обработка заказов"
+
+msgid "Advanced"
+msgstr "Дополнительно"
+
+msgid "Your Receivify account"
+msgstr "Ваш аккаунт Receivify"
+
+msgid "Click Connect and sign in with your email and a one-time code: the API key and webhook secret are created and saved for you. Or paste them from your Receivify dashboard, click Save changes, then click Test connection."
+msgstr "Нажмите «Подключить» и войдите с помощью почты и одноразового кода: ключ API и секрет webhook будут созданы и сохранены автоматически. Или вставьте их из панели Receivify, нажмите «Сохранить изменения», затем «Проверить подключение»."
+
+msgid "Offer crypto at checkout"
+msgstr "Предлагать криптовалюту при оформлении заказа"
+
+msgid "Customers see \"Pay with crypto\" as a payment option."
+msgstr "Клиенты увидят «Оплата криптовалютой» среди способов оплаты."
+
+msgid "Default: off. Turn it on once Test connection says everything is OK."
+msgstr "По умолчанию: выключено. Включите, когда проверка подключения покажет, что всё в порядке."
+
+msgid "Connect this store"
+msgstr "Подключить этот магазин"
+
+msgid "API key"
+msgstr "Ключ API"
+
+msgid "Starts with rcv_live_. Find it in your Receivify dashboard under Settings → API keys. It stays on your server and is never shown to customers."
+msgstr "Начинается с rcv_live_. Найдите его в панели Receivify: Настройки → Ключи API. Он хранится на вашем сервере и никогда не показывается клиентам."
+
+#. translators: %s: this store's webhook address
+msgid "Starts with whsec_. Lets this store check that payment updates really come from Receivify. In your Receivify dashboard, add a webhook for this address: %s"
+msgstr "Начинается с whsec_. Позволяет магазину проверять, что обновления платежей действительно приходят от Receivify. В панели Receivify добавьте webhook для этого адреса: %s"
+
+msgid "Starts with whsec_. Lets this store check that payment updates really come from Receivify."
+msgstr "Начинается с whsec_. Позволяет магазину проверять, что обновления платежей действительно приходят от Receivify."
+
+msgid "Check the connection"
+msgstr "Проверка подключения"
+
+msgid "Account summary"
+msgstr "Сводка по аккаунту"
+
+msgid "Where your money goes"
+msgstr "Куда поступают ваши деньги"
+
+msgid "Each coin is paid out to the address you set in your Receivify dashboard. Coins without an address are hidden from customers."
+msgstr "Каждая монета выплачивается на адрес, который вы указали в панели Receivify. Монеты без адреса скрыты от клиентов."
+
+msgid "Receivify address"
+msgstr "Адрес Receivify"
+
+msgid "Only change this if Receivify gave you a different address. Must start with https:// and be a public address. Default: https://receivify.io"
+msgstr "Меняйте, только если Receivify сообщил вам другой адрес. Он должен начинаться с https:// и быть публичным. По умолчанию: https://receivify.io"
+
+msgid "Old webhook secret (while switching)"
+msgstr "Старый секрет webhook (на время перехода)"
+
+msgid "Only for the 24 hours after you create a new webhook secret: paste the old one here so payments already under way still update. Empty it afterwards."
+msgstr "Только в течение 24 часов после создания нового секрета webhook: вставьте сюда старый, чтобы уже начатые платежи продолжали обновляться. Потом очистите поле."
+
+msgid "Which coins you accept"
+msgstr "Какие монеты вы принимаете"
+
+msgid "Tick the coins customers can pay with. A coin marked \"needs payout address\" stays hidden until you add an address for it in Receivify."
+msgstr "Отметьте монеты, которыми могут платить клиенты. Монета с пометкой «нужен адрес для выплат» остаётся скрытой, пока вы не добавите для неё адрес в Receivify."
+
+msgid "How customers pick a coin"
+msgstr "Как клиенты выбирают монету"
+
+msgid "Customers choose"
+msgstr "Клиенты выбирают сами"
+
+msgid "One coin only"
+msgstr "Только одна монета"
+
+msgid "They pick from the coins you tick below. Recommended."
+msgstr "Они выбирают из отмеченных ниже монет. Рекомендуется."
+
+msgid "No choice: every order is paid in the one coin you pick."
+msgstr "Без выбора: каждый заказ оплачивается той единственной монетой, которую вы выберете."
+
+msgid "The one coin"
+msgstr "Единственная монета"
+
+msgid "Every order is paid in this coin. Default: Bitcoin."
+msgstr "Каждый заказ оплачивается этой монетой. По умолчанию: Bitcoin."
+
+msgid "Each coin on its network, in groups. Coins your Receivify account cannot accept right now are hidden from customers automatically."
+msgstr "Каждая монета в своей сети, по группам. Монеты, которые ваш аккаунт Receivify сейчас не может принимать, автоматически скрываются от клиентов."
+
+msgid "Where customers pay"
+msgstr "Где клиенты платят"
+
+msgid "Choose whether customers pay on Receivify's secure page or stay on your store."
+msgstr "Выберите, платят ли клиенты на защищённой странице Receivify или остаются в вашем магазине."
+
+msgid "On Receivify's page"
+msgstr "На странице Receivify"
+
+msgid "On your store"
+msgstr "В вашем магазине"
+
+msgid "Customers go to a secure Receivify page to pay, then come back to your store. Default."
+msgstr "Клиенты переходят на защищённую страницу Receivify, платят и возвращаются в ваш магазин. По умолчанию."
+
+msgid "Customers stay on your site and pay on your order page instead of going to Receivify."
+msgstr "Клиенты остаются на вашем сайте и платят на странице заказа, не переходя в Receivify."
+
+msgid "WooCommerce order summary above the payment"
+msgstr "Состав заказа WooCommerce над блоком оплаты"
+
+msgid "Hide it"
+msgstr "Скрыть"
+
+msgid "Show it as cards"
+msgstr "Показать карточками"
+
+msgid "WooCommerce's own list (order number, date, total, payment method) is hidden, because the payment box already shows the order. Default."
+msgstr "Собственный список WooCommerce (номер заказа, дата, сумма, способ оплаты) скрыт, потому что блок оплаты уже показывает заказ. По умолчанию."
+
+msgid "Shows that list as a neat row of labelled cards in your theme's style, above the payment box."
+msgstr "Показывает этот список аккуратным рядом карточек с подписями в стиле вашей темы, над блоком оплаты."
+
+msgid "How the payment page looks when customers pay on your store. It sits inside your theme, between your own header and footer."
+msgstr "Как выглядит страница оплаты, когда клиенты платят в вашем магазине. Она вставляется в вашу тему между вашей шапкой и подвалом."
+
+msgid "Pick a card, then Save changes. \"Preview\" opens a sample with made-up data in a new tab. Colours and texts come from the Appearance tab. Default: Original."
+msgstr "Выберите карточку и нажмите «Сохранить изменения». «Предпросмотр» открывает в новой вкладке пример с вымышленными данными. Цвета и тексты берутся из вкладки «Внешний вид». По умолчанию: Оригинальный."
+
+msgid "After payment"
+msgstr "После оплаты"
+
+msgid "Where customers end up once they have paid."
+msgstr "Куда попадают клиенты после оплаты."
+
+msgid "Back to your store after"
+msgstr "Вернуться в магазин через"
+
+msgid "seconds"
+msgstr "сек."
+
+msgid "On Receivify's page, the \"Paid\" message shows this long before customers are sent back automatically. 0 = show a \"Back to store\" button instead. Default: 3 seconds."
+msgstr "На странице Receivify сообщение «Оплачено» показывается столько времени, после чего клиентов автоматически возвращают. 0 = вместо этого показать кнопку «Вернуться в магазин». По умолчанию: 3 секунды."
+
+msgid "Page they come back to"
+msgstr "Страница возврата"
+
+msgid "Your thank-you page"
+msgstr "Ваша страница благодарности"
+
+msgid "A page you choose"
+msgstr "Выбранная вами страница"
+
+msgid "WooCommerce's normal \"Order received\" page. Default."
+msgstr "Обычная страница WooCommerce «Заказ получен». По умолчанию."
+
+msgid "Any https page on your site, e.g. a special thank-you page."
+msgstr "Любая https-страница вашего сайта, например отдельная страница благодарности."
+
+msgid "Your page's address"
+msgstr "Адрес вашей страницы"
+
+msgid "e.g. https://yourshop.com/thanks/?order={order}. {order} becomes the order number and {key} the order key. Must start with https://."
+msgstr "Например, https://yourshop.com/thanks/?order={order}. {order} заменяется номером заказа, {key} — ключом заказа. Должен начинаться с https://."
+
+msgid "Live status"
+msgstr "Статус в реальном времени"
+
+msgid "Extra detail on the payment page on your store while the customer waits for their payment to go through. Only when customers pay on your store."
+msgstr "Дополнительные сведения на странице оплаты в вашем магазине, пока клиент ждёт прохождения платежа. Только если клиенты платят в вашем магазине."
+
+msgid "Transaction ID"
+msgstr "ID транзакции"
+
+msgid "Show the transaction ID once payment is seen."
+msgstr "Показывать ID транзакции, когда платёж замечен."
+
+msgid "A short version of the ID with a Copy button and a \"View on explorer\" link, so customers can see their payment on the network. Default: off."
+msgstr "Сокращённый ID с кнопкой «Копировать» и ссылкой «Посмотреть в обозревателе», чтобы клиенты могли увидеть свой платёж в сети. По умолчанию: выключено."
+
+msgid "Progress bar"
+msgstr "Индикатор выполнения"
+
+msgid "Show a confirmations progress bar."
+msgstr "Показывать индикатор подтверждений."
+
+msgid "e.g. \"2 of 6 confirmations\". For networks that finalise instead of counting (Ethereum, Solana, Tron…) it shows \"Waiting for the network to finalise\". Default: off."
+msgstr "Например, «2 из 6 подтверждений». Для сетей, которые завершают транзакции, а не считают подтверждения (Ethereum, Solana, Tron…), показывается «Ожидание завершения в сети». По умолчанию: выключено."
+
+msgid "Celebrate when paid"
+msgstr "Праздновать оплату"
+
+msgid "Nothing"
+msgstr "Ничего"
+
+msgid "Confetti"
+msgstr "Конфетти"
+
+msgid "Checkmark"
+msgstr "Галочка"
+
+msgid "Just the \"Payment received\" message. Default."
+msgstr "Только сообщение «Платёж получен». По умолчанию."
+
+msgid "A short burst of confetti (a checkmark for customers who prefer less motion)."
+msgstr "Короткий залп конфетти (галочка для клиентов, которые предпочитают меньше анимации)."
+
+msgid "A green tick that draws itself."
+msgstr "Зелёная галочка, которая рисуется сама."
+
+msgid "You can use {confirmations}, {required} and {txid}. Empty = the standard text."
+msgstr "Можно использовать {confirmations}, {required} и {txid}. Пусто = стандартный текст."
+
+msgid "Message: payment seen"
+msgstr "Сообщение: платёж замечен"
+
+msgid "Payment detected — waiting for confirmations."
+msgstr "Платёж обнаружен — ожидаем подтверждений."
+
+#. translators: %s: the list of placeholders
+msgid "Shown as soon as the payment appears on the network. %s"
+msgstr "Показывается, как только платёж появляется в сети. %s"
+
+msgid "Message: confirming"
+msgstr "Сообщение: подтверждение"
+
+#. translators: %s: the list of placeholders
+msgid "Shown once it has at least one confirmation, e.g. \"Confirming: {confirmations} of {required}\". %s"
+msgstr "Показывается, когда есть хотя бы одно подтверждение, например «Подтверждение: {confirmations} из {required}». %s"
+
+msgid "Message: paid"
+msgstr "Сообщение: оплачено"
+
+msgid "Payment received! Taking you to your order…"
+msgstr "Платёж получен! Переходим к вашему заказу…"
+
+#. translators: %s: the list of placeholders
+msgid "Shown when the payment is complete. %s"
+msgstr "Показывается, когда платёж завершён. %s"
+
+msgid "Message: time ran out"
+msgstr "Сообщение: время вышло"
+
+msgid "This payment window has closed."
+msgstr "Окно оплаты закрыто."
+
+#. translators: %s: the list of placeholders
+msgid "Shown when nobody paid in time. %s"
+msgstr "Показывается, если никто не оплатил вовремя. %s"
+
+msgid "At checkout"
+msgstr "При оформлении заказа"
+
+msgid "What customers see in your list of payment methods."
+msgstr "Что клиенты видят в списке способов оплаты."
+
+msgid "Name at checkout"
+msgstr "Название при оформлении"
+
+msgid "Pay with crypto"
+msgstr "Оплата криптовалютой"
+
+msgid "The name of this payment option, e.g. \"Pay with crypto\". Default: Pay with crypto."
+msgstr "Название этого способа оплаты, например «Оплата криптовалютой». По умолчанию: Оплата криптовалютой."
+
+msgid "Text under the name"
+msgstr "Текст под названием"
+
+msgid "Pay with Bitcoin, USDT, USDC or another cryptocurrency."
+msgstr "Оплатите Bitcoin, USDT, USDC или другой криптовалютой."
+
+msgid "One short sentence customers see when they choose crypto."
+msgstr "Одно короткое предложение, которое клиенты видят при выборе криптовалюты."
+
+msgid "Icon next to the name"
+msgstr "Значок рядом с названием"
+
+msgid "No icon"
+msgstr "Без значка"
+
+msgid "Coin logos"
+msgstr "Логотипы монет"
+
+msgid "My own image"
+msgstr "Моё изображение"
+
+msgid "Just the name. Default."
+msgstr "Только название. По умолчанию."
+
+msgid "Small logos of the first coins you accept."
+msgstr "Небольшие логотипы первых принимаемых вами монет."
+
+msgid "An image from a web address."
+msgstr "Изображение по веб-адресу."
+
+msgid "Image address"
+msgstr "Адрес изображения"
+
+msgid "An https image about 24 pixels high, e.g. one from your Media Library."
+msgstr "Изображение по https высотой около 24 пикселей, например из вашей медиатеки."
+
+msgid "Order button text"
+msgstr "Текст кнопки заказа"
+
+msgid "Place order"
+msgstr "Оформить заказ"
+
+msgid "Text on the order button when crypto is chosen, e.g. \"Continue to payment\". Empty keeps \"Place order\"."
+msgstr "Текст на кнопке заказа при выборе криптовалюты, например «Перейти к оплате». Пусто — остаётся «Оформить заказ»."
+
+msgid "Colours"
+msgstr "Цвета"
+
+msgid "By default everything uses your theme's font and colours. Set a colour only to change it."
+msgstr "По умолчанию используются шрифт и цвета вашей темы. Задавайте цвет, только если хотите его изменить."
+
+msgid "Light or dark"
+msgstr "Светлая или тёмная"
+
+msgid "Match my theme"
+msgstr "Как в моей теме"
+
+msgid "Dark"
+msgstr "Тёмная"
+
+msgid "Follow the device"
+msgstr "Как на устройстве"
+
+msgid "Uses your theme's colours. Best for most shops. Default."
+msgstr "Используются цвета вашей темы. Лучше всего для большинства магазинов. По умолчанию."
+
+msgid "Dark boxes with light text, for dark themes."
+msgstr "Тёмные блоки со светлым текстом, для тёмных тем."
+
+msgid "Dark when the customer's phone or computer is set to dark mode."
+msgstr "Тёмная, когда на телефоне или компьютере клиента включён тёмный режим."
+
+msgid "Main colour"
+msgstr "Основной цвет"
+
+msgid "Buttons and the chosen coin, e.g. your brand colour #2271b1. Button text turns black or white by itself so it stays readable. Empty = theme default."
+msgstr "Кнопки и выбранная монета, например цвет вашего бренда #2271b1. Текст на кнопках автоматически становится чёрным или белым, чтобы оставаться читаемым. Пусто = как в теме."
+
+msgid "Text colour"
+msgstr "Цвет текста"
+
+msgid "Empty = your theme's text colour."
+msgstr "Пусто = цвет текста вашей темы."
+
+msgid "Background colour"
+msgstr "Цвет фона"
+
+msgid "Behind the coin list and payment page. Empty = no background of its own."
+msgstr "Под списком монет и страницей оплаты. Пусто = без собственного фона."
+
+msgid "Coin list"
+msgstr "Список монет"
+
+msgid "How the coins look when customers choose one."
+msgstr "Как выглядят монеты при выборе."
+
+msgid "Layout"
+msgstr "Макет"
+
+msgid "Cards"
+msgstr "Карточки"
+
+msgid "List"
+msgstr "Список"
+
+msgid "Dropdown"
+msgstr "Выпадающий список"
+
+msgid "A grid of coin cards. Default."
+msgstr "Сетка карточек монет. По умолчанию."
+
+msgid "One coin per row."
+msgstr "Одна монета в строке."
+
+msgid "A single dropdown, saves space."
+msgstr "Один выпадающий список, экономит место."
+
+msgid "Show logos next to coins."
+msgstr "Показывать логотипы рядом с монетами."
+
+msgid "Default: on."
+msgstr "По умолчанию: включено."
+
+msgid "Network marks"
+msgstr "Метки сетей"
+
+msgid "Show a small network mark on tokens, e.g. the Tron mark on USDT, so customers pick the right network."
+msgstr "Показывать небольшую метку сети на токенах, например метку Tron на USDT, чтобы клиенты выбирали правильную сеть."
+
+msgid "Full coin names"
+msgstr "Полные названия монет"
+
+msgid "Show the full name under the symbol, e.g. \"Tether\" under USDT."
+msgstr "Показывать полное название под символом, например «Tether» под USDT."
+
+msgid "Default: off."
+msgstr "По умолчанию: выключено."
+
+msgid "Coin groups"
+msgstr "Группы монет"
+
+msgid "Sort coins into groups such as Popular and Stablecoins."
+msgstr "Разделять монеты на группы, например «Популярные» и «Стейблкоины»."
+
+msgid "Default: off. A search box appears by itself when more than 8 coins are shown."
+msgstr "По умолчанию: выключено. Поле поиска появляется само, когда показано больше 8 монет."
+
+msgid "Payment page"
+msgstr "Страница оплаты"
+
+msgid "What the payment page on your store shows (only when customers pay on your store, see the Checkout tab)."
+msgstr "Что показывает страница оплаты в вашем магазине (только если клиенты платят в вашем магазине, см. вкладку «Оформление заказа»)."
+
+msgid "QR code"
+msgstr "QR-код"
+
+msgid "Show a QR code customers can scan with their wallet app."
+msgstr "Показывать QR-код, который клиенты могут отсканировать в приложении кошелька."
+
+msgid "Copy buttons"
+msgstr "Кнопки копирования"
+
+msgid "Show \"Copy\" buttons next to the amount and address."
+msgstr "Показывать кнопки «Копировать» рядом с суммой и адресом."
+
+msgid "Time limit"
+msgstr "Лимит времени"
+
+msgid "Show how long the customer has left to pay."
+msgstr "Показывать, сколько времени осталось у клиента на оплату."
+
+msgid "Show the time limit as"
+msgstr "Показывать лимит времени как"
+
+msgid "Countdown"
+msgstr "Обратный отсчёт"
+
+msgid "Clock time"
+msgstr "Время по часам"
+
+msgid "Both"
+msgstr "Оба варианта"
+
+msgid "e.g. 14:59 left. Default."
+msgstr "Например, осталось 14:59. По умолчанию."
+
+msgid "e.g. \"Expires at 14:32\"."
+msgstr "Например, «Истекает в 14:32»."
+
+msgid "The countdown and the clock time."
+msgstr "Обратный отсчёт и время по часам."
+
+msgid "Show \"Waiting for payment\", \"Confirming…\" and \"Paid\" as it happens."
+msgstr "Показывать «Ожидание оплаты», «Подтверждение…» и «Оплачено» по мере выполнения."
+
+msgid "\"Open in wallet\" link"
+msgstr "Ссылка «Открыть в кошельке»"
+
+msgid "Show a link that opens the customer's wallet app with the payment filled in."
+msgstr "Показывать ссылку, которая открывает приложение кошелька клиента с заполненным платежом."
+
+msgid "Block explorer link"
+msgstr "Ссылка на обозреватель блоков"
+
+msgid "Show a link to view the payment address on a public block explorer."
+msgstr "Показывать ссылку для просмотра адреса платежа в публичном обозревателе блоков."
+
+msgid "Text"
+msgstr "Текст"
+
+msgid "Your own wording. Leave a box empty to use the standard text, translated into the customer's language."
+msgstr "Ваши собственные формулировки. Оставьте поле пустым, чтобы использовать стандартный текст, переведённый на язык клиента."
+
+msgid "Payment page heading"
+msgstr "Заголовок страницы оплаты"
+
+msgid "Pay with {coin}"
+msgstr "Оплата {coin}"
+
+msgid "e.g. \"Pay {amount} {symbol} for order {order}\". You can use {coin}, {symbol}, {amount} and {order}."
+msgstr "Например, «Оплатите {amount} {symbol} за заказ {order}». Можно использовать {coin}, {symbol}, {amount} и {order}."
+
+msgid "Payment instructions"
+msgstr "Инструкции по оплате"
+
+msgid "Send exactly this amount. Network fees are on top."
+msgstr "Отправьте ровно эту сумму. Комиссии сети оплачиваются сверху."
+
+msgid "Shown under the amount. Same {placeholders} as the heading. Simple HTML such as <strong> is allowed."
+msgstr "Показывается под суммой. Те же {placeholders}, что и в заголовке. Допускается простой HTML, например <strong>."
+
+msgid "Thank-you page message"
+msgstr "Сообщение на странице благодарности"
+
+msgid "Extra text on the \"Order received\" page for crypto orders, e.g. \"Thanks! Your order {order} ships today.\" Empty = nothing extra."
+msgstr "Дополнительный текст на странице «Заказ получен» для заказов с криптовалютой, например «Спасибо! Ваш заказ {order} отправляется сегодня». Пусто = без дополнительного текста."
+
+msgid "Corner roundness"
+msgstr "Скругление углов"
+
+msgid "pixels"
+msgstr "пикселей"
+
+msgid "0 = square corners, 32 = very round. Empty = 10 pixels."
+msgstr "0 = прямые углы, 32 = очень круглые. Пусто = 10 пикселей."
+
+msgid "Text size"
+msgstr "Размер текста"
+
+msgid "Smaller (90%)"
+msgstr "Меньше (90%)"
+
+msgid "Same as my theme (100%)"
+msgstr "Как в моей теме (100%)"
+
+msgid "Larger (110%)"
+msgstr "Больше (110%)"
+
+msgid "Largest (125%)"
+msgstr "Самый большой (125%)"
+
+msgid "Default: same as your theme."
+msgstr "По умолчанию: как в вашей теме."
+
+msgid "Order status"
+msgstr "Статус заказа"
+
+msgid "What happens to the WooCommerce order at each step. An order that is already paid is never moved back."
+msgstr "Что происходит с заказом WooCommerce на каждом этапе. Уже оплаченный заказ никогда не переводится назад."
+
+msgid "When the payment is complete"
+msgstr "Когда платёж завершён"
+
+msgid "Default: WooCommerce decides (Processing, or Completed for downloads and virtual products)."
+msgstr "По умолчанию: решает WooCommerce (Обработка или Выполнен для загрузок и виртуальных товаров)."
+
+msgid "When a payment is on its way"
+msgstr "Когда платёж в пути"
+
+msgid "The customer has paid but the network is still confirming it. Default: On hold."
+msgstr "Клиент заплатил, но сеть ещё подтверждает платёж. По умолчанию: На удержании."
+
+msgid "When the time to pay runs out"
+msgstr "Когда время на оплату истекло"
+
+msgid "Nobody paid in time. Default: Cancelled (stock goes back)."
+msgstr "Никто не оплатил вовремя. По умолчанию: Отменён (товары возвращаются на склад)."
+
+msgid "When the customer paid too little"
+msgstr "Когда клиент заплатил слишком мало"
+
+msgid "Default: On hold, so you can contact the customer."
+msgstr "По умолчанию: На удержании, чтобы вы могли связаться с клиентом."
+
+msgid "When the payment is cancelled"
+msgstr "Когда платёж отменён"
+
+msgid "Default: Cancelled."
+msgstr "По умолчанию: Отменён."
+
+msgid "When the payment fails"
+msgstr "Когда платёж не удался"
+
+msgid "Rare: Receivify could not complete the payout. Default: Failed."
+msgstr "Редко: Receivify не смог завершить выплату. По умолчанию: Неудачно."
+
+msgid "When to offer crypto"
+msgstr "Когда предлагать криптовалюту"
+
+msgid "Hide crypto payments for some orders. Leave a box empty to always offer it."
+msgstr "Скрывайте оплату криптовалютой для некоторых заказов. Оставьте поле пустым, чтобы предлагать её всегда."
+
+msgid "Smallest order total"
+msgstr "Минимальная сумма заказа"
+
+msgid "No minimum"
+msgstr "Без минимума"
+
+msgid "Hide crypto for orders below this amount, in your store currency, e.g. 5."
+msgstr "Скрывать криптовалюту для заказов на сумму меньше этой, в валюте вашего магазина, например 5."
+
+msgid "Largest order total"
+msgstr "Максимальная сумма заказа"
+
+msgid "No maximum"
+msgstr "Без максимума"
+
+msgid "Hide crypto for orders above this amount, e.g. 5000."
+msgstr "Скрывать криптовалюту для заказов на сумму больше этой, например 5000."
+
+msgid "Only for these countries"
+msgstr "Только для этих стран"
+
+msgid "Uses the billing country. Empty = every country."
+msgstr "Используется страна плательщика. Пусто = все страны."
+
+msgid "Emails and notes"
+msgstr "Письма и примечания"
+
+msgid "Keep you and your customer informed."
+msgstr "Держите себя и клиента в курсе."
+
+msgid "Payment details email"
+msgstr "Письмо с данными для оплаты"
+
+msgid "Email the customer how to pay (coin, amount, address and a payment link) as soon as the order is placed."
+msgstr "Отправлять клиенту письмо о том, как платить (монета, сумма, адрес и ссылка на оплату), сразу после оформления заказа."
+
+msgid "Default: off. Change its subject under WooCommerce → Settings → Emails → \"Receivify payment instructions\"."
+msgstr "По умолчанию: выключено. Тему письма можно изменить в WooCommerce → Настройки → Электронная почта → «Receivify payment instructions»."
+
+msgid "Order notes"
+msgstr "Примечания к заказу"
+
+msgid "Add a note to the order for every payment update."
+msgstr "Добавлять к заказу примечание при каждом обновлении платежа."
+
+msgid "Default: on. Off = a note only when the order status changes."
+msgstr "По умолчанию: включено. Выключено = примечание только при смене статуса заказа."
+
+msgid "Accept a small underpayment"
+msgstr "Принимать небольшую недоплату"
+
+msgid "Up to this percentage short still counts as paid (0 to 5, e.g. 0.5 covers a wallet that rounds down). Empty: your Receivify account setting."
+msgstr "Недоплата до этого процента всё равно считается оплатой (от 0 до 5, например 0.5 покрывает кошелёк, округляющий вниз). Пусто: настройка вашего аккаунта Receivify."
+
+msgid "Time to pay"
+msgstr "Время на оплату"
+
+msgid "minutes"
+msgstr "минут"
+
+msgid "How long the customer has to send the payment (15 to 1440 minutes). Empty: your Receivify account setting."
+msgstr "Сколько времени у покупателя есть на отправку платежа (от 15 до 1440 минут). Пусто: настройка вашего аккаунта Receivify."
+
+msgid "Take items out of stock"
+msgstr "Списывать товары со склада"
+
+msgid "When the order is placed"
+msgstr "При оформлении заказа"
+
+msgid "When the payment arrives"
+msgstr "При поступлении платежа"
+
+msgid "Items are reserved straight away. Default."
+msgstr "Товары резервируются сразу. По умолчанию."
+
+msgid "Items stay available until the customer has paid."
+msgstr "Товары остаются доступными, пока клиент не оплатит."
+
+msgid "Only for these currencies"
+msgstr "Только для этих валют"
+
+msgid "For shops with a currency switcher. Empty = every currency."
+msgstr "Для магазинов с переключателем валют. Пусто = все валюты."
+
+msgid "Only for these shipping methods"
+msgstr "Только для этих способов доставки"
+
+msgid "e.g. hide crypto for \"Cash on pickup\". Empty = any shipping method."
+msgstr "Например, скрыть криптовалюту для «Самовывоз с оплатой наличными». Пусто = любой способ доставки."
+
+msgid "Testing and problems"
+msgstr "Тестирование и проблемы"
+
+msgid "Switch these on only while you test or when Receivify support asks you to."
+msgstr "Включайте это только на время тестирования или по просьбе поддержки Receivify."
+
+msgid "Test coins"
+msgstr "Тестовые монеты"
+
+msgid "Offer free test-network coins (Sepolia, Base Sepolia, Polygon Amoy) to logged-in shop managers only."
+msgstr "Предлагать бесплатные монеты тестовых сетей (Sepolia, Base Sepolia, Polygon Amoy) только вошедшим в систему менеджерам магазина."
+
+msgid "Default: off. Customers never see them. Only works for Receivify test accounts; tick the coins under Coins → group \"Testnet\"."
+msgstr "По умолчанию: выключено. Клиенты их никогда не видят. Работает только для тестовых аккаунтов Receivify; отметьте монеты в разделе Монеты → группа «Тестовая сеть»."
+
+msgid "Write every Receivify request and update to WooCommerce → Status → Logs (source \"receivify\")."
+msgstr "Записывать каждый запрос и обновление Receivify в WooCommerce → Статус → Журналы (источник «receivify»)."
+
+msgid "Default: off. Keys and secrets are never written. Turn it off when you are done."
+msgstr "По умолчанию: выключено. Ключи и секреты никогда не записываются. Выключите, когда закончите."
+
+msgid "Receivify tells this store about payments through a webhook. This shows the last one that arrived."
+msgstr "Receivify сообщает магазину о платежах через webhook. Здесь показан последний полученный."
+
+msgid "Last update received"
+msgstr "Последнее полученное обновление"
+
+msgid "Back up or copy settings"
+msgstr "Резервная копия или копирование настроек"
+
+msgid "Save these settings to a file, or copy them to another shop. The API key and secrets are never included."
+msgstr "Сохраните эти настройки в файл или скопируйте их в другой магазин. Ключ API и секреты никогда не включаются."
+
+msgid "Export and import"
+msgstr "Экспорт и импорт"
+
+msgid "For developers"
+msgstr "Для разработчиков"
+
+msgid "The payment page sends browser events (receivify:detected, receivify:confirming, receivify:paid, receivify:underpaid, receivify:expired, receivify:cancelled, receivify:wallet_sent, receivify:status) on document. Listen to them from your own theme or analytics code, e.g. document.addEventListener('receivify:paid', e => { /* e.detail */ }). See the plugin README."
+msgstr "Страница оплаты отправляет события браузера (receivify:detected, receivify:confirming, receivify:paid, receivify:underpaid, receivify:expired, receivify:cancelled, receivify:wallet_sent, receivify:status) на document. Подписывайтесь на них из кода вашей темы или аналитики, например document.addEventListener('receivify:paid', e => { /* e.detail */ }). См. README плагина."
+
+msgid "When you delete the plugin"
+msgstr "При удалении плагина"
+
+msgid "Also delete these Receivify settings."
+msgstr "Также удалить эти настройки Receivify."
+
+msgid "Default: off. Orders and their payment details are always kept."
+msgstr "По умолчанию: выключено. Заказы и сведения об их платежах сохраняются всегда."
+
+msgid "Your subscription has renewed. Crypto payments cannot be taken from your wallet automatically, so please pay this renewal yourself using the link below. Your subscription continues as soon as the payment is confirmed."
+msgstr "Ваша подписка продлена. Криптовалютные платежи нельзя автоматически списать с вашего кошелька, поэтому оплатите это продление самостоятельно по ссылке ниже. Подписка продолжится сразу после подтверждения платежа."
+
+msgid "Pay now:"
+msgstr "Оплатить сейчас:"
+
+msgid "Pay this renewal"
+msgstr "Оплатить это продление"
+
+msgid "Receivify (Crypto)"
+msgstr "Receivify (криптовалюта)"
+
+msgid "Accept Bitcoin, USDT, USDC and other crypto via Receivify. Non-custodial."
+msgstr "Принимайте Bitcoin, USDT, USDC и другую криптовалюту через Receivify. Без хранения ваших средств."
+
+#. translators: %s: error message
+msgid "Receivify: could not create the renewal invoice (%s). The customer can still pay from the link in the email."
+msgstr "Receivify: не удалось создать счёт на продление (%s). Клиент всё равно может оплатить по ссылке из письма."
+
+msgid "Receivify: renewal due. Crypto cannot be charged automatically, so the customer was emailed a link to pay this renewal. The order is marked paid when the payment confirms."
+msgstr "Receivify: подошёл срок продления. Криптовалюту нельзя списать автоматически, поэтому клиенту отправлено письмо со ссылкой для оплаты продления. Заказ будет отмечен оплаченным после подтверждения платежа."
+
+msgid "Receivify: renewal due. Crypto cannot be charged automatically, and no renewal email could be sent (check WooCommerce → Settings → Emails). Send the customer the order's payment link."
+msgstr "Receivify: подошёл срок продления. Криптовалюту нельзя списать автоматически, а письмо о продлении отправить не удалось (проверьте WooCommerce → Настройки → Электронная почта). Отправьте клиенту ссылку на оплату заказа."
+
+msgid "This coin isn't available right now, please choose another."
+msgstr "Эта монета сейчас недоступна, выберите другую."
+
+#. translators: %s: error message
+msgid "Payment error: %s"
+msgstr "Ошибка оплаты: %s"
+
+msgid "Pay with"
+msgstr "Оплатить"
+
+msgid "Please choose one of the listed coins to pay with."
+msgstr "Выберите одну из перечисленных монет для оплаты."
+
+msgid "Search coins or networks…"
+msgstr "Поиск монет или сетей…"
+
+msgid "Search coins"
+msgstr "Поиск монет"
+
+msgid "Select all"
+msgstr "Выбрать все"
+
+msgid "None"
+msgstr "Ничего"
+
+msgid "needs payout address"
+msgstr "нужен адрес для выплат"
+
+#. translators: %s: design name
+msgid "Preview %s"
+msgstr "Предпросмотр %s"
+
+msgid "Test connection"
+msgstr "Проверить подключение"
+
+msgid "Send test webhook"
+msgstr "Отправить тестовый webhook"
+
+msgid "Click Save changes first: both buttons use the saved settings. \"Test connection\" checks your API key, secret and coins. \"Send test webhook\" asks Receivify to send a test payment update to this store."
+msgstr "Сначала нажмите «Сохранить изменения»: обе кнопки используют сохранённые настройки. «Проверить подключение» проверяет ваш ключ API, секрет и монеты. «Отправить тестовый webhook» просит Receivify отправить в этот магазин тестовое обновление платежа."
+
+msgid "Export settings (JSON)"
+msgstr "Экспорт настроек (JSON)"
+
+msgid "API key and webhook secrets are never exported."
+msgstr "Ключ API и секреты webhook никогда не экспортируются."
+
+msgid "Settings JSON to import"
+msgstr "JSON настроек для импорта"
+
+msgid "Paste an exported settings JSON here…"
+msgstr "Вставьте сюда экспортированный JSON настроек…"
+
+msgid "Import settings"
+msgstr "Импортировать настройки"
+
+msgid "This store is connected. Connect again to replace the saved API key (the old Connect key for this store stops working)."
+msgstr "Этот магазин подключён. Подключитесь снова, чтобы заменить сохранённый ключ API (прежний ключ, созданный подключением для этого магазина, перестанет работать)."
+
+msgid "Your Receivify email"
+msgstr "Ваша почта в Receivify"
+
+msgid "Connect again"
+msgstr "Подключить снова"
+
+msgid "Connect"
+msgstr "Подключить"
+
+msgid "6-digit code from the email"
+msgstr "6-значный код из письма"
+
+msgid "6-digit code"
+msgstr "6-значный код"
+
+msgid "Two-factor code"
+msgstr "Код двухфакторной аутентификации"
+
+msgid "Finish connecting"
+msgstr "Завершить подключение"
+
+msgid "We email you a one-time code. No account yet? Create one at receivify.io first. The key and secret are sent to this server once over HTTPS and stored in these settings; you can still paste them by hand below."
+msgstr "Мы отправим вам одноразовый код. Ещё нет аккаунта? Сначала создайте его на receivify.io. Ключ и секрет один раз передаются на этот сервер по HTTPS и сохраняются в этих настройках; вы по-прежнему можете вставить их вручную ниже."
+
+msgid "Signature valid, processed"
+msgstr "Подпись верна, обработано"
+
+msgid "Rejected: bad or missing signature (check the webhook secret and the server clock)"
+msgstr "Отклонено: неверная или отсутствующая подпись (проверьте секрет webhook и часы сервера)"
+
+msgid "Rejected: signed, but not a Receivify event"
+msgstr "Отклонено: подписано, но это не событие Receivify"
+
+msgid "No webhook has reached this store yet."
+msgstr "До этого магазина ещё не дошёл ни один webhook."
+
+#. translators: %s: date and time
+msgid "Last received: %s"
+msgstr "Получен последним: %s"
+
+#. translators: %s: result description
+msgid "Result: %s"
+msgstr "Результат: %s"
+
+#. translators: %s: date and time
+msgid "Last valid signature: %s"
+msgstr "Последняя верная подпись: %s"
+
+msgid "Network"
+msgstr "Сеть"
+
+msgid "Address"
+msgstr "Адрес"
+
+msgid "Set"
+msgstr "Задан"
+
+#. translators: %s: date and time
+msgid "Change pending until %s"
+msgstr "Изменение ожидается до %s"
+
+msgid "Change pending"
+msgstr "Изменение ожидается"
+
+msgid "Missing"
+msgstr "Отсутствует"
+
+msgid "Receivify did not report payout addresses for this account."
+msgstr "Receivify не сообщил адреса для выплат для этого аккаунта."
+
+#. translators: %s: error message
+msgid "Could not read the payout addresses: %s"
+msgstr "Не удалось прочитать адреса для выплат: %s"
+
+msgid "No coin is offered at checkout until they can be read again."
+msgstr "Пока их не удастся прочитать снова, ни одна монета не предлагается при оформлении заказа."
+
+msgid "Change in your Receivify dashboard"
+msgstr "Изменить в панели Receivify"
+
+#. translators: %s: date and time
+msgid "Checked %s"
+msgstr "Проверено: %s"
+
+msgid "Read-only on purpose. Payout addresses can only be changed in your Receivify dashboard: the API key is stored on this store's server, and anything that can read it must never be able to redirect your funds. Coins without an active payout address are hidden at checkout; if none of your accepted coins has one, Receivify is hidden entirely."
+msgstr "Только для чтения — так задумано. Адреса для выплат можно изменить только в панели Receivify: ключ API хранится на сервере магазина, и тот, кто может его прочитать, ни в коем случае не должен получить возможность перенаправить ваши средства. Монеты без активного адреса для выплат скрыты при оформлении заказа; если его нет ни у одной из принимаемых вами монет, Receivify скрывается полностью."
+
+msgid "Needs fixing"
+msgstr "Требует исправления"
+
+msgid "Receivify settings"
+msgstr "Настройки Receivify"
+
+msgid "Right now:"
+msgstr "Сейчас:"
+
+msgid "More options"
+msgstr "Дополнительные параметры"
+
+msgid "Not connected"
+msgstr "Не подключено"
+
+msgid "Needs webhook secret"
+msgstr "Нужен секрет webhook"
+
+msgid "No payout-ready coins"
+msgstr "Нет монет, готовых к выплате"
+
+msgid "Updates failing"
+msgstr "Сбои обновлений"
+
+msgid "on"
+msgstr "вкл."
+
+msgid "off"
+msgstr "выкл."
+
+msgid "Not connected yet. Paste your API key and webhook secret below, then click Save changes."
+msgstr "Пока не подключено. Вставьте ниже ключ API и секрет webhook, затем нажмите «Сохранить изменения»."
+
+#. translators: %s: Receivify host, e.g. receivify.io
+msgid "Connected to %s. Customers can pay with crypto."
+msgstr "Подключено к %s. Клиенты могут платить криптовалютой."
+
+#. translators: %s: Receivify host, e.g. receivify.io
+msgid "Connected to %s, but crypto is switched off, so customers do not see it yet."
+msgstr "Подключено к %s, но криптовалюта выключена, поэтому клиенты пока её не видят."
+
+#. translators: %s: coin name
+msgid "Every order is paid in %s."
+msgstr "Каждый заказ оплачивается в %s."
+
+#. translators: %d: number of coins
+msgid "Customers choose from %d coin."
+msgid_plural "Customers choose from %d coins."
+msgstr[0] "Клиенты выбирают из %d монеты."
+msgstr[1] "Клиенты выбирают из %d монет."
+msgstr[2] "Клиенты выбирают из %d монет."
+
+#. translators: %d: number of coins
+msgid "%d of them has a payout address and is shown."
+msgid_plural "%d of them have a payout address and are shown."
+msgstr[0] "У %d из них есть адрес для выплат, она показывается."
+msgstr[1] "У %d из них есть адрес для выплат, они показываются."
+msgstr[2] "У %d из них есть адрес для выплат, они показываются."
+
+msgid "your own page"
+msgstr "ваша собственная страница"
+
+msgid "your thank-you page"
+msgstr "ваша страница благодарности"
+
+#. translators: 1: design name, 2: "your thank-you page" or "your own page"
+msgid "Customers pay on your store (design \"%1$s\"), then go to %2$s."
+msgstr "Клиенты платят в вашем магазине (дизайн «%1$s»), затем переходят на: %2$s."
+
+#. translators: %s: "your thank-you page" or "your own page"
+msgid "Customers pay on Receivify's page, then click \"Back to store\" to return to %s."
+msgstr "Клиенты платят на странице Receivify и нажимают «Вернуться в магазин», чтобы перейти на: %s."
+
+#. translators: 1: "your thank-you page" or "your own page", 2: seconds
+msgid "Customers pay on Receivify's page and come back to %1$s %2$d second after paying."
+msgid_plural "Customers pay on Receivify's page and come back to %1$s %2$d seconds after paying."
+msgstr[0] "Клиенты платят на странице Receivify и через %2$d секунду после оплаты возвращаются на: %1$s."
+msgstr[1] "Клиенты платят на странице Receivify и через %2$d секунды после оплаты возвращаются на: %1$s."
+msgstr[2] "Клиенты платят на странице Receivify и через %2$d секунд после оплаты возвращаются на: %1$s."
+
+msgid "your theme's colours"
+msgstr "цвета вашей темы"
+
+msgid "dark colours"
+msgstr "тёмные цвета"
+
+msgid "light or dark colours to match the device"
+msgstr "светлые или тёмные цвета в зависимости от устройства"
+
+msgid "cards"
+msgstr "карточки"
+
+msgid "a list"
+msgstr "список"
+
+msgid "a dropdown"
+msgstr "выпадающий список"
+
+#. translators: 1: payment method name, 2: colour description, 3: layout description
+msgid "Shown as \"%1$s\" at checkout, in %2$s, with coins as %3$s."
+msgstr "Отображается как «%1$s» при оформлении заказа, цвета: %2$s, монеты: %3$s."
+
+msgid "Processing (or Completed for downloads)"
+msgstr "Обработка (или Выполнен для загрузок)"
+
+msgid "when the payment arrives"
+msgstr "при поступлении платежа"
+
+msgid "when the order is placed"
+msgstr "при оформлении заказа"
+
+#. translators: 1: order status, 2: "when the order is placed" or "when the payment arrives"
+msgid "Paid orders become %1$s. Items leave stock %2$s."
+msgstr "Оплаченные заказы получают статус: %1$s. Товары списываются со склада %2$s."
+
+msgid "Crypto is only offered for some orders (see \"When to offer crypto\")."
+msgstr "Криптовалюта предлагается только для некоторых заказов (см. «Когда предлагать криптовалюту»)."
+
+msgid "Crypto is offered for every order."
+msgstr "Криптовалюта предлагается для каждого заказа."
+
+#. translators: 1: on/off, 2: on/off
+msgid "Debug log is %1$s. Test coins are %2$s."
+msgstr "Журнал отладки: %1$s. Тестовые монеты: %2$s."
+
+msgid "Crypto is switched on, but there is no API key, so customers cannot pay. To fix it: paste your API key on the Connection tab and click Save changes."
+msgstr "Криптовалюта включена, но ключа API нет, поэтому клиенты не могут платить. Как исправить: вставьте ключ API на вкладке «Подключение» и нажмите «Сохранить изменения»."
+
+msgid "The API key does not look right: it should start with rcv_live_. To fix it: copy it again from your Receivify dashboard (Settings → API keys) and paste it on the Connection tab."
+msgstr "Ключ API выглядит неверно: он должен начинаться с rcv_live_. Как исправить: скопируйте его заново из панели Receivify (Настройки → Ключи API) и вставьте на вкладке «Подключение»."
+
+msgid "The webhook secret does not look right: it should start with whsec_. To fix it: copy it again from your Receivify dashboard (Webhooks) and paste it on the Connection tab."
+msgstr "Секрет webhook выглядит неверно: он должен начинаться с whsec_. Как исправить: скопируйте его заново из панели Receivify (Webhooks) и вставьте на вкладке «Подключение»."
+
+msgid "There is no webhook secret, so paid orders will not update by themselves. To fix it: paste the webhook secret from your Receivify dashboard (Webhooks) on the Connection tab."
+msgstr "Секрет webhook отсутствует, поэтому оплаченные заказы не будут обновляться сами. Как исправить: вставьте секрет webhook из панели Receivify (Webhooks) на вкладке «Подключение»."
+
+msgid "You chose \"My own image\" as the icon but gave no image address. To fix it: paste an https image address on the Appearance tab, or choose \"No icon\"."
+msgstr "Вы выбрали значком «Моё изображение», но не указали адрес изображения. Как исправить: вставьте https-адрес изображения на вкладке «Внешний вид» или выберите «Без значка»."
+
+msgid "You chose \"A page you choose\" after payment but gave no address, so customers go to your thank-you page. To fix it: paste the page's https address on the Checkout tab."
+msgstr "Вы выбрали после оплаты «Выбранная вами страница», но не указали адрес, поэтому клиенты попадают на вашу страницу благодарности. Как исправить: вставьте https-адрес страницы на вкладке «Оформление заказа»."
+
+msgid "\"Largest order total\" is smaller than \"Smallest order total\", so crypto is never offered. To fix it: make the largest total bigger, or empty it, on the Order handling tab."
+msgstr "«Максимальная сумма заказа» меньше «Минимальной суммы заказа», поэтому криптовалюта никогда не предлагается. Как исправить: увеличьте максимальную сумму или очистите поле на вкладке «Обработка заказов»."
+
+msgid "Crypto is switched on, but none of your accepted coins has a payout address, so it is hidden at checkout. To fix it: add a payout address for at least one coin in your Receivify dashboard, then click Refresh under Connection → \"Where your money goes\"."
+msgstr "Криптовалюта включена, но ни у одной из принимаемых вами монет нет адреса для выплат, поэтому она скрыта при оформлении заказа. Как исправить: добавьте адрес для выплат хотя бы для одной монеты в панели Receivify, затем нажмите «Обновить» в разделе Подключение → «Куда поступают ваши деньги»."
+
+msgid "Awaiting crypto payment via Receivify."
+msgstr "Ожидается оплата криптовалютой через Receivify."
+
+msgid "No invoice returned."
+msgstr "Счёт не получен."
+
+#. translators: 1: attempt number, 2: coin
+msgid "Receivify: new payment attempt %1$d (%2$s)."
+msgstr "Receivify: новая попытка оплаты %1$d (%2$s)."
+
+msgid "That coin is not available."
+msgstr "Эта монета недоступна."
+
+msgid "Invalid order."
+msgstr "Недействительный заказ."
+
+msgid "This link has expired. Go back and try again."
+msgstr "Срок действия ссылки истёк. Вернитесь назад и повторите попытку."
+
+msgid "Please choose one of the listed coins."
+msgstr "Выберите одну из перечисленных монет."
+
+msgid "Receivify: the customer started a new payment after the time to pay ran out."
+msgstr "Receivify: клиент начал новый платёж после истечения времени на оплату."
+
+#. translators: %s: coin, e.g. "Tether USDT — Tron (TRC-20)" translators: %s: coin
+msgid "Pay with %s"
+msgstr "Оплатить %s"
+
+msgid "Payment confirmed ✓"
+msgstr "Платёж подтверждён ✓"
+
+msgid "View your order"
+msgstr "Посмотреть заказ"
+
+msgid "Choose how you want to pay"
+msgstr "Выберите способ оплаты"
+
+msgid "Waiting for your payment…"
+msgstr "Ожидаем ваш платёж…"
+
+msgid "Part of the amount has arrived. Send the rest to the same address."
+msgstr "Часть суммы поступила. Отправьте остаток на тот же адрес."
+
+msgid "This payment was cancelled."
+msgstr "Этот платёж отменён."
+
+#. translators: %d: number of confirmations
+msgid "%d confirmation(s)"
+msgstr "Подтверждений: %d"
+
+#. translators: %s: a clock time, e.g. 14:32
+msgid "Expires at %s"
+msgstr "Истекает в %s"
+
+msgid "Payment sent, confirming…"
+msgstr "Платёж отправлен, подтверждение…"
+
+msgid "Transaction"
+msgstr "Транзакция"
+
+msgid "View on explorer"
+msgstr "Посмотреть в обозревателе"
+
+msgid "Waiting for the network to finalise"
+msgstr "Ожидание завершения в сети"
+
+#. translators: %s: event name
+msgid "Receivify: payment confirmed on-chain (%s)."
+msgstr "Receivify: платёж подтверждён в блокчейне (%s)."
+
+msgid "Receivify: status set by the plugin's status mapping."
+msgstr "Receivify: статус задан сопоставлением статусов плагина."
+
+msgid "Receivify: payment detected, awaiting confirmations. Do not ship yet."
+msgstr "Receivify: платёж обнаружен, ожидаем подтверждений. Пока не отправляйте заказ."
+
+#. translators: 1: amount received, 2: amount expected (base units)
+msgid "Receivify: underpaid — received %1$s of %2$s base units. Needs a human."
+msgstr "Receivify: недоплата — получено %1$s из %2$s в базовых единицах. Требуется участие человека."
+
+#. translators: 1: invoice id, 2: what happened (expired, cancelled, failed)
+msgid "Receivify: an earlier payment attempt (%1$s) %2$s — ignored, a newer attempt is active."
+msgstr "Receivify: более ранняя попытка оплаты (%1$s) %2$s — игнорируется, активна более новая попытка."
+
+msgid "Receivify: invoice expired unpaid."
+msgstr "Receivify: срок счёта истёк без оплаты."
+
+msgid "Receivify: invoice cancelled unpaid."
+msgstr "Receivify: счёт отменён без оплаты."
+
+msgid "Receivify: settlement failed — needs review."
+msgstr "Receivify: расчёт не удался — требуется проверка."
+
+msgid "Pay with Bitcoin or another cryptocurrency."
+msgstr "Оплатите Bitcoin или другой криптовалютой."
+
+msgid "Please choose a coin to pay with."
+msgstr "Выберите монету для оплаты."
+
+msgid "Receivify payment instructions"
+msgstr "Инструкции по оплате Receivify"
+
+msgid "Sent to the customer when a Receivify crypto invoice is created, if \"Payment instructions email\" is on in the Receivify gateway settings."
+msgstr "Отправляется клиенту при создании криптовалютного счёта Receivify, если в настройках шлюза Receivify включено «Письмо с данными для оплаты»."
+
+msgid "How to pay for order {order_number}"
+msgstr "Как оплатить заказ {order_number}"
+
+msgid "Your crypto payment details"
+msgstr "Данные вашего криптовалютного платежа"
+
+#. translators: 1: required PHP version, 2: current PHP version
+msgid "PHP %1$s or newer (this server runs %2$s)."
+msgstr "PHP %1$s или новее (на этом сервере работает %2$s)."
+
+#. translators: 1: required WordPress version, 2: current version
+msgid "WordPress %1$s or newer (this site runs %2$s)."
+msgstr "WordPress %1$s или новее (на этом сайте работает %2$s)."
+
+msgid "WooCommerce, installed and active."
+msgstr "WooCommerce, установленный и активный."
+
+#. translators: 1: required WooCommerce version, 2: current version
+msgid "WooCommerce %1$s or newer (this site runs %2$s)."
+msgstr "WooCommerce %1$s или новее (на этом сайте работает %2$s)."
+
+msgid "Receivify Payments is inactive. It needs:"
+msgstr "Receivify Payments неактивен. Ему нужны:"
+
+#. translators: %s: order number
+msgid "Thanks for your order %s. To complete it, send the exact amount below."
+msgstr "Спасибо за заказ %s. Чтобы завершить его, отправьте точную сумму, указанную ниже."
+
+msgid "Coin"
+msgstr "Монета"
+
+msgid "Amount"
+msgstr "Сумма"
+
+msgid "Pay before"
+msgstr "Оплатить до"
+
+msgid "Send on the network shown only, and send exactly this amount: network fees are on top. After the time above this address is no longer watched."
+msgstr "Отправляйте только в указанной сети и ровно эту сумму: комиссии сети оплачиваются сверху. По истечении указанного выше времени этот адрес больше не отслеживается."
+
+msgid "Payment page:"
+msgstr "Страница оплаты:"
+
+msgid "Open the payment page (QR code and live status)"
+msgstr "Открыть страницу оплаты (QR-код и статус в реальном времени)"
+
+#. translators: 1: coin symbol, 2: network name
+msgid "Send %1$s on the %2$s network only. Coins sent on another network are lost."
+msgstr "Отправляйте %1$s только в сети %2$s. Монеты, отправленные в другой сети, будут потеряны."
+
+msgid "Payment QR code"
+msgstr "QR-код платежа"
+
+msgid "QR code unavailable. Copy the payment address instead."
+msgstr "QR-код недоступен. Скопируйте адрес для оплаты."
+
+msgid "Pay with wallet"
+msgstr "Оплатить через кошелёк"
+
+msgid "Open in wallet"
+msgstr "Открыть в кошельке"
+
+msgid "View the address on a block explorer"
+msgstr "Посмотреть адрес в обозревателе блоков"
+
+msgid "Pay with a different coin"
+msgstr "Оплатить другой монетой"
+
+msgid "This payment window has closed"
+msgstr "Окно оплаты закрыто"
+
+msgid "Do not send funds to the address shown before — it is no longer watched. Start a new payment for this order instead."
+msgstr "Не отправляйте средства на ранее показанный адрес — он больше не отслеживается. Вместо этого начните новый платёж для этого заказа."
+
+msgid "Start a new payment"
+msgstr "Начать новый платёж"
+
+msgid "Choose a coin…"
+msgstr "Выберите монету…"
+
+msgid "Choose another coin. Don't send to the previous address."
+msgstr "Выберите другую монету. Не отправляйте на прежний адрес."
+
+msgid "The previous payment window closed. Do not send funds to its address — start a new payment below."
+msgstr "Предыдущее окно оплаты закрыто. Не отправляйте средства на его адрес — начните новый платёж ниже."
+
+msgid "Crypto payments are temporarily unavailable. Please try again shortly or contact us."
+msgstr "Криптовалютные платежи временно недоступны. Повторите попытку позже или свяжитесь с нами."
+
+msgid "Continue to payment"
+msgstr "Перейти к оплате"
+
+msgid "Your crypto payment for this order is still open."
+msgstr "Ваш криптовалютный платёж по этому заказу всё ещё открыт."
+
+msgid "amount"
+msgstr "сумма"
+
+msgid "address"
+msgstr "адрес"
+
+msgid "View on a block explorer"
+msgstr "Посмотреть в обозревателе блоков"
+
+msgid "Payment received"
+msgstr "Платёж получен"
+
+msgid "Taking you to your order…"
+msgstr "Переходим к вашему заказу…"
+
+msgid "send on this network only"
+msgstr "отправляйте только в этой сети"
+
+msgid "Show QR code"
+msgstr "Показать QR-код"
+
+msgid "Explorer"
+msgstr "Обозреватель"
+
+msgid "Different coin"
+msgstr "Другая монета"
+
+msgid "Payment received."
+msgstr "Платёж получен."
+
+msgid "Do not send funds to the address shown before — it is no longer watched."
+msgstr "Не отправляйте средства на ранее показанный адрес — он больше не отслеживается."
+
+#. translators: %s: order number
+msgid "Order #%s"
+msgstr "Заказ №%s"
+
+msgid "Order summary"
+msgstr "Состав заказа"
+
+msgid "Shipping"
+msgstr "Доставка"
+
+msgid "Tax"
+msgstr "Налог"
+
+msgid "Total"
+msgstr "Итого"
+
+msgid "Amount due"
+msgstr "К оплате"
+
+msgid "To address"
+msgstr "На адрес"
+
+msgid "Expires"
+msgstr "Истекает"
+
+msgid "Payment received. Taking you to your order…"
+msgstr "Платёж получен. Переходим к вашему заказу…"
+
+msgid "Void"
+msgstr "Недействительно"
+
+msgid "You pay"
+msgstr "Вы платите"
+
+msgid "Block explorer"
+msgstr "Обозреватель блоков"
+
+msgid "Send the payment"
+msgstr "Отправьте платёж"
+
+msgid "Confirming on the network"
+msgstr "Подтверждение в сети"
+
+msgid "Once your payment is seen, it is confirmed automatically."
+msgstr "Как только ваш платёж будет замечен, он подтвердится автоматически."

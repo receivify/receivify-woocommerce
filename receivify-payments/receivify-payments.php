@@ -3,7 +3,7 @@
  * Plugin Name: Receivify Payments
  * Plugin URI: https://receivify.io
  * Description: Accept Bitcoin & crypto in WooCommerce via Receivify. Non-custodial, fiat-priced, signed webhooks. Hosted or on-site checkout.
- * Version: 1.6.4
+ * Version: 1.7.2
  * Author: Receivify
  * Text Domain: receivify-payments
  * Domain Path: /languages
@@ -28,7 +28,8 @@
  *   includes/class-receivify-payouts.php      payout-address status (read-only) and the checkout gate
  *   includes/class-receivify-order-payment.php "Receivify payment" on the order: locked fiat, coin, txids with explorer links
  *   includes/class-receivify-account.php      "Your Receivify account" panel (GET /api/v1/account, read-only, cached)
- *   includes/class-receivify-admin.php        test connection, test webhook, import/export, status report
+ *   includes/class-receivify-admin.php        test connection, test webhook, Connect (email + code), import/export, status report
+ *   includes/class-receivify-subscriptions.php WooCommerce Subscriptions: renewals invoiced + emailed (1.7.0)
  *   includes/class-receivify-api.php          one API call
  *   includes/class-receivify-logger.php       debug log (WC_Logger, source "receivify")
  *   includes/class-wc-receivify-blocks.php    block checkout registration
@@ -40,7 +41,7 @@
 if (!defined('ABSPATH')) exit;
 
 define('RECEIVIFY_PAYMENTS_FILE', __FILE__);
-define('RECEIVIFY_PAYMENTS_VERSION', '1.6.4');
+define('RECEIVIFY_PAYMENTS_VERSION', '1.7.2');
 define('RECEIVIFY_PAYMENTS_MIN_PHP', '7.2');
 define('RECEIVIFY_PAYMENTS_MIN_WP', '5.8');
 define('RECEIVIFY_PAYMENTS_MIN_WC', '6.0');
@@ -55,6 +56,7 @@ require_once __DIR__ . '/includes/class-receivify-appearance.php';
 require_once __DIR__ . '/includes/class-receivify-designs.php';
 require_once __DIR__ . '/includes/class-receivify-payouts.php';
 require_once __DIR__ . '/includes/class-receivify-account.php';
+require_once __DIR__ . '/includes/class-receivify-subscriptions.php';
 
 /*
  * Declare what this plugin is compatible with. Without it WooCommerce flags the
@@ -96,7 +98,15 @@ function receivify_payments_requirement_errors() {
     return $errors;
 }
 
-// Translations are loaded automatically by WordPress (4.6+) from WordPress.org language packs.
+/*
+ * Translations: WordPress.org language packs load by themselves; the bundled
+ * languages/ files (1.7.0: 16 languages) cover sites before a pack exists.
+ * WordPress looks in wp-content/languages/plugins/ first, so a language pack
+ * always wins over the bundled file.
+ */
+add_action('init', function () {
+    load_plugin_textdomain('receivify-payments', false, dirname(plugin_basename(__FILE__)) . '/languages'); // phpcs:ignore PluginCheck.CodeAnalysis.DiscouragedFunctions.load_plugin_textdomainFound -- bundled translations for languages without a pack yet.
+}, 0);
 
 add_action('plugins_loaded', function () {
     if (receivify_payments_requirement_errors()) {
@@ -116,6 +126,8 @@ add_action('plugins_loaded', function () {
     // 1.6.3: the payment (locked fiat, coin, txids) on the admin and customer order screens.
     require_once __DIR__ . '/includes/class-receivify-order-payment.php';
     Receivify_Order_Payment::init();
+    // 1.7.0: WooCommerce Subscriptions renewal emails (the gateway hook lives on the gateway).
+    Receivify_Subscriptions::init();
 
     // Versioned settings migrations (1.3.0: accepted-coins list; 1.4.0: new
     // settings with 1.3 behaviour). On init, after translations load.

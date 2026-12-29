@@ -1,0 +1,1874 @@
+# Receivify Payments translation (ro_RO). Distributed under the GPLv2 or later license, like the plugin.
+msgid ""
+msgstr "Project-Id-Version: Receivify Payments 1.7.0\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nLanguage: ro_RO\nPlural-Forms: nplurals=3; plural=(n==1 ? 0 : (n==0 || (n%100 > 0 && n%100 < 20)) ? 1 : 2);\nX-Domain: receivify-payments\n"
+
+msgid "Payment emails to your customers"
+msgstr "E-mailuri de plată pentru clienții tăi"
+
+msgid "Your branding instead of Receivify's"
+msgstr "Brandul tău în locul celui Receivify"
+
+msgid "Emails from your own domain"
+msgstr "E-mailuri trimise de pe propriul domeniu"
+
+#. translators: %s: fee, e.g. "1%"
+msgid "%s fee"
+msgstr "Comision %s"
+
+#. translators: 1: amount in dollars, 2: lower fee, e.g. "0.65%"
+msgid "%1$s more this month for %2$s."
+msgstr "%1$s în plus în această lună pentru %2$s."
+
+msgid "Progress to the next fee level"
+msgstr "Progres către următorul nivel de comision"
+
+#. translators: %s: number of credits
+msgid "Credits left: %s"
+msgstr "Credite rămase: %s"
+
+msgid "Unlocked"
+msgstr "Deblocat"
+
+msgid "Locked"
+msgstr "Blocat"
+
+msgid "Progress"
+msgstr "Progres"
+
+msgid "Settings"
+msgstr "Setări"
+
+msgid "How to unlock"
+msgstr "Cum deblochezi"
+
+#. translators: 1: number of networks ready, 2: number of networks without an address
+msgid "%1$d networks ready, %2$d without an address"
+msgstr "%1$d rețele pregătite, %2$d fără adresă"
+
+#. translators: %d: number of held payments
+msgid "%d payment is held until you confirm a payout address."
+msgid_plural "%d payments are held until you confirm a payout address."
+msgstr[0] "%d plată este reținută până confirmi o adresă de încasare."
+msgstr[1] "%d plăți sunt reținute până confirmi o adresă de încasare."
+msgstr[2] "%d de plăți sunt reținute până confirmi o adresă de încasare."
+
+msgid "Payouts"
+msgstr "Încasări"
+
+#. translators: %s: date and time
+msgid "Last update sent %s"
+msgstr "Ultima actualizare trimisă %s"
+
+#. translators: %s: date and time
+msgid "No update sent yet"
+msgstr "Nicio actualizare trimisă încă"
+
+#. translators: %d: failed deliveries in the last 24 hours
+msgid "Failing: %d failed in the last 24 hours. Check the webhook secret on this page and the webhook address in your dashboard."
+msgstr "Cu erori: %d au eșuat în ultimele 24 de ore. Verifică secretul webhook de pe această pagină și adresa webhook din panoul tău."
+
+msgid "Payment updates"
+msgstr "Actualizări de plată"
+
+#. translators: 1: number of payments, 2: volume in dollars
+msgid "%1$s payments, %2$s in the last 30 days"
+msgstr "%1$s plăți, %2$s în ultimele 30 de zile"
+
+#. translators: %s: date and time
+msgid "Last payment %s"
+msgstr "Ultima plată %s"
+
+msgid "Activity"
+msgstr "Activitate"
+
+msgid "Open"
+msgstr "Deschide"
+
+msgid "Dashboard"
+msgstr "Panou"
+
+msgid "Payout addresses"
+msgstr "Adrese de încasare"
+
+msgid "Plan and billing"
+msgstr "Plan și facturare"
+
+msgid "Webhooks"
+msgstr "Webhook-uri"
+
+msgid "Customer emails"
+msgstr "E-mailuri pentru clienți"
+
+msgid "Refresh"
+msgstr "Reîmprospătează"
+
+#. translators: %d: number of coins selected
+msgid "%d selected"
+msgstr "%d selectate"
+
+msgid "Testing…"
+msgstr "Se testează…"
+
+msgid "Sending…"
+msgstr "Se trimite…"
+
+msgid "Importing…"
+msgstr "Se importă…"
+
+msgid "Request failed. Check your connection and try again."
+msgstr "Cererea a eșuat. Verifică conexiunea și încearcă din nou."
+
+msgid "Replace the current non-secret settings with the imported ones?"
+msgstr "Înlocuiești setările actuale non-secrete cu cele importate?"
+
+msgid "Sections"
+msgstr "Secțiuni"
+
+msgid "No coin matches."
+msgstr "Nicio monedă nu se potrivește."
+
+msgid "Refreshing…"
+msgstr "Se reîmprospătează…"
+
+msgid "Connecting…"
+msgstr "Se conectează…"
+
+msgid "Your session expired. Reload the page and try again."
+msgstr "Sesiunea a expirat. Reîncarcă pagina și încearcă din nou."
+
+msgid "You are not allowed to do this."
+msgstr "Nu ai permisiunea de a face asta."
+
+msgid "Save an API key first."
+msgstr "Salvează mai întâi o cheie API."
+
+msgid "The API key does not look like rcv_live_… — check it was pasted whole."
+msgstr "Cheia API nu pare să înceapă cu rcv_live_… — verifică dacă a fost lipită întreagă."
+
+#. translators: %s: error message from Receivify
+msgid "Account: %s"
+msgstr "Cont: %s"
+
+#. translators: 1: account email, 2: currency code, 3: fee percentage
+msgid "Connected to %1$s (display currency %2$s, fee %3$s)."
+msgstr "Conectat la %1$s (monedă de afișare %2$s, comision %3$s)."
+
+msgid "Could not read the live coin list (GET /api/v1/assets)."
+msgstr "Nu s-a putut citi lista de monede active (GET /api/v1/assets)."
+
+#. translators: 1: number of coins, 2: comma-separated coin names
+msgid "%1$d accepted coin(s) can settle now: %2$s"
+msgstr "%1$d monede acceptate pot fi decontate acum: %2$s"
+
+#. translators: %s: comma-separated coin names
+msgid "Hidden from customers (your account cannot settle them right now): %s"
+msgstr "Ascunse clienților (contul tău nu le poate deconta acum): %s"
+
+msgid "No webhook secret saved: orders will never be marked paid."
+msgstr "Niciun secret webhook salvat: comenzile nu vor fi marcate niciodată ca plătite."
+
+msgid "The webhook secret does not look like whsec_… (32 characters after the prefix)."
+msgstr "Secretul webhook nu pare să înceapă cu whsec_… (32 de caractere după prefix)."
+
+msgid "Webhook secret format looks right."
+msgstr "Formatul secretului webhook pare corect."
+
+msgid "The previous webhook secret does not look like whsec_…."
+msgstr "Secretul webhook anterior nu pare să înceapă cu whsec_…."
+
+#. translators: %s: webhook URL
+msgid "Webhook URL to register in Receivify: %s"
+msgstr "URL webhook de înregistrat în Receivify: %s"
+
+#. translators: %s: webhook URL
+msgid "Register %s as a webhook endpoint in Receivify first, then try again."
+msgstr "Înregistrează mai întâi %s ca endpoint webhook în Receivify, apoi încearcă din nou."
+
+#. translators: %d: HTTP status
+msgid "Delivered: your store answered HTTP %d."
+msgstr "Livrat: magazinul tău a răspuns HTTP %d."
+
+msgid "Your store answered 401 (bad signature): the saved webhook secret does not match the account's, or the server clock is more than 5 minutes off."
+msgstr "Magazinul tău a răspuns 401 (semnătură greșită): secretul webhook salvat nu corespunde celui al contului sau ceasul serverului are o diferență de peste 5 minute."
+
+#. translators: %s: HTTP status or error
+msgid "Not delivered: %s."
+msgstr "Nelivrat: %s."
+
+msgid "Receivify sent nothing."
+msgstr "Receivify nu a trimis nimic."
+
+msgid "Enter the email address of your Receivify account."
+msgstr "Introdu adresa de e-mail a contului tău Receivify."
+
+msgid "Connect needs an https Receivify address (More options → Receivify address)."
+msgstr "Conectarea necesită o adresă Receivify https (Mai multe opțiuni → Adresa Receivify)."
+
+msgid "Unreadable response from Receivify."
+msgstr "Răspuns ilizibil de la Receivify."
+
+#. translators: %s: email address
+msgid "If %s has a Receivify account, a 6-digit code is on its way. Enter it below (it expires in 10 minutes)."
+msgstr "Dacă %s are un cont Receivify, un cod de 6 cifre este pe drum. Introdu-l mai jos (expiră în 10 minute)."
+
+msgid "That attempt expired. Click Connect again."
+msgstr "Încercarea a expirat. Apasă din nou pe Conectează."
+
+msgid "Enter the 6-digit code from the email."
+msgstr "Introdu codul de 6 cifre din e-mail."
+
+msgid "This account uses two-factor sign-in: also enter a code from your authenticator app."
+msgstr "Acest cont folosește autentificarea în doi pași: introdu și un cod din aplicația ta de autentificare."
+
+#. translators: %s: account email
+msgid "Connected to %s. The API key and webhook secret are saved. Reloading…"
+msgstr "Conectat la %s. Cheia API și secretul webhook au fost salvate. Se reîncarcă…"
+
+msgid "Receivify is hidden at checkout."
+msgstr "Receivify este ascuns la finalizarea comenzii."
+
+msgid "Customers cannot pay because none of your accepted coins has a payout address. To fix it: add a payout address for at least one coin in your Receivify dashboard (for safety it cannot be changed from the store), then click Refresh in Receivify settings → Connection → \"Where your money goes\"."
+msgstr "Clienții nu pot plăti pentru că niciuna dintre monedele acceptate nu are adresă de încasare. Pentru a remedia: adaugă o adresă de încasare pentru cel puțin o monedă în panoul tău Receivify (din motive de siguranță, nu poate fi schimbată din magazin), apoi apasă pe Reîmprospătează în Setări Receivify → Conexiune → „Unde ajung banii tăi”."
+
+msgid "Open the Receivify dashboard"
+msgstr "Deschide panoul Receivify"
+
+msgid "Open Receivify settings"
+msgstr "Deschide setările Receivify"
+
+msgid "The Receivify gateway is not loaded."
+msgstr "Gateway-ul Receivify nu este încărcat."
+
+msgid "Sample product"
+msgstr "Produs exemplu"
+
+msgid "Another sample"
+msgstr "Alt exemplu"
+
+#. translators: %s: design name
+msgid "Preview: %s"
+msgstr "Previzualizare: %s"
+
+msgid "Preview controls"
+msgstr "Controale previzualizare"
+
+msgid "Preview (your theme's header and footer will surround this on the real page)"
+msgstr "Previzualizare (antetul și subsolul temei tale vor înconjura acest conținut pe pagina reală)"
+
+msgid "Design"
+msgstr "Design"
+
+msgid "State"
+msgstr "Stare"
+
+msgid "Waiting"
+msgstr "În așteptare"
+
+msgid "Wallet sent"
+msgstr "Portofel trimis"
+
+msgid "Confirming"
+msgstr "Se confirmă"
+
+msgid "Paid"
+msgstr "Plătit"
+
+msgid "Expired"
+msgstr "Expirat"
+
+msgid "Sample data only. Nothing is sent to Receivify; do not pay the sample address."
+msgstr "Doar date de exemplu. Nu se trimite nimic către Receivify; nu plăti la adresa de exemplu."
+
+msgid "That is not valid JSON."
+msgstr "Acesta nu este un JSON valid."
+
+#. translators: %d: number of settings
+msgid "%d settings imported. Reloading…"
+msgstr "%d setări importate. Se reîncarcă…"
+
+msgid "Not reported by this Receivify version"
+msgstr "Nu este raportat de această versiune Receivify"
+
+msgid "Yes"
+msgstr "Da"
+
+msgid "No"
+msgstr "Nu"
+
+msgid "Plugin version"
+msgstr "Versiunea pluginului"
+
+msgid "Settings version"
+msgstr "Versiunea setărilor"
+
+msgid "Enabled"
+msgstr "Activat"
+
+msgid "API URL"
+msgstr "URL API"
+
+msgid "API key saved"
+msgstr "Cheie API salvată"
+
+msgid "Webhook secret"
+msgstr "Secret webhook"
+
+msgid "Saved, format OK"
+msgstr "Salvat, format OK"
+
+msgid "Saved, format WRONG"
+msgstr "Salvat, format GREȘIT"
+
+msgid "Webhook URL"
+msgstr "URL webhook"
+
+msgid "Last webhook received"
+msgstr "Ultimul webhook primit"
+
+msgid "Never"
+msgstr "Niciodată"
+
+msgid "Last webhook result"
+msgstr "Rezultatul ultimului webhook"
+
+msgid "Checkout display"
+msgstr "Afișare la finalizarea comenzii"
+
+msgid "Payment page design"
+msgstr "Designul paginii de plată"
+
+msgid "Return after payment"
+msgstr "Revenirea după plată"
+
+msgid "Button only"
+msgstr "Doar butonul"
+
+msgid "Payout-ready coins"
+msgstr "Monede pregătite pentru încasare"
+
+msgid "Accepted coins"
+msgstr "Monede acceptate"
+
+msgid "Sandbox (testnet coins)"
+msgstr "Sandbox (monede testnet)"
+
+msgid "Debug log"
+msgstr "Jurnal de depanare"
+
+msgid "HPOS (custom order tables) in use"
+msgstr "HPOS (tabele personalizate pentru comenzi) în uz"
+
+msgid "Store token"
+msgstr "Token magazin"
+
+msgid "Receivify"
+msgstr "Receivify"
+
+#. translators: %d: HTTP status code
+msgid "Receivify returned HTTP %d."
+msgstr "Receivify a returnat HTTP %d."
+
+msgid "Popular"
+msgstr "Populare"
+
+msgid "Stablecoins"
+msgstr "Stablecoin-uri"
+
+msgid "Bitcoin & payments coins"
+msgstr "Bitcoin și monede de plată"
+
+msgid "Ethereum & L2 native"
+msgstr "Native Ethereum și L2"
+
+msgid "DeFi & other tokens"
+msgstr "DeFi și alte tokenuri"
+
+msgid "Wrapped & bridged"
+msgstr "Învelite și transferate prin punte"
+
+msgid "Meme"
+msgstr "Meme"
+
+msgid "Testnet (sandbox)"
+msgstr "Testnet (sandbox)"
+
+msgid "Original"
+msgstr "Original"
+
+msgid "The standard page: QR code next to the amount and address. Default."
+msgstr "Pagina standard: cod QR lângă sumă și adresă. Implicit."
+
+msgid "Classic card"
+msgstr "Card clasic"
+
+msgid "One centred box: QR code on top, amount and address below."
+msgstr "O singură casetă centrată: cod QR sus, suma și adresa dedesubt."
+
+msgid "Split"
+msgstr "Împărțit"
+
+msgid "Order summary on the left, payment on the right. Stacks on narrow screens."
+msgstr "Rezumatul comenzii în stânga, plata în dreapta. Se așază una sub alta pe ecrane înguste."
+
+msgid "Receipt"
+msgstr "Chitanță"
+
+msgid "Looks like a paper receipt listing the order and the amount to pay."
+msgstr "Arată ca o chitanță de hârtie cu comanda și suma de plată."
+
+msgid "Steps"
+msgstr "Pași"
+
+msgid "Shows the payment as three steps: Send, Confirming, Paid."
+msgstr "Arată plata în trei pași: Trimitere, Confirmare, Plătit."
+
+msgid "Compact"
+msgstr "Compact"
+
+msgid "Small and tidy, for narrow themes. The QR code opens when tapped."
+msgstr "Mic și ordonat, pentru teme înguste. Codul QR se deschide la atingere."
+
+#. translators: 1: transaction id, 2: amount and coin, e.g. "25.123 USDC", 3: network, e.g. "Base"
+msgid "Receivify: payment transaction %1$s (%2$s on %3$s)."
+msgstr "Receivify: tranzacția de plată %1$s (%2$s pe %3$s)."
+
+msgid "View on the block explorer"
+msgstr "Vezi în exploratorul de blocuri"
+
+msgid "Receivify payment"
+msgstr "Plată Receivify"
+
+msgid "No payment recorded yet. Details appear here when Receivify reports the payment."
+msgstr "Nicio plată înregistrată încă. Detaliile apar aici când Receivify raportează plata."
+
+msgid "Order total (locked)"
+msgstr "Totalul comenzii (blocat)"
+
+#. translators: 1: amount and coin, e.g. "25.123 USDC", 2: network, e.g. "Base"
+msgid "Crypto amount"
+msgstr "Suma în cripto"
+
+#. translators: 1: amount and coin, e.g. "25.123 USDC", 2: network, e.g. "Base"
+msgid "%1$s on %2$s"
+msgstr "%1$s pe %2$s"
+
+msgid "Received"
+msgstr "Primit"
+
+msgid "Status"
+msgstr "Stare"
+
+msgid "Paid at"
+msgstr "Plătit la"
+
+msgid "Transactions"
+msgstr "Tranzacții"
+
+msgid "Forwarded to the store"
+msgstr "Redirecționat către magazin"
+
+msgid "Each order gets its own deposit address, so every payment can be matched to its order. Receivify then forwards the payment to the store's wallet automatically; the forward transaction is shown here once it is sent."
+msgstr "Fiecare comandă primește propria adresă de depunere, astfel încât fiecare plată poate fi asociată comenzii ei. Receivify redirecționează apoi automat plata către portofelul magazinului; tranzacția de redirecționare apare aici imediat ce este trimisă."
+
+msgid "Each order gets its own deposit address, so every payment is matched to its order. Receivify forwards it to your wallet automatically; the forward transaction appears here once it is sent."
+msgstr "Fiecare comandă primește propria adresă de depunere, astfel încât fiecare plată este asociată comenzii ei. Receivify o redirecționează automat către portofelul tău; tranzacția de redirecționare apare aici imediat ce este trimisă."
+
+msgid "No transaction seen yet."
+msgstr "Nicio tranzacție văzută încă."
+
+msgid "Copied"
+msgstr "Copiat"
+
+msgid "Copy"
+msgstr "Copiază"
+
+msgid "Awaiting payment"
+msgstr "Se așteaptă plata"
+
+msgid "Payment detected, confirming"
+msgstr "Plată detectată, se confirmă"
+
+msgid "Underpaid"
+msgstr "Plătit insuficient"
+
+msgid "Cancelled"
+msgstr "Anulat"
+
+msgid "Failed"
+msgstr "Eșuat"
+
+#. translators: 1: confirmations so far, 2: confirmations needed
+msgid "Confirmed"
+msgstr "Confirmat"
+
+#. translators: 1: confirmations so far, 2: confirmations needed translators: 1: confirmations so far, 2: confirmations needed. Keep %1$d and %2$d.
+msgid "%1$d of %2$d confirmations"
+msgstr "%1$d din %2$d confirmări"
+
+#. translators: %s: the missing amount, e.g. "0.5 USDC ($0.50)"
+msgid "Underpaid: %s short."
+msgstr "Plătit insuficient: lipsesc %s."
+
+#. translators: %s: the extra amount, e.g. "0.5 USDC ($0.50)"
+msgid "Overpaid: %s extra."
+msgstr "Plătit în plus: %s în plus."
+
+msgid "No API key saved."
+msgstr "Nicio cheie API salvată."
+
+msgid "Do not change the status (note only)"
+msgstr "Nu schimba starea (doar notă)"
+
+msgid "WooCommerce default (Processing, or Completed for virtual/downloadable orders)"
+msgstr "Implicit WooCommerce (În curs de procesare sau Finalizată pentru comenzile virtuale/descărcabile)"
+
+msgctxt "Order status"
+msgid "Processing"
+msgstr "În curs de procesare"
+
+msgctxt "Order status"
+msgid "Completed"
+msgstr "Finalizată"
+
+msgctxt "Order status"
+msgid "On hold"
+msgstr "În așteptare"
+
+msgctxt "Order status"
+msgid "Failed"
+msgstr "Eșuată"
+
+msgctxt "Order status"
+msgid "Cancelled"
+msgstr "Anulată"
+
+msgid "Connection"
+msgstr "Conexiune"
+
+msgid "Coins"
+msgstr "Monede"
+
+msgid "Checkout"
+msgstr "Finalizare comandă"
+
+msgid "Appearance"
+msgstr "Aspect"
+
+msgid "Order handling"
+msgstr "Gestionarea comenzilor"
+
+msgid "Advanced"
+msgstr "Avansat"
+
+msgid "Your Receivify account"
+msgstr "Contul tău Receivify"
+
+msgid "Click Connect and sign in with your email and a one-time code: the API key and webhook secret are created and saved for you. Or paste them from your Receivify dashboard, click Save changes, then click Test connection."
+msgstr "Apasă pe Conectează și autentifică-te cu e-mailul și un cod unic: cheia API și secretul webhook sunt create și salvate pentru tine. Sau lipește-le din panoul tău Receivify, apasă pe Salvează modificările, apoi pe Testează conexiunea."
+
+msgid "Offer crypto at checkout"
+msgstr "Oferă cripto la finalizarea comenzii"
+
+msgid "Customers see \"Pay with crypto\" as a payment option."
+msgstr "Clienții văd „Plătește cu cripto” ca opțiune de plată."
+
+msgid "Default: off. Turn it on once Test connection says everything is OK."
+msgstr "Implicit: oprit. Pornește-l după ce Testează conexiunea arată că totul este în regulă."
+
+msgid "Connect this store"
+msgstr "Conectează acest magazin"
+
+msgid "API key"
+msgstr "Cheie API"
+
+msgid "Starts with rcv_live_. Find it in your Receivify dashboard under Settings → API keys. It stays on your server and is never shown to customers."
+msgstr "Începe cu rcv_live_. O găsești în panoul tău Receivify la Setări → Chei API. Rămâne pe serverul tău și nu este afișată niciodată clienților."
+
+#. translators: %s: this store's webhook address
+msgid "Starts with whsec_. Lets this store check that payment updates really come from Receivify. In your Receivify dashboard, add a webhook for this address: %s"
+msgstr "Începe cu whsec_. Permite acestui magazin să verifice că actualizările de plată vin într-adevăr de la Receivify. În panoul tău Receivify, adaugă un webhook pentru această adresă: %s"
+
+msgid "Starts with whsec_. Lets this store check that payment updates really come from Receivify."
+msgstr "Începe cu whsec_. Permite acestui magazin să verifice că actualizările de plată vin într-adevăr de la Receivify."
+
+msgid "Check the connection"
+msgstr "Verifică conexiunea"
+
+msgid "Account summary"
+msgstr "Rezumatul contului"
+
+msgid "Where your money goes"
+msgstr "Unde ajung banii tăi"
+
+msgid "Each coin is paid out to the address you set in your Receivify dashboard. Coins without an address are hidden from customers."
+msgstr "Fiecare monedă este plătită la adresa pe care ai setat-o în panoul tău Receivify. Monedele fără adresă sunt ascunse clienților."
+
+msgid "Receivify address"
+msgstr "Adresa Receivify"
+
+msgid "Only change this if Receivify gave you a different address. Must start with https:// and be a public address. Default: https://receivify.io"
+msgstr "Modificați doar dacă Receivify v-a indicat o altă adresă. Trebuie să înceapă cu https:// și să fie o adresă publică. Implicit: https://receivify.io"
+
+msgid "Old webhook secret (while switching)"
+msgstr "Secret webhook vechi (în timpul schimbării)"
+
+msgid "Only for the 24 hours after you create a new webhook secret: paste the old one here so payments already under way still update. Empty it afterwards."
+msgstr "Doar în cele 24 de ore după ce creezi un nou secret webhook: lipește aici secretul vechi pentru ca plățile deja în curs să se actualizeze în continuare. Golește câmpul după aceea."
+
+msgid "Which coins you accept"
+msgstr "Ce monede accepți"
+
+msgid "Tick the coins customers can pay with. A coin marked \"needs payout address\" stays hidden until you add an address for it in Receivify."
+msgstr "Bifează monedele cu care pot plăti clienții. O monedă marcată „necesită adresă de încasare” rămâne ascunsă până adaugi o adresă pentru ea în Receivify."
+
+msgid "How customers pick a coin"
+msgstr "Cum aleg clienții o monedă"
+
+msgid "Customers choose"
+msgstr "Clienții aleg"
+
+msgid "One coin only"
+msgstr "O singură monedă"
+
+msgid "They pick from the coins you tick below. Recommended."
+msgstr "Aleg dintre monedele pe care le bifezi mai jos. Recomandat."
+
+msgid "No choice: every order is paid in the one coin you pick."
+msgstr "Fără alegere: fiecare comandă se plătește în singura monedă pe care o alegi."
+
+msgid "The one coin"
+msgstr "Moneda unică"
+
+msgid "Every order is paid in this coin. Default: Bitcoin."
+msgstr "Fiecare comandă se plătește în această monedă. Implicit: Bitcoin."
+
+msgid "Each coin on its network, in groups. Coins your Receivify account cannot accept right now are hidden from customers automatically."
+msgstr "Fiecare monedă pe rețeaua ei, în grupuri. Monedele pe care contul tău Receivify nu le poate accepta acum sunt ascunse automat clienților."
+
+msgid "Where customers pay"
+msgstr "Unde plătesc clienții"
+
+msgid "Choose whether customers pay on Receivify's secure page or stay on your store."
+msgstr "Alege dacă clienții plătesc pe pagina securizată Receivify sau rămân în magazinul tău."
+
+msgid "On Receivify's page"
+msgstr "Pe pagina Receivify"
+
+msgid "On your store"
+msgstr "În magazinul tău"
+
+msgid "Customers go to a secure Receivify page to pay, then come back to your store. Default."
+msgstr "Clienții merg pe o pagină securizată Receivify pentru a plăti, apoi se întorc în magazinul tău. Implicit."
+
+msgid "Customers stay on your site and pay on your order page instead of going to Receivify."
+msgstr "Clienții rămân pe site-ul tău și plătesc pe pagina comenzii, în loc să meargă la Receivify."
+
+msgid "WooCommerce order summary above the payment"
+msgstr "Rezumatul comenzii WooCommerce deasupra plății"
+
+msgid "Hide it"
+msgstr "Ascunde-l"
+
+msgid "Show it as cards"
+msgstr "Afișează-l ca cartonașe"
+
+msgid "WooCommerce's own list (order number, date, total, payment method) is hidden, because the payment box already shows the order. Default."
+msgstr "Lista proprie WooCommerce (numărul comenzii, data, totalul, metoda de plată) este ascunsă, pentru că suma de plată arată deja comanda. Implicit."
+
+msgid "Shows that list as a neat row of labelled cards in your theme's style, above the payment box."
+msgstr "Afișează acea listă ca un rând ordonat de cartonașe etichetate, în stilul temei tale, deasupra casetei de plată."
+
+msgid "How the payment page looks when customers pay on your store. It sits inside your theme, between your own header and footer."
+msgstr "Cum arată pagina de plată când clienții plătesc în magazinul tău. Se află în tema ta, între antetul și subsolul tău."
+
+msgid "Pick a card, then Save changes. \"Preview\" opens a sample with made-up data in a new tab. Colours and texts come from the Appearance tab. Default: Original."
+msgstr "Alege un card, apoi apasă pe Salvează modificările. „Previzualizare” deschide un exemplu cu date inventate într-o filă nouă. Culorile și textele vin din fila Aspect. Implicit: Original."
+
+msgid "After payment"
+msgstr "După plată"
+
+msgid "Where customers end up once they have paid."
+msgstr "Unde ajung clienții după ce au plătit."
+
+msgid "Back to your store after"
+msgstr "Înapoi în magazinul tău după"
+
+msgid "seconds"
+msgstr "secunde"
+
+msgid "On Receivify's page, the \"Paid\" message shows this long before customers are sent back automatically. 0 = show a \"Back to store\" button instead. Default: 3 seconds."
+msgstr "Pe pagina Receivify, mesajul „Plătit” apare atât timp înainte ca clienții să fie trimiși automat înapoi. 0 = afișează în schimb un buton „Înapoi în magazin”. Implicit: 3 secunde."
+
+msgid "Page they come back to"
+msgstr "Pagina la care se întorc"
+
+msgid "Your thank-you page"
+msgstr "Pagina ta de mulțumire"
+
+msgid "A page you choose"
+msgstr "O pagină aleasă de tine"
+
+msgid "WooCommerce's normal \"Order received\" page. Default."
+msgstr "Pagina obișnuită „Comandă primită” din WooCommerce. Implicit."
+
+msgid "Any https page on your site, e.g. a special thank-you page."
+msgstr "Orice pagină https de pe site-ul tău, de ex. o pagină de mulțumire specială."
+
+msgid "Your page's address"
+msgstr "Adresa paginii tale"
+
+msgid "e.g. https://yourshop.com/thanks/?order={order}. {order} becomes the order number and {key} the order key. Must start with https://."
+msgstr "de ex. https://magazinultau.ro/multumim/?order={order}. {order} devine numărul comenzii, iar {key} cheia comenzii. Trebuie să înceapă cu https://."
+
+msgid "Live status"
+msgstr "Stare în timp real"
+
+msgid "Extra detail on the payment page on your store while the customer waits for their payment to go through. Only when customers pay on your store."
+msgstr "Detalii suplimentare pe pagina de plată din magazinul tău cât timp clientul așteaptă finalizarea plății. Doar când clienții plătesc în magazinul tău."
+
+msgid "Transaction ID"
+msgstr "ID tranzacție"
+
+msgid "Show the transaction ID once payment is seen."
+msgstr "Arată ID-ul tranzacției imediat ce plata este văzută."
+
+msgid "A short version of the ID with a Copy button and a \"View on explorer\" link, so customers can see their payment on the network. Default: off."
+msgstr "O versiune scurtă a ID-ului, cu buton Copiază și link „Vezi în explorator”, ca clienții să-și vadă plata în rețea. Implicit: oprit."
+
+msgid "Progress bar"
+msgstr "Bară de progres"
+
+msgid "Show a confirmations progress bar."
+msgstr "Arată o bară de progres a confirmărilor."
+
+msgid "e.g. \"2 of 6 confirmations\". For networks that finalise instead of counting (Ethereum, Solana, Tron…) it shows \"Waiting for the network to finalise\". Default: off."
+msgstr "de ex. „2 din 6 confirmări”. Pentru rețelele care finalizează în loc să numere (Ethereum, Solana, Tron…) arată „Se așteaptă finalizarea de către rețea”. Implicit: oprit."
+
+msgid "Celebrate when paid"
+msgstr "Sărbătorește la plată"
+
+msgid "Nothing"
+msgstr "Nimic"
+
+msgid "Confetti"
+msgstr "Confetti"
+
+msgid "Checkmark"
+msgstr "Bifă"
+
+msgid "Just the \"Payment received\" message. Default."
+msgstr "Doar mesajul „Plată primită”. Implicit."
+
+msgid "A short burst of confetti (a checkmark for customers who prefer less motion)."
+msgstr "O scurtă explozie de confetti (o bifă pentru clienții care preferă mai puțină mișcare)."
+
+msgid "A green tick that draws itself."
+msgstr "O bifă verde care se desenează singură."
+
+msgid "You can use {confirmations}, {required} and {txid}. Empty = the standard text."
+msgstr "Poți folosi {confirmations}, {required} și {txid}. Gol = textul standard."
+
+msgid "Message: payment seen"
+msgstr "Mesaj: plată văzută"
+
+msgid "Payment detected — waiting for confirmations."
+msgstr "Plată detectată — se așteaptă confirmările."
+
+#. translators: %s: the list of placeholders
+msgid "Shown as soon as the payment appears on the network. %s"
+msgstr "Afișat imediat ce plata apare în rețea. %s"
+
+msgid "Message: confirming"
+msgstr "Mesaj: se confirmă"
+
+#. translators: %s: the list of placeholders
+msgid "Shown once it has at least one confirmation, e.g. \"Confirming: {confirmations} of {required}\". %s"
+msgstr "Afișat după ce are cel puțin o confirmare, de ex. „Se confirmă: {confirmations} din {required}”. %s"
+
+msgid "Message: paid"
+msgstr "Mesaj: plătit"
+
+msgid "Payment received! Taking you to your order…"
+msgstr "Plată primită! Te ducem la comanda ta…"
+
+#. translators: %s: the list of placeholders
+msgid "Shown when the payment is complete. %s"
+msgstr "Afișat când plata este completă. %s"
+
+msgid "Message: time ran out"
+msgstr "Mesaj: timpul a expirat"
+
+msgid "This payment window has closed."
+msgstr "Această fereastră de plată s-a închis."
+
+#. translators: %s: the list of placeholders
+msgid "Shown when nobody paid in time. %s"
+msgstr "Afișat când nimeni nu a plătit la timp. %s"
+
+msgid "At checkout"
+msgstr "La finalizarea comenzii"
+
+msgid "What customers see in your list of payment methods."
+msgstr "Ce văd clienții în lista ta de metode de plată."
+
+msgid "Name at checkout"
+msgstr "Nume la finalizarea comenzii"
+
+msgid "Pay with crypto"
+msgstr "Plătește cu cripto"
+
+msgid "The name of this payment option, e.g. \"Pay with crypto\". Default: Pay with crypto."
+msgstr "Numele acestei opțiuni de plată, de ex. „Plătește cu cripto”. Implicit: Plătește cu cripto."
+
+msgid "Text under the name"
+msgstr "Text sub nume"
+
+msgid "Pay with Bitcoin, USDT, USDC or another cryptocurrency."
+msgstr "Plătește cu Bitcoin, USDT, USDC sau altă criptomonedă."
+
+msgid "One short sentence customers see when they choose crypto."
+msgstr "O propoziție scurtă pe care clienții o văd când aleg cripto."
+
+msgid "Icon next to the name"
+msgstr "Pictogramă lângă nume"
+
+msgid "No icon"
+msgstr "Fără pictogramă"
+
+msgid "Coin logos"
+msgstr "Sigle ale monedelor"
+
+msgid "My own image"
+msgstr "Propria mea imagine"
+
+msgid "Just the name. Default."
+msgstr "Doar numele. Implicit."
+
+msgid "Small logos of the first coins you accept."
+msgstr "Sigle mici ale primelor monede pe care le accepți."
+
+msgid "An image from a web address."
+msgstr "O imagine de la o adresă web."
+
+msgid "Image address"
+msgstr "Adresa imaginii"
+
+msgid "An https image about 24 pixels high, e.g. one from your Media Library."
+msgstr "O imagine https înaltă de aproximativ 24 de pixeli, de ex. una din Biblioteca ta media."
+
+msgid "Order button text"
+msgstr "Textul butonului de comandă"
+
+msgid "Place order"
+msgstr "Plasează comanda"
+
+msgid "Text on the order button when crypto is chosen, e.g. \"Continue to payment\". Empty keeps \"Place order\"."
+msgstr "Textul de pe butonul de comandă când se alege cripto, de ex. „Continuă către plată”. Gol păstrează „Plasează comanda”."
+
+msgid "Colours"
+msgstr "Culori"
+
+msgid "By default everything uses your theme's font and colours. Set a colour only to change it."
+msgstr "Implicit, totul folosește fontul și culorile temei tale. Setează o culoare doar ca să o schimbi."
+
+msgid "Light or dark"
+msgstr "Deschis sau întunecat"
+
+msgid "Match my theme"
+msgstr "Potrivit cu tema mea"
+
+msgid "Dark"
+msgstr "Întunecat"
+
+msgid "Follow the device"
+msgstr "Urmează dispozitivul"
+
+msgid "Uses your theme's colours. Best for most shops. Default."
+msgstr "Folosește culorile temei tale. Cel mai potrivit pentru majoritatea magazinelor. Implicit."
+
+msgid "Dark boxes with light text, for dark themes."
+msgstr "Casete întunecate cu text deschis, pentru teme întunecate."
+
+msgid "Dark when the customer's phone or computer is set to dark mode."
+msgstr "Întunecat când telefonul sau computerul clientului este setat pe modul întunecat."
+
+msgid "Main colour"
+msgstr "Culoarea principală"
+
+msgid "Buttons and the chosen coin, e.g. your brand colour #2271b1. Button text turns black or white by itself so it stays readable. Empty = theme default."
+msgstr "Butoane și moneda aleasă, de ex. culoarea brandului tău #2271b1. Textul butonului devine negru sau alb automat, ca să rămână lizibil. Gol = implicit al temei."
+
+msgid "Text colour"
+msgstr "Culoarea textului"
+
+msgid "Empty = your theme's text colour."
+msgstr "Gol = culoarea textului din tema ta."
+
+msgid "Background colour"
+msgstr "Culoarea fundalului"
+
+msgid "Behind the coin list and payment page. Empty = no background of its own."
+msgstr "În spatele listei de monede și al paginii de plată. Gol = fără fundal propriu."
+
+msgid "Coin list"
+msgstr "Lista de monede"
+
+msgid "How the coins look when customers choose one."
+msgstr "Cum arată monedele când clienții aleg una."
+
+msgid "Layout"
+msgstr "Aranjare"
+
+msgid "Cards"
+msgstr "Carduri"
+
+msgid "List"
+msgstr "Listă"
+
+msgid "Dropdown"
+msgstr "Meniu derulant"
+
+msgid "A grid of coin cards. Default."
+msgstr "O grilă de carduri cu monede. Implicit."
+
+msgid "One coin per row."
+msgstr "O monedă pe rând."
+
+msgid "A single dropdown, saves space."
+msgstr "Un singur meniu derulant, economisește spațiu."
+
+msgid "Show logos next to coins."
+msgstr "Arată sigle lângă monede."
+
+msgid "Default: on."
+msgstr "Implicit: pornit."
+
+msgid "Network marks"
+msgstr "Marcaje de rețea"
+
+msgid "Show a small network mark on tokens, e.g. the Tron mark on USDT, so customers pick the right network."
+msgstr "Arată un mic marcaj de rețea pe tokenuri, de ex. marcajul Tron pe USDT, ca clienții să aleagă rețeaua corectă."
+
+msgid "Full coin names"
+msgstr "Numele complete ale monedelor"
+
+msgid "Show the full name under the symbol, e.g. \"Tether\" under USDT."
+msgstr "Arată numele complet sub simbol, de ex. „Tether” sub USDT."
+
+msgid "Default: off."
+msgstr "Implicit: oprit."
+
+msgid "Coin groups"
+msgstr "Grupuri de monede"
+
+msgid "Sort coins into groups such as Popular and Stablecoins."
+msgstr "Sortează monedele în grupuri precum Populare și Stablecoin-uri."
+
+msgid "Default: off. A search box appears by itself when more than 8 coins are shown."
+msgstr "Implicit: oprit. O casetă de căutare apare singură când sunt afișate mai mult de 8 monede."
+
+msgid "Payment page"
+msgstr "Pagina de plată"
+
+msgid "What the payment page on your store shows (only when customers pay on your store, see the Checkout tab)."
+msgstr "Ce arată pagina de plată din magazinul tău (doar când clienții plătesc în magazinul tău, vezi fila Finalizare comandă)."
+
+msgid "QR code"
+msgstr "Cod QR"
+
+msgid "Show a QR code customers can scan with their wallet app."
+msgstr "Arată un cod QR pe care clienții îl pot scana cu aplicația portofelului."
+
+msgid "Copy buttons"
+msgstr "Butoane de copiere"
+
+msgid "Show \"Copy\" buttons next to the amount and address."
+msgstr "Arată butoane „Copiază” lângă sumă și adresă."
+
+msgid "Time limit"
+msgstr "Limită de timp"
+
+msgid "Show how long the customer has left to pay."
+msgstr "Arată cât timp mai are clientul pentru a plăti."
+
+msgid "Show the time limit as"
+msgstr "Arată limita de timp ca"
+
+msgid "Countdown"
+msgstr "Numărătoare inversă"
+
+msgid "Clock time"
+msgstr "Oră"
+
+msgid "Both"
+msgstr "Ambele"
+
+msgid "e.g. 14:59 left. Default."
+msgstr "de ex. mai sunt 14:59. Implicit."
+
+msgid "e.g. \"Expires at 14:32\"."
+msgstr "de ex. „Expiră la 14:32”."
+
+msgid "The countdown and the clock time."
+msgstr "Numărătoarea inversă și ora."
+
+msgid "Show \"Waiting for payment\", \"Confirming…\" and \"Paid\" as it happens."
+msgstr "Arată „Se așteaptă plata”, „Se confirmă…” și „Plătit” pe măsură ce se întâmplă."
+
+msgid "\"Open in wallet\" link"
+msgstr "Link „Deschide în portofel”"
+
+msgid "Show a link that opens the customer's wallet app with the payment filled in."
+msgstr "Arată un link care deschide aplicația portofelului clientului cu plata completată."
+
+msgid "Block explorer link"
+msgstr "Link către exploratorul de blocuri"
+
+msgid "Show a link to view the payment address on a public block explorer."
+msgstr "Arată un link pentru a vedea adresa de plată într-un explorator public de blocuri."
+
+msgid "Text"
+msgstr "Text"
+
+msgid "Your own wording. Leave a box empty to use the standard text, translated into the customer's language."
+msgstr "Formulările tale. Lasă o casetă goală pentru a folosi textul standard, tradus în limba clientului."
+
+msgid "Payment page heading"
+msgstr "Titlul paginii de plată"
+
+msgid "Pay with {coin}"
+msgstr "Plătește cu {coin}"
+
+msgid "e.g. \"Pay {amount} {symbol} for order {order}\". You can use {coin}, {symbol}, {amount} and {order}."
+msgstr "de ex. „Plătește {amount} {symbol} pentru comanda {order}”. Poți folosi {coin}, {symbol}, {amount} și {order}."
+
+msgid "Payment instructions"
+msgstr "Instrucțiuni de plată"
+
+msgid "Send exactly this amount. Network fees are on top."
+msgstr "Trimite exact această sumă. Comisioanele rețelei se adaugă separat."
+
+msgid "Shown under the amount. Same {placeholders} as the heading. Simple HTML such as <strong> is allowed."
+msgstr "Afișat sub sumă. Aceleași {placeholders} ca titlul. HTML simplu, precum <strong>, este permis."
+
+msgid "Thank-you page message"
+msgstr "Mesaj pe pagina de mulțumire"
+
+msgid "Extra text on the \"Order received\" page for crypto orders, e.g. \"Thanks! Your order {order} ships today.\" Empty = nothing extra."
+msgstr "Text suplimentar pe pagina „Comandă primită” pentru comenzile în cripto, de ex. „Mulțumim! Comanda ta {order} pleacă azi.” Gol = nimic în plus."
+
+msgid "Corner roundness"
+msgstr "Rotunjirea colțurilor"
+
+msgid "pixels"
+msgstr "pixeli"
+
+msgid "0 = square corners, 32 = very round. Empty = 10 pixels."
+msgstr "0 = colțuri drepte, 32 = foarte rotunjite. Gol = 10 pixeli."
+
+msgid "Text size"
+msgstr "Mărimea textului"
+
+msgid "Smaller (90%)"
+msgstr "Mai mic (90%)"
+
+msgid "Same as my theme (100%)"
+msgstr "La fel ca tema mea (100%)"
+
+msgid "Larger (110%)"
+msgstr "Mai mare (110%)"
+
+msgid "Largest (125%)"
+msgstr "Cel mai mare (125%)"
+
+msgid "Default: same as your theme."
+msgstr "Implicit: la fel ca tema ta."
+
+msgid "Order status"
+msgstr "Starea comenzii"
+
+msgid "What happens to the WooCommerce order at each step. An order that is already paid is never moved back."
+msgstr "Ce se întâmplă cu comanda WooCommerce la fiecare pas. O comandă deja plătită nu este mutată niciodată înapoi."
+
+msgid "When the payment is complete"
+msgstr "Când plata este completă"
+
+msgid "Default: WooCommerce decides (Processing, or Completed for downloads and virtual products)."
+msgstr "Implicit: WooCommerce decide (În curs de procesare sau Finalizată pentru descărcări și produse virtuale)."
+
+msgid "When a payment is on its way"
+msgstr "Când o plată este în curs"
+
+msgid "The customer has paid but the network is still confirming it. Default: On hold."
+msgstr "Clientul a plătit, dar rețeaua încă o confirmă. Implicit: În așteptare."
+
+msgid "When the time to pay runs out"
+msgstr "Când timpul de plată expiră"
+
+msgid "Nobody paid in time. Default: Cancelled (stock goes back)."
+msgstr "Nimeni nu a plătit la timp. Implicit: Anulată (stocul se restabilește)."
+
+msgid "When the customer paid too little"
+msgstr "Când clientul a plătit prea puțin"
+
+msgid "Default: On hold, so you can contact the customer."
+msgstr "Implicit: În așteptare, ca să poți contacta clientul."
+
+msgid "When the payment is cancelled"
+msgstr "Când plata este anulată"
+
+msgid "Default: Cancelled."
+msgstr "Implicit: Anulată."
+
+msgid "When the payment fails"
+msgstr "Când plata eșuează"
+
+msgid "Rare: Receivify could not complete the payout. Default: Failed."
+msgstr "Rar: Receivify nu a putut finaliza plata către tine. Implicit: Eșuată."
+
+msgid "When to offer crypto"
+msgstr "Când să oferi cripto"
+
+msgid "Hide crypto payments for some orders. Leave a box empty to always offer it."
+msgstr "Ascunde plățile în cripto pentru unele comenzi. Lasă o casetă goală pentru a o oferi mereu."
+
+msgid "Smallest order total"
+msgstr "Cel mai mic total al comenzii"
+
+msgid "No minimum"
+msgstr "Fără minim"
+
+msgid "Hide crypto for orders below this amount, in your store currency, e.g. 5."
+msgstr "Ascunde cripto pentru comenzile sub această sumă, în moneda magazinului tău, de ex. 5."
+
+msgid "Largest order total"
+msgstr "Cel mai mare total al comenzii"
+
+msgid "No maximum"
+msgstr "Fără maxim"
+
+msgid "Hide crypto for orders above this amount, e.g. 5000."
+msgstr "Ascunde cripto pentru comenzile peste această sumă, de ex. 5000."
+
+msgid "Only for these countries"
+msgstr "Doar pentru aceste țări"
+
+msgid "Uses the billing country. Empty = every country."
+msgstr "Folosește țara de facturare. Gol = toate țările."
+
+msgid "Emails and notes"
+msgstr "E-mailuri și note"
+
+msgid "Keep you and your customer informed."
+msgstr "Ține-te pe tine și pe clientul tău la curent."
+
+msgid "Payment details email"
+msgstr "E-mail cu detaliile plății"
+
+msgid "Email the customer how to pay (coin, amount, address and a payment link) as soon as the order is placed."
+msgstr "Trimite clientului pe e-mail cum să plătească (moneda, suma, adresa și un link de plată) imediat ce comanda este plasată."
+
+msgid "Default: off. Change its subject under WooCommerce → Settings → Emails → \"Receivify payment instructions\"."
+msgstr "Implicit: oprit. Schimbă subiectul la WooCommerce → Setări → E-mailuri → „Instrucțiuni de plată Receivify”."
+
+msgid "Order notes"
+msgstr "Note la comandă"
+
+msgid "Add a note to the order for every payment update."
+msgstr "Adaugă o notă la comandă pentru fiecare actualizare a plății."
+
+msgid "Default: on. Off = a note only when the order status changes."
+msgstr "Implicit: pornit. Oprit = o notă doar când se schimbă starea comenzii."
+
+msgid "Accept a small underpayment"
+msgstr "Acceptă o plată ușor insuficientă"
+
+msgid "Up to this percentage short still counts as paid (0 to 5, e.g. 0.5 covers a wallet that rounds down). Empty: your Receivify account setting."
+msgstr "O lipsă de până la acest procent contează totuși ca plătit (0 până la 5, de ex. 0.5 acoperă un portofel care rotunjește în jos). Gol: setarea contului dvs. Receivify."
+
+msgid "Time to pay"
+msgstr "Timp de plată"
+
+msgid "minutes"
+msgstr "minute"
+
+msgid "How long the customer has to send the payment (15 to 1440 minutes). Empty: your Receivify account setting."
+msgstr "Cât timp are clientul pentru a trimite plata (15 până la 1440 de minute). Gol: setarea contului dvs. Receivify."
+
+msgid "Take items out of stock"
+msgstr "Scoate articolele din stoc"
+
+msgid "When the order is placed"
+msgstr "Când comanda este plasată"
+
+msgid "When the payment arrives"
+msgstr "Când sosește plata"
+
+msgid "Items are reserved straight away. Default."
+msgstr "Articolele sunt rezervate imediat. Implicit."
+
+msgid "Items stay available until the customer has paid."
+msgstr "Articolele rămân disponibile până când clientul a plătit."
+
+msgid "Only for these currencies"
+msgstr "Doar pentru aceste monede"
+
+msgid "For shops with a currency switcher. Empty = every currency."
+msgstr "Pentru magazine cu selector de monedă. Gol = toate monedele."
+
+msgid "Only for these shipping methods"
+msgstr "Doar pentru aceste metode de livrare"
+
+msgid "e.g. hide crypto for \"Cash on pickup\". Empty = any shipping method."
+msgstr "de ex. ascunde cripto pentru „Plată la ridicare”. Gol = orice metodă de livrare."
+
+msgid "Testing and problems"
+msgstr "Testare și probleme"
+
+msgid "Switch these on only while you test or when Receivify support asks you to."
+msgstr "Pornește aceste opțiuni doar cât timp testezi sau când îți cere suportul Receivify."
+
+msgid "Test coins"
+msgstr "Monede de test"
+
+msgid "Offer free test-network coins (Sepolia, Base Sepolia, Polygon Amoy) to logged-in shop managers only."
+msgstr "Oferă monede gratuite din rețele de test (Sepolia, Base Sepolia, Polygon Amoy) doar administratorilor de magazin autentificați."
+
+msgid "Default: off. Customers never see them. Only works for Receivify test accounts; tick the coins under Coins → group \"Testnet\"."
+msgstr "Implicit: oprit. Clienții nu le văd niciodată. Funcționează doar cu conturi de test Receivify; bifează monedele la Monede → grupul „Testnet”."
+
+msgid "Write every Receivify request and update to WooCommerce → Status → Logs (source \"receivify\")."
+msgstr "Scrie fiecare cerere și actualizare Receivify în WooCommerce → Stare → Jurnale (sursa „receivify”)."
+
+msgid "Default: off. Keys and secrets are never written. Turn it off when you are done."
+msgstr "Implicit: oprit. Cheile și secretele nu sunt scrise niciodată. Oprește-l când ai terminat."
+
+msgid "Receivify tells this store about payments through a webhook. This shows the last one that arrived."
+msgstr "Receivify anunță acest magazin despre plăți printr-un webhook. Aici îl vezi pe ultimul sosit."
+
+msgid "Last update received"
+msgstr "Ultima actualizare primită"
+
+msgid "Back up or copy settings"
+msgstr "Fă backup sau copiază setările"
+
+msgid "Save these settings to a file, or copy them to another shop. The API key and secrets are never included."
+msgstr "Salvează aceste setări într-un fișier sau copiază-le în alt magazin. Cheia API și secretele nu sunt incluse niciodată."
+
+msgid "Export and import"
+msgstr "Export și import"
+
+msgid "For developers"
+msgstr "Pentru dezvoltatori"
+
+msgid "The payment page sends browser events (receivify:detected, receivify:confirming, receivify:paid, receivify:underpaid, receivify:expired, receivify:cancelled, receivify:wallet_sent, receivify:status) on document. Listen to them from your own theme or analytics code, e.g. document.addEventListener('receivify:paid', e => { /* e.detail */ }). See the plugin README."
+msgstr "Pagina de plată trimite evenimente de browser (receivify:detected, receivify:confirming, receivify:paid, receivify:underpaid, receivify:expired, receivify:cancelled, receivify:wallet_sent, receivify:status) pe document. Ascultă-le din tema ta sau din codul tău de analiză, de ex. document.addEventListener('receivify:paid', e => { /* e.detail */ }). Vezi README-ul pluginului."
+
+msgid "When you delete the plugin"
+msgstr "Când ștergi pluginul"
+
+msgid "Also delete these Receivify settings."
+msgstr "Șterge și aceste setări Receivify."
+
+msgid "Default: off. Orders and their payment details are always kept."
+msgstr "Implicit: oprit. Comenzile și detaliile lor de plată sunt întotdeauna păstrate."
+
+msgid "Your subscription has renewed. Crypto payments cannot be taken from your wallet automatically, so please pay this renewal yourself using the link below. Your subscription continues as soon as the payment is confirmed."
+msgstr "Abonamentul tău a fost reînnoit. Plățile în cripto nu pot fi retrase automat din portofelul tău, așa că plătește tu această reînnoire folosind linkul de mai jos. Abonamentul tău continuă imediat ce plata este confirmată."
+
+msgid "Pay now:"
+msgstr "Plătește acum:"
+
+msgid "Pay this renewal"
+msgstr "Plătește această reînnoire"
+
+msgid "Receivify (Crypto)"
+msgstr "Receivify (Cripto)"
+
+msgid "Accept Bitcoin, USDT, USDC and other crypto via Receivify. Non-custodial."
+msgstr "Acceptă Bitcoin, USDT, USDC și alte criptomonede prin Receivify. Fără custodie."
+
+#. translators: %s: error message
+msgid "Receivify: could not create the renewal invoice (%s). The customer can still pay from the link in the email."
+msgstr "Receivify: nu s-a putut crea factura de reînnoire (%s). Clientul poate plăti în continuare din linkul din e-mail."
+
+msgid "Receivify: renewal due. Crypto cannot be charged automatically, so the customer was emailed a link to pay this renewal. The order is marked paid when the payment confirms."
+msgstr "Receivify: reînnoire scadentă. Cripto nu poate fi taxat automat, așa că clientul a primit pe e-mail un link pentru a plăti această reînnoire. Comanda este marcată ca plătită când plata este confirmată."
+
+msgid "Receivify: renewal due. Crypto cannot be charged automatically, and no renewal email could be sent (check WooCommerce → Settings → Emails). Send the customer the order's payment link."
+msgstr "Receivify: reînnoire scadentă. Cripto nu poate fi taxat automat și nu a putut fi trimis niciun e-mail de reînnoire (verifică WooCommerce → Setări → E-mailuri). Trimite clientului linkul de plată al comenzii."
+
+msgid "This coin isn't available right now, please choose another."
+msgstr "Această monedă nu este disponibilă acum, alege alta."
+
+#. translators: %s: error message
+msgid "Payment error: %s"
+msgstr "Eroare de plată: %s"
+
+msgid "Pay with"
+msgstr "Plătește cu"
+
+msgid "Please choose one of the listed coins to pay with."
+msgstr "Alege una dintre monedele listate pentru a plăti."
+
+msgid "Search coins or networks…"
+msgstr "Caută monede sau rețele…"
+
+msgid "Search coins"
+msgstr "Caută monede"
+
+msgid "Select all"
+msgstr "Selectează tot"
+
+msgid "None"
+msgstr "Niciuna"
+
+msgid "needs payout address"
+msgstr "necesită adresă de încasare"
+
+#. translators: %s: design name
+msgid "Preview %s"
+msgstr "Previzualizare %s"
+
+msgid "Test connection"
+msgstr "Testează conexiunea"
+
+msgid "Send test webhook"
+msgstr "Trimite webhook de test"
+
+msgid "Click Save changes first: both buttons use the saved settings. \"Test connection\" checks your API key, secret and coins. \"Send test webhook\" asks Receivify to send a test payment update to this store."
+msgstr "Apasă mai întâi pe Salvează modificările: ambele butoane folosesc setările salvate. „Testează conexiunea” verifică cheia API, secretul și monedele. „Trimite webhook de test” cere Receivify să trimită acestui magazin o actualizare de plată de test."
+
+msgid "Export settings (JSON)"
+msgstr "Exportă setările (JSON)"
+
+msgid "API key and webhook secrets are never exported."
+msgstr "Cheia API și secretele webhook nu sunt exportate niciodată."
+
+msgid "Settings JSON to import"
+msgstr "JSON cu setări de importat"
+
+msgid "Paste an exported settings JSON here…"
+msgstr "Lipește aici un JSON de setări exportat…"
+
+msgid "Import settings"
+msgstr "Importă setările"
+
+msgid "This store is connected. Connect again to replace the saved API key (the old Connect key for this store stops working)."
+msgstr "Acest magazin este conectat. Conectează-te din nou pentru a înlocui cheia API salvată (vechea cheie Connect a acestui magazin nu va mai funcționa)."
+
+msgid "Your Receivify email"
+msgstr "E-mailul tău Receivify"
+
+msgid "Connect again"
+msgstr "Conectează din nou"
+
+msgid "Connect"
+msgstr "Conectează"
+
+msgid "6-digit code from the email"
+msgstr "Cod de 6 cifre din e-mail"
+
+msgid "6-digit code"
+msgstr "Cod de 6 cifre"
+
+msgid "Two-factor code"
+msgstr "Cod de autentificare în doi pași"
+
+msgid "Finish connecting"
+msgstr "Finalizează conectarea"
+
+msgid "We email you a one-time code. No account yet? Create one at receivify.io first. The key and secret are sent to this server once over HTTPS and stored in these settings; you can still paste them by hand below."
+msgstr "Îți trimitem un cod unic pe e-mail. Nu ai încă un cont? Creează unul mai întâi pe receivify.io. Cheia și secretul sunt trimise o singură dată acestui server prin HTTPS și stocate în aceste setări; le poți în continuare lipi manual mai jos."
+
+msgid "Signature valid, processed"
+msgstr "Semnătură validă, procesat"
+
+msgid "Rejected: bad or missing signature (check the webhook secret and the server clock)"
+msgstr "Respins: semnătură greșită sau lipsă (verifică secretul webhook și ceasul serverului)"
+
+msgid "Rejected: signed, but not a Receivify event"
+msgstr "Respins: semnat, dar nu este un eveniment Receivify"
+
+msgid "No webhook has reached this store yet."
+msgstr "Niciun webhook nu a ajuns încă la acest magazin."
+
+#. translators: %s: date and time
+msgid "Last received: %s"
+msgstr "Ultimul primit: %s"
+
+#. translators: %s: result description
+msgid "Result: %s"
+msgstr "Rezultat: %s"
+
+#. translators: %s: date and time
+msgid "Last valid signature: %s"
+msgstr "Ultima semnătură validă: %s"
+
+msgid "Network"
+msgstr "Rețea"
+
+msgid "Address"
+msgstr "Adresă"
+
+msgid "Set"
+msgstr "Setată"
+
+#. translators: %s: date and time
+msgid "Change pending until %s"
+msgstr "Schimbare în așteptare până la %s"
+
+msgid "Change pending"
+msgstr "Schimbare în așteptare"
+
+msgid "Missing"
+msgstr "Lipsă"
+
+msgid "Receivify did not report payout addresses for this account."
+msgstr "Receivify nu a raportat adrese de încasare pentru acest cont."
+
+#. translators: %s: error message
+msgid "Could not read the payout addresses: %s"
+msgstr "Nu s-au putut citi adresele de încasare: %s"
+
+msgid "No coin is offered at checkout until they can be read again."
+msgstr "Nicio monedă nu este oferită la finalizarea comenzii până când pot fi citite din nou."
+
+msgid "Change in your Receivify dashboard"
+msgstr "Schimbă în panoul tău Receivify"
+
+#. translators: %s: date and time
+msgid "Checked %s"
+msgstr "Verificat %s"
+
+msgid "Read-only on purpose. Payout addresses can only be changed in your Receivify dashboard: the API key is stored on this store's server, and anything that can read it must never be able to redirect your funds. Coins without an active payout address are hidden at checkout; if none of your accepted coins has one, Receivify is hidden entirely."
+msgstr "Doar pentru citire, intenționat. Adresele de încasare pot fi schimbate numai în panoul tău Receivify: cheia API este stocată pe serverul acestui magazin, iar orice poate să o citească nu trebuie să poată redirecționa vreodată fondurile tale. Monedele fără adresă de încasare activă sunt ascunse la finalizarea comenzii; dacă niciuna dintre monedele acceptate nu are una, Receivify este ascuns complet."
+
+msgid "Needs fixing"
+msgstr "Necesită remediere"
+
+msgid "Receivify settings"
+msgstr "Setări Receivify"
+
+msgid "Right now:"
+msgstr "Acum:"
+
+msgid "More options"
+msgstr "Mai multe opțiuni"
+
+msgid "Not connected"
+msgstr "Neconectat"
+
+msgid "Needs webhook secret"
+msgstr "Necesită secret webhook"
+
+msgid "No payout-ready coins"
+msgstr "Nicio monedă pregătită pentru încasare"
+
+msgid "Updates failing"
+msgstr "Actualizări eșuate"
+
+msgid "on"
+msgstr "pornit"
+
+msgid "off"
+msgstr "oprit"
+
+msgid "Not connected yet. Paste your API key and webhook secret below, then click Save changes."
+msgstr "Încă neconectat. Lipește mai jos cheia API și secretul webhook, apoi apasă pe Salvează modificările."
+
+#. translators: %s: Receivify host, e.g. receivify.io
+msgid "Connected to %s. Customers can pay with crypto."
+msgstr "Conectat la %s. Clienții pot plăti cu cripto."
+
+#. translators: %s: Receivify host, e.g. receivify.io
+msgid "Connected to %s, but crypto is switched off, so customers do not see it yet."
+msgstr "Conectat la %s, dar cripto este oprit, deci clienții încă nu îl văd."
+
+#. translators: %s: coin name
+msgid "Every order is paid in %s."
+msgstr "Fiecare comandă se plătește în %s."
+
+#. translators: %d: number of coins
+msgid "Customers choose from %d coin."
+msgid_plural "Customers choose from %d coins."
+msgstr[0] "Clienții aleg dintr-o monedă (%d)."
+msgstr[1] "Clienții aleg dintre %d monede."
+msgstr[2] "Clienții aleg dintre %d de monede."
+
+#. translators: %d: number of coins
+msgid "%d of them has a payout address and is shown."
+msgid_plural "%d of them have a payout address and are shown."
+msgstr[0] "Una dintre ele (%d) are adresă de încasare și este afișată."
+msgstr[1] "%d dintre ele au adresă de încasare și sunt afișate."
+msgstr[2] "%d dintre ele au adresă de încasare și sunt afișate."
+
+msgid "your own page"
+msgstr "propria ta pagină"
+
+msgid "your thank-you page"
+msgstr "pagina ta de mulțumire"
+
+#. translators: 1: design name, 2: "your thank-you page" or "your own page"
+msgid "Customers pay on your store (design \"%1$s\"), then go to %2$s."
+msgstr "Clienții plătesc în magazinul tău (designul „%1$s”), apoi merg la %2$s."
+
+#. translators: %s: "your thank-you page" or "your own page"
+msgid "Customers pay on Receivify's page, then click \"Back to store\" to return to %s."
+msgstr "Clienții plătesc pe pagina Receivify, apoi apasă „Înapoi în magazin” pentru a reveni la %s."
+
+#. translators: 1: "your thank-you page" or "your own page", 2: seconds
+msgid "Customers pay on Receivify's page and come back to %1$s %2$d second after paying."
+msgid_plural "Customers pay on Receivify's page and come back to %1$s %2$d seconds after paying."
+msgstr[0] "Clienții plătesc pe pagina Receivify și revin la %1$s la %2$d secundă după plată."
+msgstr[1] "Clienții plătesc pe pagina Receivify și revin la %1$s la %2$d secunde după plată."
+msgstr[2] "Clienții plătesc pe pagina Receivify și revin la %1$s la %2$d de secunde după plată."
+
+msgid "your theme's colours"
+msgstr "culorile temei tale"
+
+msgid "dark colours"
+msgstr "culori întunecate"
+
+msgid "light or dark colours to match the device"
+msgstr "culori deschise sau întunecate, potrivite cu dispozitivul"
+
+msgid "cards"
+msgstr "carduri"
+
+msgid "a list"
+msgstr "o listă"
+
+msgid "a dropdown"
+msgstr "un meniu derulant"
+
+#. translators: 1: payment method name, 2: colour description, 3: layout description
+msgid "Shown as \"%1$s\" at checkout, in %2$s, with coins as %3$s."
+msgstr "Afișat ca „%1$s” la finalizarea comenzii, în %2$s, cu monedele ca %3$s."
+
+msgid "Processing (or Completed for downloads)"
+msgstr "În curs de procesare (sau Finalizată pentru descărcări)"
+
+msgid "when the payment arrives"
+msgstr "când sosește plata"
+
+msgid "when the order is placed"
+msgstr "când comanda este plasată"
+
+#. translators: 1: order status, 2: "when the order is placed" or "when the payment arrives"
+msgid "Paid orders become %1$s. Items leave stock %2$s."
+msgstr "Comenzile plătite devin %1$s. Articolele ies din stoc %2$s."
+
+msgid "Crypto is only offered for some orders (see \"When to offer crypto\")."
+msgstr "Cripto este oferit doar pentru unele comenzi (vezi „Când să oferi cripto”)."
+
+msgid "Crypto is offered for every order."
+msgstr "Cripto este oferit pentru fiecare comandă."
+
+#. translators: 1: on/off, 2: on/off
+msgid "Debug log is %1$s. Test coins are %2$s."
+msgstr "Jurnalul de depanare este %1$s. Monedele de test sunt %2$s."
+
+msgid "Crypto is switched on, but there is no API key, so customers cannot pay. To fix it: paste your API key on the Connection tab and click Save changes."
+msgstr "Cripto este pornit, dar nu există cheie API, așa că clienții nu pot plăti. Pentru a remedia: lipește cheia API în fila Conexiune și apasă pe Salvează modificările."
+
+msgid "The API key does not look right: it should start with rcv_live_. To fix it: copy it again from your Receivify dashboard (Settings → API keys) and paste it on the Connection tab."
+msgstr "Cheia API nu pare corectă: ar trebui să înceapă cu rcv_live_. Pentru a remedia: copiază-o din nou din panoul tău Receivify (Setări → Chei API) și lipește-o în fila Conexiune."
+
+msgid "The webhook secret does not look right: it should start with whsec_. To fix it: copy it again from your Receivify dashboard (Webhooks) and paste it on the Connection tab."
+msgstr "Secretul webhook nu pare corect: ar trebui să înceapă cu whsec_. Pentru a remedia: copiază-l din nou din panoul tău Receivify (Webhook-uri) și lipește-l în fila Conexiune."
+
+msgid "There is no webhook secret, so paid orders will not update by themselves. To fix it: paste the webhook secret from your Receivify dashboard (Webhooks) on the Connection tab."
+msgstr "Nu există secret webhook, așa că comenzile plătite nu se vor actualiza singure. Pentru a remedia: lipește secretul webhook din panoul tău Receivify (Webhook-uri) în fila Conexiune."
+
+msgid "You chose \"My own image\" as the icon but gave no image address. To fix it: paste an https image address on the Appearance tab, or choose \"No icon\"."
+msgstr "Ai ales „Propria mea imagine” ca pictogramă, dar nu ai dat o adresă de imagine. Pentru a remedia: lipește o adresă https de imagine în fila Aspect sau alege „Fără pictogramă”."
+
+msgid "You chose \"A page you choose\" after payment but gave no address, so customers go to your thank-you page. To fix it: paste the page's https address on the Checkout tab."
+msgstr "Ai ales „O pagină aleasă de tine” după plată, dar nu ai dat nicio adresă, așa că clienții merg la pagina ta de mulțumire. Pentru a remedia: lipește adresa https a paginii în fila Finalizare comandă."
+
+msgid "\"Largest order total\" is smaller than \"Smallest order total\", so crypto is never offered. To fix it: make the largest total bigger, or empty it, on the Order handling tab."
+msgstr "„Cel mai mare total al comenzii” este mai mic decât „Cel mai mic total al comenzii”, deci cripto nu este oferit niciodată. Pentru a remedia: mărește cel mai mare total sau golește-l, în fila Gestionarea comenzilor."
+
+msgid "Crypto is switched on, but none of your accepted coins has a payout address, so it is hidden at checkout. To fix it: add a payout address for at least one coin in your Receivify dashboard, then click Refresh under Connection → \"Where your money goes\"."
+msgstr "Cripto este pornit, dar niciuna dintre monedele acceptate nu are adresă de încasare, așa că este ascuns la finalizarea comenzii. Pentru a remedia: adaugă o adresă de încasare pentru cel puțin o monedă în panoul tău Receivify, apoi apasă pe Reîmprospătează la Conexiune → „Unde ajung banii tăi”."
+
+msgid "Awaiting crypto payment via Receivify."
+msgstr "Se așteaptă plata în cripto prin Receivify."
+
+msgid "No invoice returned."
+msgstr "Nicio factură returnată."
+
+#. translators: 1: attempt number, 2: coin
+msgid "Receivify: new payment attempt %1$d (%2$s)."
+msgstr "Receivify: o nouă încercare de plată %1$d (%2$s)."
+
+msgid "That coin is not available."
+msgstr "Această monedă nu este disponibilă."
+
+msgid "Invalid order."
+msgstr "Comandă nevalidă."
+
+msgid "This link has expired. Go back and try again."
+msgstr "Acest link a expirat. Întoarce-te și încearcă din nou."
+
+msgid "Please choose one of the listed coins."
+msgstr "Alege una dintre monedele listate."
+
+msgid "Receivify: the customer started a new payment after the time to pay ran out."
+msgstr "Receivify: clientul a început o nouă plată după expirarea timpului de plată."
+
+#. translators: %s: coin, e.g. "Tether USDT — Tron (TRC-20)" translators: %s: coin
+msgid "Pay with %s"
+msgstr "Plătește cu %s"
+
+msgid "Payment confirmed ✓"
+msgstr "Plată confirmată ✓"
+
+msgid "View your order"
+msgstr "Vezi comanda ta"
+
+msgid "Choose how you want to pay"
+msgstr "Alege cum vrei să plătești"
+
+msgid "Waiting for your payment…"
+msgstr "Se așteaptă plata ta…"
+
+msgid "Part of the amount has arrived. Send the rest to the same address."
+msgstr "O parte din sumă a sosit. Trimite restul la aceeași adresă."
+
+msgid "This payment was cancelled."
+msgstr "Această plată a fost anulată."
+
+#. translators: %d: number of confirmations
+msgid "%d confirmation(s)"
+msgstr "%d confirmări"
+
+#. translators: %s: a clock time, e.g. 14:32
+msgid "Expires at %s"
+msgstr "Expiră la %s"
+
+msgid "Payment sent, confirming…"
+msgstr "Plată trimisă, se confirmă…"
+
+msgid "Transaction"
+msgstr "Tranzacție"
+
+msgid "View on explorer"
+msgstr "Vezi în explorator"
+
+msgid "Waiting for the network to finalise"
+msgstr "Se așteaptă finalizarea de către rețea"
+
+#. translators: %s: event name
+msgid "Receivify: payment confirmed on-chain (%s)."
+msgstr "Receivify: plată confirmată on-chain (%s)."
+
+msgid "Receivify: status set by the plugin's status mapping."
+msgstr "Receivify: starea a fost setată de maparea stărilor din plugin."
+
+msgid "Receivify: payment detected, awaiting confirmations. Do not ship yet."
+msgstr "Receivify: plată detectată, se așteaptă confirmările. Nu expedia încă."
+
+#. translators: 1: amount received, 2: amount expected (base units)
+msgid "Receivify: underpaid — received %1$s of %2$s base units. Needs a human."
+msgstr "Receivify: plătit insuficient — primit %1$s din %2$s unități de bază. Necesită intervenție umană."
+
+#. translators: 1: invoice id, 2: what happened (expired, cancelled, failed)
+msgid "Receivify: an earlier payment attempt (%1$s) %2$s — ignored, a newer attempt is active."
+msgstr "Receivify: o încercare de plată anterioară (%1$s) %2$s — ignorată, o încercare mai nouă este activă."
+
+msgid "Receivify: invoice expired unpaid."
+msgstr "Receivify: factura a expirat neplătită."
+
+msgid "Receivify: invoice cancelled unpaid."
+msgstr "Receivify: factura a fost anulată neplătită."
+
+msgid "Receivify: settlement failed — needs review."
+msgstr "Receivify: decontarea a eșuat — necesită verificare."
+
+msgid "Pay with Bitcoin or another cryptocurrency."
+msgstr "Plătește cu Bitcoin sau altă criptomonedă."
+
+msgid "Please choose a coin to pay with."
+msgstr "Alege o monedă cu care să plătești."
+
+msgid "Receivify payment instructions"
+msgstr "Instrucțiuni de plată Receivify"
+
+msgid "Sent to the customer when a Receivify crypto invoice is created, if \"Payment instructions email\" is on in the Receivify gateway settings."
+msgstr "Trimis clientului când se creează o factură cripto Receivify, dacă „E-mail cu instrucțiuni de plată” este pornit în setările gateway-ului Receivify."
+
+msgid "How to pay for order {order_number}"
+msgstr "Cum să plătești comanda {order_number}"
+
+msgid "Your crypto payment details"
+msgstr "Detaliile plății tale în cripto"
+
+#. translators: 1: required PHP version, 2: current PHP version
+msgid "PHP %1$s or newer (this server runs %2$s)."
+msgstr "PHP %1$s sau mai nou (acest server rulează %2$s)."
+
+#. translators: 1: required WordPress version, 2: current version
+msgid "WordPress %1$s or newer (this site runs %2$s)."
+msgstr "WordPress %1$s sau mai nou (acest site rulează %2$s)."
+
+msgid "WooCommerce, installed and active."
+msgstr "WooCommerce, instalat și activ."
+
+#. translators: 1: required WooCommerce version, 2: current version
+msgid "WooCommerce %1$s or newer (this site runs %2$s)."
+msgstr "WooCommerce %1$s sau mai nou (acest site rulează %2$s)."
+
+msgid "Receivify Payments is inactive. It needs:"
+msgstr "Receivify Payments este inactiv. Are nevoie de:"
+
+#. translators: %s: order number
+msgid "Thanks for your order %s. To complete it, send the exact amount below."
+msgstr "Mulțumim pentru comanda %s. Pentru a o finaliza, trimite suma exactă de mai jos."
+
+msgid "Coin"
+msgstr "Monedă"
+
+msgid "Amount"
+msgstr "Sumă"
+
+msgid "Pay before"
+msgstr "Plătește înainte de"
+
+msgid "Send on the network shown only, and send exactly this amount: network fees are on top. After the time above this address is no longer watched."
+msgstr "Trimite doar pe rețeaua indicată și trimite exact această sumă: comisioanele rețelei se adaugă separat. După termenul de mai sus, această adresă nu mai este urmărită."
+
+msgid "Payment page:"
+msgstr "Pagina de plată:"
+
+msgid "Open the payment page (QR code and live status)"
+msgstr "Deschide pagina de plată (cod QR și stare în timp real)"
+
+#. translators: 1: coin symbol, 2: network name
+msgid "Send %1$s on the %2$s network only. Coins sent on another network are lost."
+msgstr "Trimite %1$s doar pe rețeaua %2$s. Monedele trimise pe altă rețea se pierd."
+
+msgid "Payment QR code"
+msgstr "Cod QR de plată"
+
+msgid "QR code unavailable. Copy the payment address instead."
+msgstr "Cod QR indisponibil. Copiază în schimb adresa de plată."
+
+msgid "Pay with wallet"
+msgstr "Plătește cu portofelul"
+
+msgid "Open in wallet"
+msgstr "Deschide în portofel"
+
+msgid "View the address on a block explorer"
+msgstr "Vezi adresa într-un explorator de blocuri"
+
+msgid "Pay with a different coin"
+msgstr "Plătește cu altă monedă"
+
+msgid "This payment window has closed"
+msgstr "Această fereastră de plată s-a închis"
+
+msgid "Do not send funds to the address shown before — it is no longer watched. Start a new payment for this order instead."
+msgstr "Nu trimite fonduri la adresa afișată înainte — nu mai este urmărită. Începe în schimb o nouă plată pentru această comandă."
+
+msgid "Start a new payment"
+msgstr "Începe o nouă plată"
+
+msgid "Choose a coin…"
+msgstr "Alege o monedă…"
+
+msgid "Choose another coin. Don't send to the previous address."
+msgstr "Alege altă monedă. Nu trimite la adresa anterioară."
+
+msgid "The previous payment window closed. Do not send funds to its address — start a new payment below."
+msgstr "Fereastra de plată anterioară s-a închis. Nu trimite fonduri la adresa ei — începe o nouă plată mai jos."
+
+msgid "Crypto payments are temporarily unavailable. Please try again shortly or contact us."
+msgstr "Plățile în cripto sunt temporar indisponibile. Încearcă din nou în scurt timp sau contactează-ne."
+
+msgid "Continue to payment"
+msgstr "Continuă către plată"
+
+msgid "Your crypto payment for this order is still open."
+msgstr "Plata ta în cripto pentru această comandă este încă deschisă."
+
+msgid "amount"
+msgstr "sumă"
+
+msgid "address"
+msgstr "adresă"
+
+msgid "View on a block explorer"
+msgstr "Vezi într-un explorator de blocuri"
+
+msgid "Payment received"
+msgstr "Plată primită"
+
+msgid "Taking you to your order…"
+msgstr "Te ducem la comanda ta…"
+
+msgid "send on this network only"
+msgstr "trimite doar pe această rețea"
+
+msgid "Show QR code"
+msgstr "Arată codul QR"
+
+msgid "Explorer"
+msgstr "Explorator"
+
+msgid "Different coin"
+msgstr "Altă monedă"
+
+msgid "Payment received."
+msgstr "Plată primită."
+
+msgid "Do not send funds to the address shown before — it is no longer watched."
+msgstr "Nu trimite fonduri la adresa afișată înainte — nu mai este urmărită."
+
+#. translators: %s: order number
+msgid "Order #%s"
+msgstr "Comanda #%s"
+
+msgid "Order summary"
+msgstr "Rezumatul comenzii"
+
+msgid "Shipping"
+msgstr "Livrare"
+
+msgid "Tax"
+msgstr "Taxe"
+
+msgid "Total"
+msgstr "Total"
+
+msgid "Amount due"
+msgstr "Sumă de plată"
+
+msgid "To address"
+msgstr "La adresa"
+
+msgid "Expires"
+msgstr "Expiră"
+
+msgid "Payment received. Taking you to your order…"
+msgstr "Plată primită. Te ducem la comanda ta…"
+
+msgid "Void"
+msgstr "Anulat"
+
+msgid "You pay"
+msgstr "Plătești"
+
+msgid "Block explorer"
+msgstr "Explorator de blocuri"
+
+msgid "Send the payment"
+msgstr "Trimite plata"
+
+msgid "Confirming on the network"
+msgstr "Se confirmă în rețea"
+
+msgid "Once your payment is seen, it is confirmed automatically."
+msgstr "Odată ce plata ta este văzută, este confirmată automat."

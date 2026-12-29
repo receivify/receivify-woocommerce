@@ -1,0 +1,1874 @@
+# Receivify Payments translation (uk). Distributed under the GPLv2 or later license, like the plugin.
+msgid ""
+msgstr "Project-Id-Version: Receivify Payments 1.7.0\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nLanguage: uk\nPlural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\nX-Domain: receivify-payments\n"
+
+msgid "Payment emails to your customers"
+msgstr "Листи клієнтам про платежі"
+
+msgid "Your branding instead of Receivify's"
+msgstr "Ваш бренд замість Receivify"
+
+msgid "Emails from your own domain"
+msgstr "Листи з вашого власного домену"
+
+#. translators: %s: fee, e.g. "1%"
+msgid "%s fee"
+msgstr "Комісія %s"
+
+#. translators: 1: amount in dollars, 2: lower fee, e.g. "0.65%"
+msgid "%1$s more this month for %2$s."
+msgstr "Ще %1$s цього місяця за комісії %2$s."
+
+msgid "Progress to the next fee level"
+msgstr "Прогрес до наступного рівня комісії"
+
+#. translators: %s: number of credits
+msgid "Credits left: %s"
+msgstr "Залишилося кредитів: %s"
+
+msgid "Unlocked"
+msgstr "Відкрито"
+
+msgid "Locked"
+msgstr "Закрито"
+
+msgid "Progress"
+msgstr "Прогрес"
+
+msgid "Settings"
+msgstr "Налаштування"
+
+msgid "How to unlock"
+msgstr "Як відкрити"
+
+#. translators: 1: number of networks ready, 2: number of networks without an address
+msgid "%1$d networks ready, %2$d without an address"
+msgstr "Мереж готово: %1$d, без адреси: %2$d"
+
+#. translators: %d: number of held payments
+msgid "%d payment is held until you confirm a payout address."
+msgid_plural "%d payments are held until you confirm a payout address."
+msgstr[0] "%d платіж утримується, доки ви не підтвердите адресу для виплат."
+msgstr[1] "%d платежі утримуються, доки ви не підтвердите адресу для виплат."
+msgstr[2] "%d платежів утримується, доки ви не підтвердите адресу для виплат."
+
+msgid "Payouts"
+msgstr "Виплати"
+
+#. translators: %s: date and time
+msgid "Last update sent %s"
+msgstr "Останнє оновлення надіслано: %s"
+
+#. translators: %s: date and time
+msgid "No update sent yet"
+msgstr "Оновлень ще не надсилалося"
+
+#. translators: %d: failed deliveries in the last 24 hours
+msgid "Failing: %d failed in the last 24 hours. Check the webhook secret on this page and the webhook address in your dashboard."
+msgstr "Збої: за останні 24 години невдалих доставок — %d. Перевірте секрет webhook на цій сторінці та адресу webhook у вашій панелі."
+
+msgid "Payment updates"
+msgstr "Оновлення платежів"
+
+#. translators: 1: number of payments, 2: volume in dollars
+msgid "%1$s payments, %2$s in the last 30 days"
+msgstr "Платежів: %1$s, за останні 30 днів: %2$s"
+
+#. translators: %s: date and time
+msgid "Last payment %s"
+msgstr "Останній платіж: %s"
+
+msgid "Activity"
+msgstr "Активність"
+
+msgid "Open"
+msgstr "Відкрити"
+
+msgid "Dashboard"
+msgstr "Панель"
+
+msgid "Payout addresses"
+msgstr "Адреси для виплат"
+
+msgid "Plan and billing"
+msgstr "Тариф і оплата"
+
+msgid "Webhooks"
+msgstr "Webhooks"
+
+msgid "Customer emails"
+msgstr "Листи клієнтам"
+
+msgid "Refresh"
+msgstr "Оновити"
+
+#. translators: %d: number of coins selected
+msgid "%d selected"
+msgstr "Вибрано: %d"
+
+msgid "Testing…"
+msgstr "Перевірка…"
+
+msgid "Sending…"
+msgstr "Надсилання…"
+
+msgid "Importing…"
+msgstr "Імпорт…"
+
+msgid "Request failed. Check your connection and try again."
+msgstr "Запит не виконано. Перевірте підключення й спробуйте ще раз."
+
+msgid "Replace the current non-secret settings with the imported ones?"
+msgstr "Замінити поточні несекретні налаштування імпортованими?"
+
+msgid "Sections"
+msgstr "Розділи"
+
+msgid "No coin matches."
+msgstr "Відповідних монет немає."
+
+msgid "Refreshing…"
+msgstr "Оновлення…"
+
+msgid "Connecting…"
+msgstr "Підключення…"
+
+msgid "Your session expired. Reload the page and try again."
+msgstr "Сеанс завершився. Перезавантажте сторінку й спробуйте ще раз."
+
+msgid "You are not allowed to do this."
+msgstr "У вас немає прав на цю дію."
+
+msgid "Save an API key first."
+msgstr "Спочатку збережіть ключ API."
+
+msgid "The API key does not look like rcv_live_… — check it was pasted whole."
+msgstr "Ключ API не схожий на rcv_live_… — переконайтеся, що його вставлено повністю."
+
+#. translators: %s: error message from Receivify
+msgid "Account: %s"
+msgstr "Акаунт: %s"
+
+#. translators: 1: account email, 2: currency code, 3: fee percentage
+msgid "Connected to %1$s (display currency %2$s, fee %3$s)."
+msgstr "Підключено до %1$s (валюта відображення %2$s, комісія %3$s)."
+
+msgid "Could not read the live coin list (GET /api/v1/assets)."
+msgstr "Не вдалося отримати актуальний список монет (GET /api/v1/assets)."
+
+#. translators: 1: number of coins, 2: comma-separated coin names
+msgid "%1$d accepted coin(s) can settle now: %2$s"
+msgstr "Монет, що приймаються й доступних для розрахунку зараз: %1$d — %2$s"
+
+#. translators: %s: comma-separated coin names
+msgid "Hidden from customers (your account cannot settle them right now): %s"
+msgstr "Приховано від клієнтів (ваш акаунт наразі не може виконувати розрахунки за ними): %s"
+
+msgid "No webhook secret saved: orders will never be marked paid."
+msgstr "Секрет webhook не збережено: замовлення ніколи не позначатимуться як оплачені."
+
+msgid "The webhook secret does not look like whsec_… (32 characters after the prefix)."
+msgstr "Секрет webhook не схожий на whsec_… (після префікса має бути 32 символи)."
+
+msgid "Webhook secret format looks right."
+msgstr "Формат секрету webhook виглядає правильним."
+
+msgid "The previous webhook secret does not look like whsec_…."
+msgstr "Попередній секрет webhook не схожий на whsec_…."
+
+#. translators: %s: webhook URL
+msgid "Webhook URL to register in Receivify: %s"
+msgstr "Адреса webhook для реєстрації в Receivify: %s"
+
+#. translators: %s: webhook URL
+msgid "Register %s as a webhook endpoint in Receivify first, then try again."
+msgstr "Спочатку зареєструйте %s як endpoint webhook у Receivify, потім спробуйте ще раз."
+
+#. translators: %d: HTTP status
+msgid "Delivered: your store answered HTTP %d."
+msgstr "Доставлено: ваш магазин відповів HTTP %d."
+
+msgid "Your store answered 401 (bad signature): the saved webhook secret does not match the account's, or the server clock is more than 5 minutes off."
+msgstr "Ваш магазин відповів 401 (неправильний підпис): збережений секрет webhook не збігається з секретом акаунта, або годинник сервера відхиляється більш ніж на 5 хвилин."
+
+#. translators: %s: HTTP status or error
+msgid "Not delivered: %s."
+msgstr "Не доставлено: %s."
+
+msgid "Receivify sent nothing."
+msgstr "Receivify нічого не надіслав."
+
+msgid "Enter the email address of your Receivify account."
+msgstr "Введіть адресу електронної пошти вашого акаунта Receivify."
+
+msgid "Connect needs an https Receivify address (More options → Receivify address)."
+msgstr "Для підключення потрібна https-адреса Receivify (Додаткові параметри → Адреса Receivify)."
+
+msgid "Unreadable response from Receivify."
+msgstr "Не вдалося прочитати відповідь Receivify."
+
+#. translators: %s: email address
+msgid "If %s has a Receivify account, a 6-digit code is on its way. Enter it below (it expires in 10 minutes)."
+msgstr "Якщо в %s є акаунт Receivify, на пошту надіслано 6-значний код. Введіть його нижче (код дійсний 10 хвилин)."
+
+msgid "That attempt expired. Click Connect again."
+msgstr "Час спроби минув. Натисніть «Підключити» ще раз."
+
+msgid "Enter the 6-digit code from the email."
+msgstr "Введіть 6-значний код із листа."
+
+msgid "This account uses two-factor sign-in: also enter a code from your authenticator app."
+msgstr "Для цього акаунта ввімкнено двофакторну автентифікацію: введіть також код із застосунку-автентифікатора."
+
+#. translators: %s: account email
+msgid "Connected to %s. The API key and webhook secret are saved. Reloading…"
+msgstr "Підключено до %s. Ключ API та секрет webhook збережено. Перезавантаження…"
+
+msgid "Receivify is hidden at checkout."
+msgstr "Receivify приховано на сторінці оформлення замовлення."
+
+msgid "Customers cannot pay because none of your accepted coins has a payout address. To fix it: add a payout address for at least one coin in your Receivify dashboard (for safety it cannot be changed from the store), then click Refresh in Receivify settings → Connection → \"Where your money goes\"."
+msgstr "Клієнти не можуть оплатити, бо для жодної з монет, які ви приймаєте, не вказано адресу для виплат. Як виправити: додайте адресу для виплат хоча б для однієї монети в панелі Receivify (з міркувань безпеки її не можна змінити з магазину), потім натисніть «Оновити» в Налаштування Receivify → Підключення → «Куди надходять ваші гроші»."
+
+msgid "Open the Receivify dashboard"
+msgstr "Відкрити панель Receivify"
+
+msgid "Open Receivify settings"
+msgstr "Відкрити налаштування Receivify"
+
+msgid "The Receivify gateway is not loaded."
+msgstr "Шлюз Receivify не завантажено."
+
+msgid "Sample product"
+msgstr "Приклад товару"
+
+msgid "Another sample"
+msgstr "Ще один приклад"
+
+#. translators: %s: design name
+msgid "Preview: %s"
+msgstr "Попередній перегляд: %s"
+
+msgid "Preview controls"
+msgstr "Керування попереднім переглядом"
+
+msgid "Preview (your theme's header and footer will surround this on the real page)"
+msgstr "Попередній перегляд (на справжній сторінці навколо будуть шапка й підвал вашої теми)"
+
+msgid "Design"
+msgstr "Дизайн"
+
+msgid "State"
+msgstr "Стан"
+
+msgid "Waiting"
+msgstr "Очікування"
+
+msgid "Wallet sent"
+msgstr "Гаманець надіслав"
+
+msgid "Confirming"
+msgstr "Підтвердження"
+
+msgid "Paid"
+msgstr "Оплачено"
+
+msgid "Expired"
+msgstr "Минуло"
+
+msgid "Sample data only. Nothing is sent to Receivify; do not pay the sample address."
+msgstr "Лише приклад даних. У Receivify нічого не надсилається; не оплачуйте прикладну адресу."
+
+msgid "That is not valid JSON."
+msgstr "Це некоректний JSON."
+
+#. translators: %d: number of settings
+msgid "%d settings imported. Reloading…"
+msgstr "Налаштувань імпортовано: %d. Перезавантаження…"
+
+msgid "Not reported by this Receivify version"
+msgstr "Ця версія Receivify не повідомляє"
+
+msgid "Yes"
+msgstr "Так"
+
+msgid "No"
+msgstr "Ні"
+
+msgid "Plugin version"
+msgstr "Версія плагіна"
+
+msgid "Settings version"
+msgstr "Версія налаштувань"
+
+msgid "Enabled"
+msgstr "Увімкнено"
+
+msgid "API URL"
+msgstr "URL API"
+
+msgid "API key saved"
+msgstr "Ключ API збережено"
+
+msgid "Webhook secret"
+msgstr "Секрет webhook"
+
+msgid "Saved, format OK"
+msgstr "Збережено, формат правильний"
+
+msgid "Saved, format WRONG"
+msgstr "Збережено, формат НЕПРАВИЛЬНИЙ"
+
+msgid "Webhook URL"
+msgstr "URL webhook"
+
+msgid "Last webhook received"
+msgstr "Останній отриманий webhook"
+
+msgid "Never"
+msgstr "Ніколи"
+
+msgid "Last webhook result"
+msgstr "Результат останнього webhook"
+
+msgid "Checkout display"
+msgstr "Відображення під час оформлення замовлення"
+
+msgid "Payment page design"
+msgstr "Дизайн сторінки оплати"
+
+msgid "Return after payment"
+msgstr "Повернення після оплати"
+
+msgid "Button only"
+msgstr "Лише кнопка"
+
+msgid "Payout-ready coins"
+msgstr "Монети, готові до виплати"
+
+msgid "Accepted coins"
+msgstr "Монети, що приймаються"
+
+msgid "Sandbox (testnet coins)"
+msgstr "Пісочниця (монети тестової мережі)"
+
+msgid "Debug log"
+msgstr "Журнал налагодження"
+
+msgid "HPOS (custom order tables) in use"
+msgstr "HPOS (користувацькі таблиці замовлень) використовується"
+
+msgid "Store token"
+msgstr "Токен магазину"
+
+msgid "Receivify"
+msgstr "Receivify"
+
+#. translators: %d: HTTP status code
+msgid "Receivify returned HTTP %d."
+msgstr "Receivify повернув HTTP %d."
+
+msgid "Popular"
+msgstr "Популярні"
+
+msgid "Stablecoins"
+msgstr "Стейблкоїни"
+
+msgid "Bitcoin & payments coins"
+msgstr "Bitcoin та платіжні монети"
+
+msgid "Ethereum & L2 native"
+msgstr "Ethereum і нативні монети L2"
+
+msgid "DeFi & other tokens"
+msgstr "DeFi та інші токени"
+
+msgid "Wrapped & bridged"
+msgstr "Обгорнуті та мостові"
+
+msgid "Meme"
+msgstr "Мем-монети"
+
+msgid "Testnet (sandbox)"
+msgstr "Тестова мережа (пісочниця)"
+
+msgid "Original"
+msgstr "Оригінальний"
+
+msgid "The standard page: QR code next to the amount and address. Default."
+msgstr "Стандартна сторінка: QR-код поруч із сумою та адресою. За замовчуванням."
+
+msgid "Classic card"
+msgstr "Класична картка"
+
+msgid "One centred box: QR code on top, amount and address below."
+msgstr "Один блок по центру: QR-код угорі, сума й адреса нижче."
+
+msgid "Split"
+msgstr "Розділений"
+
+msgid "Order summary on the left, payment on the right. Stacks on narrow screens."
+msgstr "Склад замовлення ліворуч, оплата праворуч. На вузьких екранах блоки йдуть один під одним."
+
+msgid "Receipt"
+msgstr "Чек"
+
+msgid "Looks like a paper receipt listing the order and the amount to pay."
+msgstr "Виглядає як паперовий чек зі списком замовлення та сумою до сплати."
+
+msgid "Steps"
+msgstr "Кроки"
+
+msgid "Shows the payment as three steps: Send, Confirming, Paid."
+msgstr "Показує оплату трьома кроками: надсилання, підтвердження, оплачено."
+
+msgid "Compact"
+msgstr "Компактний"
+
+msgid "Small and tidy, for narrow themes. The QR code opens when tapped."
+msgstr "Невеликий і охайний, для вузьких тем. QR-код відкривається після дотику."
+
+#. translators: 1: transaction id, 2: amount and coin, e.g. "25.123 USDC", 3: network, e.g. "Base"
+msgid "Receivify: payment transaction %1$s (%2$s on %3$s)."
+msgstr "Receivify: транзакція платежу %1$s (%2$s у мережі %3$s)."
+
+msgid "View on the block explorer"
+msgstr "Переглянути в оглядачі блоків"
+
+msgid "Receivify payment"
+msgstr "Платіж Receivify"
+
+msgid "No payment recorded yet. Details appear here when Receivify reports the payment."
+msgstr "Платіж поки не зафіксовано. Відомості з’являться тут, коли Receivify повідомить про платіж."
+
+msgid "Order total (locked)"
+msgstr "Сума замовлення (зафіксована)"
+
+#. translators: 1: amount and coin, e.g. "25.123 USDC", 2: network, e.g. "Base"
+msgid "Crypto amount"
+msgstr "Сума в криптовалюті"
+
+#. translators: 1: amount and coin, e.g. "25.123 USDC", 2: network, e.g. "Base"
+msgid "%1$s on %2$s"
+msgstr "%1$s у мережі %2$s"
+
+msgid "Received"
+msgstr "Отримано"
+
+msgid "Status"
+msgstr "Статус"
+
+msgid "Paid at"
+msgstr "Оплачено"
+
+msgid "Transactions"
+msgstr "Транзакції"
+
+msgid "Forwarded to the store"
+msgstr "Переказано до магазину"
+
+msgid "Each order gets its own deposit address, so every payment can be matched to its order. Receivify then forwards the payment to the store's wallet automatically; the forward transaction is shown here once it is sent."
+msgstr "Для кожного замовлення створюється окрема адреса для депозиту, тож кожен платіж можна зіставити із замовленням. Потім Receivify автоматично переказує платіж на гаманець магазину; транзакція переказу відображається тут після надсилання."
+
+msgid "Each order gets its own deposit address, so every payment is matched to its order. Receivify forwards it to your wallet automatically; the forward transaction appears here once it is sent."
+msgstr "Для кожного замовлення створюється окрема адреса для депозиту, тож кожен платіж зіставляється із замовленням. Receivify автоматично переказує його на ваш гаманець; транзакція переказу з’явиться тут після надсилання."
+
+msgid "No transaction seen yet."
+msgstr "Транзакцій поки не видно."
+
+msgid "Copied"
+msgstr "Скопійовано"
+
+msgid "Copy"
+msgstr "Копіювати"
+
+msgid "Awaiting payment"
+msgstr "Очікує оплати"
+
+msgid "Payment detected, confirming"
+msgstr "Платіж виявлено, триває підтвердження"
+
+msgid "Underpaid"
+msgstr "Недоплата"
+
+msgid "Cancelled"
+msgstr "Скасовано"
+
+msgid "Failed"
+msgstr "Не вдалося"
+
+#. translators: 1: confirmations so far, 2: confirmations needed
+msgid "Confirmed"
+msgstr "Підтверджено"
+
+#. translators: 1: confirmations so far, 2: confirmations needed translators: 1: confirmations so far, 2: confirmations needed. Keep %1$d and %2$d.
+msgid "%1$d of %2$d confirmations"
+msgstr "Підтверджень: %1$d із %2$d"
+
+#. translators: %s: the missing amount, e.g. "0.5 USDC ($0.50)"
+msgid "Underpaid: %s short."
+msgstr "Недоплата: бракує %s."
+
+#. translators: %s: the extra amount, e.g. "0.5 USDC ($0.50)"
+msgid "Overpaid: %s extra."
+msgstr "Переплата: зайвих %s."
+
+msgid "No API key saved."
+msgstr "Ключ API не збережено."
+
+msgid "Do not change the status (note only)"
+msgstr "Не змінювати статус (лише примітка)"
+
+msgid "WooCommerce default (Processing, or Completed for virtual/downloadable orders)"
+msgstr "За замовчуванням WooCommerce (Обробка або Виконано для віртуальних і завантажуваних замовлень)"
+
+msgctxt "Order status"
+msgid "Processing"
+msgstr "Обробляється"
+
+msgctxt "Order status"
+msgid "Completed"
+msgstr "Виконано"
+
+msgctxt "Order status"
+msgid "On hold"
+msgstr "На утриманні"
+
+msgctxt "Order status"
+msgid "Failed"
+msgstr "Невдале"
+
+msgctxt "Order status"
+msgid "Cancelled"
+msgstr "Скасовано"
+
+msgid "Connection"
+msgstr "Підключення"
+
+msgid "Coins"
+msgstr "Монети"
+
+msgid "Checkout"
+msgstr "Оформлення замовлення"
+
+msgid "Appearance"
+msgstr "Вигляд"
+
+msgid "Order handling"
+msgstr "Обробка замовлень"
+
+msgid "Advanced"
+msgstr "Додатково"
+
+msgid "Your Receivify account"
+msgstr "Ваш акаунт Receivify"
+
+msgid "Click Connect and sign in with your email and a one-time code: the API key and webhook secret are created and saved for you. Or paste them from your Receivify dashboard, click Save changes, then click Test connection."
+msgstr "Натисніть «Підключити» й увійдіть за допомогою пошти та одноразового коду: ключ API і секрет webhook буде створено й збережено автоматично. Або вставте їх із панелі Receivify, натисніть «Зберегти зміни», потім «Перевірити підключення»."
+
+msgid "Offer crypto at checkout"
+msgstr "Пропонувати криптовалюту під час оформлення замовлення"
+
+msgid "Customers see \"Pay with crypto\" as a payment option."
+msgstr "Клієнти побачать «Оплата криптовалютою» серед способів оплати."
+
+msgid "Default: off. Turn it on once Test connection says everything is OK."
+msgstr "За замовчуванням: вимкнено. Увімкніть, коли перевірка підключення покаже, що все гаразд."
+
+msgid "Connect this store"
+msgstr "Підключити цей магазин"
+
+msgid "API key"
+msgstr "Ключ API"
+
+msgid "Starts with rcv_live_. Find it in your Receivify dashboard under Settings → API keys. It stays on your server and is never shown to customers."
+msgstr "Починається з rcv_live_. Знайдіть його в панелі Receivify: Налаштування → Ключі API. Він зберігається на вашому сервері й ніколи не показується клієнтам."
+
+#. translators: %s: this store's webhook address
+msgid "Starts with whsec_. Lets this store check that payment updates really come from Receivify. In your Receivify dashboard, add a webhook for this address: %s"
+msgstr "Починається з whsec_. Дає змогу магазину перевіряти, що оновлення платежів справді надходять від Receivify. У панелі Receivify додайте webhook для цієї адреси: %s"
+
+msgid "Starts with whsec_. Lets this store check that payment updates really come from Receivify."
+msgstr "Починається з whsec_. Дає змогу магазину перевіряти, що оновлення платежів справді надходять від Receivify."
+
+msgid "Check the connection"
+msgstr "Перевірка підключення"
+
+msgid "Account summary"
+msgstr "Зведення по акаунту"
+
+msgid "Where your money goes"
+msgstr "Куди надходять ваші гроші"
+
+msgid "Each coin is paid out to the address you set in your Receivify dashboard. Coins without an address are hidden from customers."
+msgstr "Кожна монета виплачується на адресу, яку ви вказали в панелі Receivify. Монети без адреси приховано від клієнтів."
+
+msgid "Receivify address"
+msgstr "Адреса Receivify"
+
+msgid "Only change this if Receivify gave you a different address. Must start with https:// and be a public address. Default: https://receivify.io"
+msgstr "Змінюйте, лише якщо Receivify надав вам іншу адресу. Вона має починатися з https:// і бути публічною. Типово: https://receivify.io"
+
+msgid "Old webhook secret (while switching)"
+msgstr "Старий секрет webhook (на час переходу)"
+
+msgid "Only for the 24 hours after you create a new webhook secret: paste the old one here so payments already under way still update. Empty it afterwards."
+msgstr "Лише протягом 24 годин після створення нового секрету webhook: вставте сюди старий, щоб уже розпочаті платежі й далі оновлювалися. Потім очистьте поле."
+
+msgid "Which coins you accept"
+msgstr "Які монети ви приймаєте"
+
+msgid "Tick the coins customers can pay with. A coin marked \"needs payout address\" stays hidden until you add an address for it in Receivify."
+msgstr "Позначте монети, якими можуть платити клієнти. Монета з позначкою «потрібна адреса для виплат» залишається прихованою, доки ви не додасте для неї адресу в Receivify."
+
+msgid "How customers pick a coin"
+msgstr "Як клієнти обирають монету"
+
+msgid "Customers choose"
+msgstr "Клієнти обирають самі"
+
+msgid "One coin only"
+msgstr "Лише одна монета"
+
+msgid "They pick from the coins you tick below. Recommended."
+msgstr "Вони обирають із позначених нижче монет. Рекомендовано."
+
+msgid "No choice: every order is paid in the one coin you pick."
+msgstr "Без вибору: кожне замовлення оплачується тією єдиною монетою, яку ви оберете."
+
+msgid "The one coin"
+msgstr "Єдина монета"
+
+msgid "Every order is paid in this coin. Default: Bitcoin."
+msgstr "Кожне замовлення оплачується цією монетою. За замовчуванням: Bitcoin."
+
+msgid "Each coin on its network, in groups. Coins your Receivify account cannot accept right now are hidden from customers automatically."
+msgstr "Кожна монета у своїй мережі, за групами. Монети, які ваш акаунт Receivify наразі не може приймати, автоматично приховуються від клієнтів."
+
+msgid "Where customers pay"
+msgstr "Де клієнти платять"
+
+msgid "Choose whether customers pay on Receivify's secure page or stay on your store."
+msgstr "Оберіть, чи платять клієнти на захищеній сторінці Receivify, чи залишаються у вашому магазині."
+
+msgid "On Receivify's page"
+msgstr "На сторінці Receivify"
+
+msgid "On your store"
+msgstr "У вашому магазині"
+
+msgid "Customers go to a secure Receivify page to pay, then come back to your store. Default."
+msgstr "Клієнти переходять на захищену сторінку Receivify, платять і повертаються до вашого магазину. За замовчуванням."
+
+msgid "Customers stay on your site and pay on your order page instead of going to Receivify."
+msgstr "Клієнти залишаються на вашому сайті й платять на сторінці замовлення, не переходячи до Receivify."
+
+msgid "WooCommerce order summary above the payment"
+msgstr "Склад замовлення WooCommerce над блоком оплати"
+
+msgid "Hide it"
+msgstr "Приховати"
+
+msgid "Show it as cards"
+msgstr "Показати картками"
+
+msgid "WooCommerce's own list (order number, date, total, payment method) is hidden, because the payment box already shows the order. Default."
+msgstr "Власний список WooCommerce (номер замовлення, дата, сума, спосіб оплати) приховано, бо блок оплати вже показує замовлення. За замовчуванням."
+
+msgid "Shows that list as a neat row of labelled cards in your theme's style, above the payment box."
+msgstr "Показує цей список охайним рядом карток із підписами в стилі вашої теми, над блоком оплати."
+
+msgid "How the payment page looks when customers pay on your store. It sits inside your theme, between your own header and footer."
+msgstr "Як виглядає сторінка оплати, коли клієнти платять у вашому магазині. Вона вбудовується у вашу тему між вашою шапкою та підвалом."
+
+msgid "Pick a card, then Save changes. \"Preview\" opens a sample with made-up data in a new tab. Colours and texts come from the Appearance tab. Default: Original."
+msgstr "Оберіть картку й натисніть «Зберегти зміни». «Попередній перегляд» відкриває в новій вкладці приклад із вигаданими даними. Кольори й тексти беруться з вкладки «Вигляд». За замовчуванням: Оригінальний."
+
+msgid "After payment"
+msgstr "Після оплати"
+
+msgid "Where customers end up once they have paid."
+msgstr "Куди потрапляють клієнти після оплати."
+
+msgid "Back to your store after"
+msgstr "Повернутися до магазину через"
+
+msgid "seconds"
+msgstr "сек."
+
+msgid "On Receivify's page, the \"Paid\" message shows this long before customers are sent back automatically. 0 = show a \"Back to store\" button instead. Default: 3 seconds."
+msgstr "На сторінці Receivify повідомлення «Оплачено» показується стільки часу, після чого клієнтів автоматично повертають. 0 = натомість показати кнопку «Повернутися до магазину». За замовчуванням: 3 секунди."
+
+msgid "Page they come back to"
+msgstr "Сторінка повернення"
+
+msgid "Your thank-you page"
+msgstr "Ваша сторінка подяки"
+
+msgid "A page you choose"
+msgstr "Обрана вами сторінка"
+
+msgid "WooCommerce's normal \"Order received\" page. Default."
+msgstr "Звичайна сторінка WooCommerce «Замовлення отримано». За замовчуванням."
+
+msgid "Any https page on your site, e.g. a special thank-you page."
+msgstr "Будь-яка https-сторінка вашого сайту, наприклад окрема сторінка подяки."
+
+msgid "Your page's address"
+msgstr "Адреса вашої сторінки"
+
+msgid "e.g. https://yourshop.com/thanks/?order={order}. {order} becomes the order number and {key} the order key. Must start with https://."
+msgstr "Наприклад, https://yourshop.com/thanks/?order={order}. {order} замінюється номером замовлення, {key} — ключем замовлення. Має починатися з https://."
+
+msgid "Live status"
+msgstr "Статус наживо"
+
+msgid "Extra detail on the payment page on your store while the customer waits for their payment to go through. Only when customers pay on your store."
+msgstr "Додаткові відомості на сторінці оплати у вашому магазині, поки клієнт чекає проходження платежу. Лише якщо клієнти платять у вашому магазині."
+
+msgid "Transaction ID"
+msgstr "ID транзакції"
+
+msgid "Show the transaction ID once payment is seen."
+msgstr "Показувати ID транзакції, коли платіж помічено."
+
+msgid "A short version of the ID with a Copy button and a \"View on explorer\" link, so customers can see their payment on the network. Default: off."
+msgstr "Скорочений ID із кнопкою «Копіювати» та посиланням «Переглянути в оглядачі», щоб клієнти могли побачити свій платіж у мережі. За замовчуванням: вимкнено."
+
+msgid "Progress bar"
+msgstr "Індикатор виконання"
+
+msgid "Show a confirmations progress bar."
+msgstr "Показувати індикатор підтверджень."
+
+msgid "e.g. \"2 of 6 confirmations\". For networks that finalise instead of counting (Ethereum, Solana, Tron…) it shows \"Waiting for the network to finalise\". Default: off."
+msgstr "Наприклад, «2 із 6 підтверджень». Для мереж, які завершують транзакції, а не лічать підтвердження (Ethereum, Solana, Tron…), показується «Очікування завершення в мережі». За замовчуванням: вимкнено."
+
+msgid "Celebrate when paid"
+msgstr "Святкувати оплату"
+
+msgid "Nothing"
+msgstr "Нічого"
+
+msgid "Confetti"
+msgstr "Конфеті"
+
+msgid "Checkmark"
+msgstr "Галочка"
+
+msgid "Just the \"Payment received\" message. Default."
+msgstr "Лише повідомлення «Платіж отримано». За замовчуванням."
+
+msgid "A short burst of confetti (a checkmark for customers who prefer less motion)."
+msgstr "Короткий залп конфеті (галочка для клієнтів, які надають перевагу меншій анімації)."
+
+msgid "A green tick that draws itself."
+msgstr "Зелена галочка, що малюється сама."
+
+msgid "You can use {confirmations}, {required} and {txid}. Empty = the standard text."
+msgstr "Можна використовувати {confirmations}, {required} і {txid}. Порожньо = стандартний текст."
+
+msgid "Message: payment seen"
+msgstr "Повідомлення: платіж помічено"
+
+msgid "Payment detected — waiting for confirmations."
+msgstr "Платіж виявлено — очікуємо підтверджень."
+
+#. translators: %s: the list of placeholders
+msgid "Shown as soon as the payment appears on the network. %s"
+msgstr "Показується, щойно платіж з’являється в мережі. %s"
+
+msgid "Message: confirming"
+msgstr "Повідомлення: підтвердження"
+
+#. translators: %s: the list of placeholders
+msgid "Shown once it has at least one confirmation, e.g. \"Confirming: {confirmations} of {required}\". %s"
+msgstr "Показується, коли є принаймні одне підтвердження, наприклад «Підтвердження: {confirmations} із {required}». %s"
+
+msgid "Message: paid"
+msgstr "Повідомлення: оплачено"
+
+msgid "Payment received! Taking you to your order…"
+msgstr "Платіж отримано! Переходимо до вашого замовлення…"
+
+#. translators: %s: the list of placeholders
+msgid "Shown when the payment is complete. %s"
+msgstr "Показується, коли платіж завершено. %s"
+
+msgid "Message: time ran out"
+msgstr "Повідомлення: час вийшов"
+
+msgid "This payment window has closed."
+msgstr "Вікно оплати закрито."
+
+#. translators: %s: the list of placeholders
+msgid "Shown when nobody paid in time. %s"
+msgstr "Показується, якщо ніхто не оплатив вчасно. %s"
+
+msgid "At checkout"
+msgstr "Під час оформлення замовлення"
+
+msgid "What customers see in your list of payment methods."
+msgstr "Що клієнти бачать у списку способів оплати."
+
+msgid "Name at checkout"
+msgstr "Назва під час оформлення"
+
+msgid "Pay with crypto"
+msgstr "Оплата криптовалютою"
+
+msgid "The name of this payment option, e.g. \"Pay with crypto\". Default: Pay with crypto."
+msgstr "Назва цього способу оплати, наприклад «Оплата криптовалютою». За замовчуванням: Оплата криптовалютою."
+
+msgid "Text under the name"
+msgstr "Текст під назвою"
+
+msgid "Pay with Bitcoin, USDT, USDC or another cryptocurrency."
+msgstr "Оплатіть Bitcoin, USDT, USDC або іншою криптовалютою."
+
+msgid "One short sentence customers see when they choose crypto."
+msgstr "Одне коротке речення, яке клієнти бачать, обираючи криптовалюту."
+
+msgid "Icon next to the name"
+msgstr "Значок поруч із назвою"
+
+msgid "No icon"
+msgstr "Без значка"
+
+msgid "Coin logos"
+msgstr "Логотипи монет"
+
+msgid "My own image"
+msgstr "Моє зображення"
+
+msgid "Just the name. Default."
+msgstr "Лише назва. За замовчуванням."
+
+msgid "Small logos of the first coins you accept."
+msgstr "Невеликі логотипи перших монет, які ви приймаєте."
+
+msgid "An image from a web address."
+msgstr "Зображення за веб-адресою."
+
+msgid "Image address"
+msgstr "Адреса зображення"
+
+msgid "An https image about 24 pixels high, e.g. one from your Media Library."
+msgstr "Зображення за https заввишки близько 24 пікселів, наприклад із вашої медіатеки."
+
+msgid "Order button text"
+msgstr "Текст кнопки замовлення"
+
+msgid "Place order"
+msgstr "Оформити замовлення"
+
+msgid "Text on the order button when crypto is chosen, e.g. \"Continue to payment\". Empty keeps \"Place order\"."
+msgstr "Текст на кнопці замовлення, коли обрано криптовалюту, наприклад «Перейти до оплати». Порожньо — залишається «Оформити замовлення»."
+
+msgid "Colours"
+msgstr "Кольори"
+
+msgid "By default everything uses your theme's font and colours. Set a colour only to change it."
+msgstr "За замовчуванням використовуються шрифт і кольори вашої теми. Задавайте колір, лише якщо хочете його змінити."
+
+msgid "Light or dark"
+msgstr "Світла чи темна"
+
+msgid "Match my theme"
+msgstr "Як у моїй темі"
+
+msgid "Dark"
+msgstr "Темна"
+
+msgid "Follow the device"
+msgstr "Як на пристрої"
+
+msgid "Uses your theme's colours. Best for most shops. Default."
+msgstr "Використовуються кольори вашої теми. Найкраще для більшості магазинів. За замовчуванням."
+
+msgid "Dark boxes with light text, for dark themes."
+msgstr "Темні блоки зі світлим текстом, для темних тем."
+
+msgid "Dark when the customer's phone or computer is set to dark mode."
+msgstr "Темна, коли на телефоні чи комп’ютері клієнта ввімкнено темний режим."
+
+msgid "Main colour"
+msgstr "Основний колір"
+
+msgid "Buttons and the chosen coin, e.g. your brand colour #2271b1. Button text turns black or white by itself so it stays readable. Empty = theme default."
+msgstr "Кнопки та обрана монета, наприклад колір вашого бренду #2271b1. Текст на кнопках автоматично стає чорним або білим, щоб залишатися читабельним. Порожньо = як у темі."
+
+msgid "Text colour"
+msgstr "Колір тексту"
+
+msgid "Empty = your theme's text colour."
+msgstr "Порожньо = колір тексту вашої теми."
+
+msgid "Background colour"
+msgstr "Колір тла"
+
+msgid "Behind the coin list and payment page. Empty = no background of its own."
+msgstr "Під списком монет і сторінкою оплати. Порожньо = без власного тла."
+
+msgid "Coin list"
+msgstr "Список монет"
+
+msgid "How the coins look when customers choose one."
+msgstr "Як виглядають монети під час вибору."
+
+msgid "Layout"
+msgstr "Макет"
+
+msgid "Cards"
+msgstr "Картки"
+
+msgid "List"
+msgstr "Список"
+
+msgid "Dropdown"
+msgstr "Спадний список"
+
+msgid "A grid of coin cards. Default."
+msgstr "Сітка карток монет. За замовчуванням."
+
+msgid "One coin per row."
+msgstr "Одна монета в рядку."
+
+msgid "A single dropdown, saves space."
+msgstr "Один спадний список, економить місце."
+
+msgid "Show logos next to coins."
+msgstr "Показувати логотипи поруч із монетами."
+
+msgid "Default: on."
+msgstr "За замовчуванням: увімкнено."
+
+msgid "Network marks"
+msgstr "Позначки мереж"
+
+msgid "Show a small network mark on tokens, e.g. the Tron mark on USDT, so customers pick the right network."
+msgstr "Показувати невелику позначку мережі на токенах, наприклад позначку Tron на USDT, щоб клієнти обирали правильну мережу."
+
+msgid "Full coin names"
+msgstr "Повні назви монет"
+
+msgid "Show the full name under the symbol, e.g. \"Tether\" under USDT."
+msgstr "Показувати повну назву під символом, наприклад «Tether» під USDT."
+
+msgid "Default: off."
+msgstr "За замовчуванням: вимкнено."
+
+msgid "Coin groups"
+msgstr "Групи монет"
+
+msgid "Sort coins into groups such as Popular and Stablecoins."
+msgstr "Розділяти монети на групи, наприклад «Популярні» та «Стейблкоїни»."
+
+msgid "Default: off. A search box appears by itself when more than 8 coins are shown."
+msgstr "За замовчуванням: вимкнено. Поле пошуку з’являється саме, коли показано понад 8 монет."
+
+msgid "Payment page"
+msgstr "Сторінка оплати"
+
+msgid "What the payment page on your store shows (only when customers pay on your store, see the Checkout tab)."
+msgstr "Що показує сторінка оплати у вашому магазині (лише якщо клієнти платять у вашому магазині, див. вкладку «Оформлення замовлення»)."
+
+msgid "QR code"
+msgstr "QR-код"
+
+msgid "Show a QR code customers can scan with their wallet app."
+msgstr "Показувати QR-код, який клієнти можуть відсканувати в застосунку гаманця."
+
+msgid "Copy buttons"
+msgstr "Кнопки копіювання"
+
+msgid "Show \"Copy\" buttons next to the amount and address."
+msgstr "Показувати кнопки «Копіювати» поруч із сумою та адресою."
+
+msgid "Time limit"
+msgstr "Ліміт часу"
+
+msgid "Show how long the customer has left to pay."
+msgstr "Показувати, скільки часу лишилося в клієнта на оплату."
+
+msgid "Show the time limit as"
+msgstr "Показувати ліміт часу як"
+
+msgid "Countdown"
+msgstr "Зворотний відлік"
+
+msgid "Clock time"
+msgstr "Час за годинником"
+
+msgid "Both"
+msgstr "Обидва варіанти"
+
+msgid "e.g. 14:59 left. Default."
+msgstr "Наприклад, залишилося 14:59. За замовчуванням."
+
+msgid "e.g. \"Expires at 14:32\"."
+msgstr "Наприклад, «Спливає о 14:32»."
+
+msgid "The countdown and the clock time."
+msgstr "Зворотний відлік і час за годинником."
+
+msgid "Show \"Waiting for payment\", \"Confirming…\" and \"Paid\" as it happens."
+msgstr "Показувати «Очікування оплати», «Підтвердження…» та «Оплачено» в міру виконання."
+
+msgid "\"Open in wallet\" link"
+msgstr "Посилання «Відкрити в гаманці»"
+
+msgid "Show a link that opens the customer's wallet app with the payment filled in."
+msgstr "Показувати посилання, що відкриває застосунок гаманця клієнта із заповненим платежем."
+
+msgid "Block explorer link"
+msgstr "Посилання на оглядач блоків"
+
+msgid "Show a link to view the payment address on a public block explorer."
+msgstr "Показувати посилання для перегляду адреси платежу в публічному оглядачі блоків."
+
+msgid "Text"
+msgstr "Текст"
+
+msgid "Your own wording. Leave a box empty to use the standard text, translated into the customer's language."
+msgstr "Ваші власні формулювання. Залиште поле порожнім, щоб використати стандартний текст, перекладений мовою клієнта."
+
+msgid "Payment page heading"
+msgstr "Заголовок сторінки оплати"
+
+msgid "Pay with {coin}"
+msgstr "Оплата {coin}"
+
+msgid "e.g. \"Pay {amount} {symbol} for order {order}\". You can use {coin}, {symbol}, {amount} and {order}."
+msgstr "Наприклад, «Оплатіть {amount} {symbol} за замовлення {order}». Можна використовувати {coin}, {symbol}, {amount} і {order}."
+
+msgid "Payment instructions"
+msgstr "Інструкції з оплати"
+
+msgid "Send exactly this amount. Network fees are on top."
+msgstr "Надішліть рівно цю суму. Комісії мережі сплачуються окремо."
+
+msgid "Shown under the amount. Same {placeholders} as the heading. Simple HTML such as <strong> is allowed."
+msgstr "Показується під сумою. Ті самі {placeholders}, що й у заголовку. Дозволено простий HTML, наприклад <strong>."
+
+msgid "Thank-you page message"
+msgstr "Повідомлення на сторінці подяки"
+
+msgid "Extra text on the \"Order received\" page for crypto orders, e.g. \"Thanks! Your order {order} ships today.\" Empty = nothing extra."
+msgstr "Додатковий текст на сторінці «Замовлення отримано» для замовлень із криптовалютою, наприклад «Дякуємо! Ваше замовлення {order} відправляється сьогодні». Порожньо = без додаткового тексту."
+
+msgid "Corner roundness"
+msgstr "Заокруглення кутів"
+
+msgid "pixels"
+msgstr "пікселів"
+
+msgid "0 = square corners, 32 = very round. Empty = 10 pixels."
+msgstr "0 = прямі кути, 32 = дуже круглі. Порожньо = 10 пікселів."
+
+msgid "Text size"
+msgstr "Розмір тексту"
+
+msgid "Smaller (90%)"
+msgstr "Менший (90%)"
+
+msgid "Same as my theme (100%)"
+msgstr "Як у моїй темі (100%)"
+
+msgid "Larger (110%)"
+msgstr "Більший (110%)"
+
+msgid "Largest (125%)"
+msgstr "Найбільший (125%)"
+
+msgid "Default: same as your theme."
+msgstr "За замовчуванням: як у вашій темі."
+
+msgid "Order status"
+msgstr "Статус замовлення"
+
+msgid "What happens to the WooCommerce order at each step. An order that is already paid is never moved back."
+msgstr "Що відбувається із замовленням WooCommerce на кожному етапі. Уже оплачене замовлення ніколи не повертається назад."
+
+msgid "When the payment is complete"
+msgstr "Коли платіж завершено"
+
+msgid "Default: WooCommerce decides (Processing, or Completed for downloads and virtual products)."
+msgstr "За замовчуванням: вирішує WooCommerce (Обробка або Виконано для завантажень і віртуальних товарів)."
+
+msgid "When a payment is on its way"
+msgstr "Коли платіж у дорозі"
+
+msgid "The customer has paid but the network is still confirming it. Default: On hold."
+msgstr "Клієнт заплатив, але мережа ще підтверджує платіж. За замовчуванням: На утриманні."
+
+msgid "When the time to pay runs out"
+msgstr "Коли час на оплату вичерпано"
+
+msgid "Nobody paid in time. Default: Cancelled (stock goes back)."
+msgstr "Ніхто не оплатив вчасно. За замовчуванням: Скасовано (товари повертаються на склад)."
+
+msgid "When the customer paid too little"
+msgstr "Коли клієнт заплатив замало"
+
+msgid "Default: On hold, so you can contact the customer."
+msgstr "За замовчуванням: На утриманні, щоб ви могли зв’язатися з клієнтом."
+
+msgid "When the payment is cancelled"
+msgstr "Коли платіж скасовано"
+
+msgid "Default: Cancelled."
+msgstr "За замовчуванням: Скасовано."
+
+msgid "When the payment fails"
+msgstr "Коли платіж не вдався"
+
+msgid "Rare: Receivify could not complete the payout. Default: Failed."
+msgstr "Рідко: Receivify не зміг завершити виплату. За замовчуванням: Невдале."
+
+msgid "When to offer crypto"
+msgstr "Коли пропонувати криптовалюту"
+
+msgid "Hide crypto payments for some orders. Leave a box empty to always offer it."
+msgstr "Приховуйте оплату криптовалютою для деяких замовлень. Залиште поле порожнім, щоб пропонувати її завжди."
+
+msgid "Smallest order total"
+msgstr "Мінімальна сума замовлення"
+
+msgid "No minimum"
+msgstr "Без мінімуму"
+
+msgid "Hide crypto for orders below this amount, in your store currency, e.g. 5."
+msgstr "Приховувати криптовалюту для замовлень на суму менше за цю, у валюті вашого магазину, наприклад 5."
+
+msgid "Largest order total"
+msgstr "Максимальна сума замовлення"
+
+msgid "No maximum"
+msgstr "Без максимуму"
+
+msgid "Hide crypto for orders above this amount, e.g. 5000."
+msgstr "Приховувати криптовалюту для замовлень на суму більше за цю, наприклад 5000."
+
+msgid "Only for these countries"
+msgstr "Лише для цих країн"
+
+msgid "Uses the billing country. Empty = every country."
+msgstr "Використовується країна платника. Порожньо = усі країни."
+
+msgid "Emails and notes"
+msgstr "Листи та примітки"
+
+msgid "Keep you and your customer informed."
+msgstr "Тримайте себе й клієнта в курсі."
+
+msgid "Payment details email"
+msgstr "Лист із даними для оплати"
+
+msgid "Email the customer how to pay (coin, amount, address and a payment link) as soon as the order is placed."
+msgstr "Надсилати клієнту лист про те, як платити (монета, сума, адреса та посилання на оплату), одразу після оформлення замовлення."
+
+msgid "Default: off. Change its subject under WooCommerce → Settings → Emails → \"Receivify payment instructions\"."
+msgstr "За замовчуванням: вимкнено. Тему листа можна змінити в WooCommerce → Налаштування → Електронна пошта → «Receivify payment instructions»."
+
+msgid "Order notes"
+msgstr "Примітки до замовлення"
+
+msgid "Add a note to the order for every payment update."
+msgstr "Додавати до замовлення примітку під час кожного оновлення платежу."
+
+msgid "Default: on. Off = a note only when the order status changes."
+msgstr "За замовчуванням: увімкнено. Вимкнено = примітка лише під час зміни статусу замовлення."
+
+msgid "Accept a small underpayment"
+msgstr "Приймати невелику недоплату"
+
+msgid "Up to this percentage short still counts as paid (0 to 5, e.g. 0.5 covers a wallet that rounds down). Empty: your Receivify account setting."
+msgstr "Недоплата до цього відсотка все одно вважається оплатою (від 0 до 5, наприклад 0.5 покриває гаманець, що округлює вниз). Порожньо: налаштування вашого акаунта Receivify."
+
+msgid "Time to pay"
+msgstr "Час на оплату"
+
+msgid "minutes"
+msgstr "хвилин"
+
+msgid "How long the customer has to send the payment (15 to 1440 minutes). Empty: your Receivify account setting."
+msgstr "Скільки часу має покупець, щоб надіслати платіж (від 15 до 1440 хвилин). Порожньо: налаштування вашого акаунта Receivify."
+
+msgid "Take items out of stock"
+msgstr "Списувати товари зі складу"
+
+msgid "When the order is placed"
+msgstr "Під час оформлення замовлення"
+
+msgid "When the payment arrives"
+msgstr "Коли надходить платіж"
+
+msgid "Items are reserved straight away. Default."
+msgstr "Товари резервуються одразу. За замовчуванням."
+
+msgid "Items stay available until the customer has paid."
+msgstr "Товари залишаються доступними, доки клієнт не оплатить."
+
+msgid "Only for these currencies"
+msgstr "Лише для цих валют"
+
+msgid "For shops with a currency switcher. Empty = every currency."
+msgstr "Для магазинів із перемикачем валют. Порожньо = усі валюти."
+
+msgid "Only for these shipping methods"
+msgstr "Лише для цих способів доставки"
+
+msgid "e.g. hide crypto for \"Cash on pickup\". Empty = any shipping method."
+msgstr "Наприклад, приховати криптовалюту для «Самовивіз з оплатою готівкою». Порожньо = будь-який спосіб доставки."
+
+msgid "Testing and problems"
+msgstr "Тестування та проблеми"
+
+msgid "Switch these on only while you test or when Receivify support asks you to."
+msgstr "Вмикайте це лише на час тестування або на прохання підтримки Receivify."
+
+msgid "Test coins"
+msgstr "Тестові монети"
+
+msgid "Offer free test-network coins (Sepolia, Base Sepolia, Polygon Amoy) to logged-in shop managers only."
+msgstr "Пропонувати безкоштовні монети тестових мереж (Sepolia, Base Sepolia, Polygon Amoy) лише менеджерам магазину, які ввійшли в систему."
+
+msgid "Default: off. Customers never see them. Only works for Receivify test accounts; tick the coins under Coins → group \"Testnet\"."
+msgstr "За замовчуванням: вимкнено. Клієнти їх ніколи не бачать. Працює лише для тестових акаунтів Receivify; позначте монети в розділі Монети → група «Тестова мережа»."
+
+msgid "Write every Receivify request and update to WooCommerce → Status → Logs (source \"receivify\")."
+msgstr "Записувати кожен запит і оновлення Receivify в WooCommerce → Статус → Журнали (джерело «receivify»)."
+
+msgid "Default: off. Keys and secrets are never written. Turn it off when you are done."
+msgstr "За замовчуванням: вимкнено. Ключі й секрети ніколи не записуються. Вимкніть, коли закінчите."
+
+msgid "Receivify tells this store about payments through a webhook. This shows the last one that arrived."
+msgstr "Receivify повідомляє магазину про платежі через webhook. Тут показано останній отриманий."
+
+msgid "Last update received"
+msgstr "Останнє отримане оновлення"
+
+msgid "Back up or copy settings"
+msgstr "Резервна копія або копіювання налаштувань"
+
+msgid "Save these settings to a file, or copy them to another shop. The API key and secrets are never included."
+msgstr "Збережіть ці налаштування у файл або скопіюйте їх в інший магазин. Ключ API та секрети ніколи не включаються."
+
+msgid "Export and import"
+msgstr "Експорт та імпорт"
+
+msgid "For developers"
+msgstr "Для розробників"
+
+msgid "The payment page sends browser events (receivify:detected, receivify:confirming, receivify:paid, receivify:underpaid, receivify:expired, receivify:cancelled, receivify:wallet_sent, receivify:status) on document. Listen to them from your own theme or analytics code, e.g. document.addEventListener('receivify:paid', e => { /* e.detail */ }). See the plugin README."
+msgstr "Сторінка оплати надсилає події браузера (receivify:detected, receivify:confirming, receivify:paid, receivify:underpaid, receivify:expired, receivify:cancelled, receivify:wallet_sent, receivify:status) на document. Підписуйтеся на них із коду вашої теми або аналітики, наприклад document.addEventListener('receivify:paid', e => { /* e.detail */ }). Див. README плагіна."
+
+msgid "When you delete the plugin"
+msgstr "Під час видалення плагіна"
+
+msgid "Also delete these Receivify settings."
+msgstr "Також видалити ці налаштування Receivify."
+
+msgid "Default: off. Orders and their payment details are always kept."
+msgstr "За замовчуванням: вимкнено. Замовлення та відомості про їхні платежі зберігаються завжди."
+
+msgid "Your subscription has renewed. Crypto payments cannot be taken from your wallet automatically, so please pay this renewal yourself using the link below. Your subscription continues as soon as the payment is confirmed."
+msgstr "Вашу підписку продовжено. Криптовалютні платежі не можна автоматично списати з вашого гаманця, тому сплатіть це продовження самостійно за посиланням нижче. Підписка триватиме одразу після підтвердження платежу."
+
+msgid "Pay now:"
+msgstr "Сплатити зараз:"
+
+msgid "Pay this renewal"
+msgstr "Сплатити це продовження"
+
+msgid "Receivify (Crypto)"
+msgstr "Receivify (криптовалюта)"
+
+msgid "Accept Bitcoin, USDT, USDC and other crypto via Receivify. Non-custodial."
+msgstr "Приймайте Bitcoin, USDT, USDC та іншу криптовалюту через Receivify. Без зберігання ваших коштів."
+
+#. translators: %s: error message
+msgid "Receivify: could not create the renewal invoice (%s). The customer can still pay from the link in the email."
+msgstr "Receivify: не вдалося створити рахунок на продовження (%s). Клієнт усе одно може сплатити за посиланням із листа."
+
+msgid "Receivify: renewal due. Crypto cannot be charged automatically, so the customer was emailed a link to pay this renewal. The order is marked paid when the payment confirms."
+msgstr "Receivify: настав термін продовження. Криптовалюту не можна списати автоматично, тому клієнту надіслано лист із посиланням для оплати продовження. Замовлення буде позначено оплаченим після підтвердження платежу."
+
+msgid "Receivify: renewal due. Crypto cannot be charged automatically, and no renewal email could be sent (check WooCommerce → Settings → Emails). Send the customer the order's payment link."
+msgstr "Receivify: настав термін продовження. Криптовалюту не можна списати автоматично, а лист про продовження надіслати не вдалося (перевірте WooCommerce → Налаштування → Електронна пошта). Надішліть клієнту посилання на оплату замовлення."
+
+msgid "This coin isn't available right now, please choose another."
+msgstr "Ця монета наразі недоступна, оберіть іншу."
+
+#. translators: %s: error message
+msgid "Payment error: %s"
+msgstr "Помилка оплати: %s"
+
+msgid "Pay with"
+msgstr "Сплатити"
+
+msgid "Please choose one of the listed coins to pay with."
+msgstr "Оберіть одну з перелічених монет для оплати."
+
+msgid "Search coins or networks…"
+msgstr "Пошук монет або мереж…"
+
+msgid "Search coins"
+msgstr "Пошук монет"
+
+msgid "Select all"
+msgstr "Вибрати все"
+
+msgid "None"
+msgstr "Нічого"
+
+msgid "needs payout address"
+msgstr "потрібна адреса для виплат"
+
+#. translators: %s: design name
+msgid "Preview %s"
+msgstr "Попередній перегляд %s"
+
+msgid "Test connection"
+msgstr "Перевірити підключення"
+
+msgid "Send test webhook"
+msgstr "Надіслати тестовий webhook"
+
+msgid "Click Save changes first: both buttons use the saved settings. \"Test connection\" checks your API key, secret and coins. \"Send test webhook\" asks Receivify to send a test payment update to this store."
+msgstr "Спочатку натисніть «Зберегти зміни»: обидві кнопки використовують збережені налаштування. «Перевірити підключення» перевіряє ваш ключ API, секрет і монети. «Надіслати тестовий webhook» просить Receivify надіслати до цього магазину тестове оновлення платежу."
+
+msgid "Export settings (JSON)"
+msgstr "Експорт налаштувань (JSON)"
+
+msgid "API key and webhook secrets are never exported."
+msgstr "Ключ API та секрети webhook ніколи не експортуються."
+
+msgid "Settings JSON to import"
+msgstr "JSON налаштувань для імпорту"
+
+msgid "Paste an exported settings JSON here…"
+msgstr "Вставте сюди експортований JSON налаштувань…"
+
+msgid "Import settings"
+msgstr "Імпортувати налаштування"
+
+msgid "This store is connected. Connect again to replace the saved API key (the old Connect key for this store stops working)."
+msgstr "Цей магазин підключено. Підключіться знову, щоб замінити збережений ключ API (попередній ключ, створений підключенням для цього магазину, перестане працювати)."
+
+msgid "Your Receivify email"
+msgstr "Ваша пошта в Receivify"
+
+msgid "Connect again"
+msgstr "Підключити знову"
+
+msgid "Connect"
+msgstr "Підключити"
+
+msgid "6-digit code from the email"
+msgstr "6-значний код із листа"
+
+msgid "6-digit code"
+msgstr "6-значний код"
+
+msgid "Two-factor code"
+msgstr "Код двофакторної автентифікації"
+
+msgid "Finish connecting"
+msgstr "Завершити підключення"
+
+msgid "We email you a one-time code. No account yet? Create one at receivify.io first. The key and secret are sent to this server once over HTTPS and stored in these settings; you can still paste them by hand below."
+msgstr "Ми надішлемо вам одноразовий код. Ще немає акаунта? Спочатку створіть його на receivify.io. Ключ і секрет один раз передаються на цей сервер через HTTPS і зберігаються в цих налаштуваннях; ви й надалі можете вставити їх вручну нижче."
+
+msgid "Signature valid, processed"
+msgstr "Підпис дійсний, оброблено"
+
+msgid "Rejected: bad or missing signature (check the webhook secret and the server clock)"
+msgstr "Відхилено: неправильний або відсутній підпис (перевірте секрет webhook і годинник сервера)"
+
+msgid "Rejected: signed, but not a Receivify event"
+msgstr "Відхилено: підписано, але це не подія Receivify"
+
+msgid "No webhook has reached this store yet."
+msgstr "До цього магазину ще не надійшов жоден webhook."
+
+#. translators: %s: date and time
+msgid "Last received: %s"
+msgstr "Отримано останнім: %s"
+
+#. translators: %s: result description
+msgid "Result: %s"
+msgstr "Результат: %s"
+
+#. translators: %s: date and time
+msgid "Last valid signature: %s"
+msgstr "Останній дійсний підпис: %s"
+
+msgid "Network"
+msgstr "Мережа"
+
+msgid "Address"
+msgstr "Адреса"
+
+msgid "Set"
+msgstr "Задано"
+
+#. translators: %s: date and time
+msgid "Change pending until %s"
+msgstr "Зміна очікується до %s"
+
+msgid "Change pending"
+msgstr "Зміна очікується"
+
+msgid "Missing"
+msgstr "Відсутня"
+
+msgid "Receivify did not report payout addresses for this account."
+msgstr "Receivify не повідомив адрес для виплат для цього акаунта."
+
+#. translators: %s: error message
+msgid "Could not read the payout addresses: %s"
+msgstr "Не вдалося прочитати адреси для виплат: %s"
+
+msgid "No coin is offered at checkout until they can be read again."
+msgstr "Доки їх не вдасться прочитати знову, жодна монета не пропонується під час оформлення замовлення."
+
+msgid "Change in your Receivify dashboard"
+msgstr "Змінити в панелі Receivify"
+
+#. translators: %s: date and time
+msgid "Checked %s"
+msgstr "Перевірено: %s"
+
+msgid "Read-only on purpose. Payout addresses can only be changed in your Receivify dashboard: the API key is stored on this store's server, and anything that can read it must never be able to redirect your funds. Coins without an active payout address are hidden at checkout; if none of your accepted coins has one, Receivify is hidden entirely."
+msgstr "Лише для читання — так задумано. Адреси для виплат можна змінити лише в панелі Receivify: ключ API зберігається на сервері магазину, і той, хто може його прочитати, ні в якому разі не повинен мати змоги переспрямувати ваші кошти. Монети без активної адреси для виплат приховано під час оформлення замовлення; якщо її немає в жодної з монет, які ви приймаєте, Receivify приховується повністю."
+
+msgid "Needs fixing"
+msgstr "Потребує виправлення"
+
+msgid "Receivify settings"
+msgstr "Налаштування Receivify"
+
+msgid "Right now:"
+msgstr "Зараз:"
+
+msgid "More options"
+msgstr "Додаткові параметри"
+
+msgid "Not connected"
+msgstr "Не підключено"
+
+msgid "Needs webhook secret"
+msgstr "Потрібен секрет webhook"
+
+msgid "No payout-ready coins"
+msgstr "Немає монет, готових до виплати"
+
+msgid "Updates failing"
+msgstr "Збої оновлень"
+
+msgid "on"
+msgstr "увімк."
+
+msgid "off"
+msgstr "вимк."
+
+msgid "Not connected yet. Paste your API key and webhook secret below, then click Save changes."
+msgstr "Ще не підключено. Вставте нижче ключ API та секрет webhook, потім натисніть «Зберегти зміни»."
+
+#. translators: %s: Receivify host, e.g. receivify.io
+msgid "Connected to %s. Customers can pay with crypto."
+msgstr "Підключено до %s. Клієнти можуть платити криптовалютою."
+
+#. translators: %s: Receivify host, e.g. receivify.io
+msgid "Connected to %s, but crypto is switched off, so customers do not see it yet."
+msgstr "Підключено до %s, але криптовалюту вимкнено, тому клієнти її ще не бачать."
+
+#. translators: %s: coin name
+msgid "Every order is paid in %s."
+msgstr "Кожне замовлення оплачується в %s."
+
+#. translators: %d: number of coins
+msgid "Customers choose from %d coin."
+msgid_plural "Customers choose from %d coins."
+msgstr[0] "Клієнти обирають із %d монети."
+msgstr[1] "Клієнти обирають із %d монет."
+msgstr[2] "Клієнти обирають із %d монет."
+
+#. translators: %d: number of coins
+msgid "%d of them has a payout address and is shown."
+msgid_plural "%d of them have a payout address and are shown."
+msgstr[0] "У %d з них є адреса для виплат, її показано."
+msgstr[1] "У %d з них є адреса для виплат, їх показано."
+msgstr[2] "У %d з них є адреса для виплат, їх показано."
+
+msgid "your own page"
+msgstr "ваша власна сторінка"
+
+msgid "your thank-you page"
+msgstr "ваша сторінка подяки"
+
+#. translators: 1: design name, 2: "your thank-you page" or "your own page"
+msgid "Customers pay on your store (design \"%1$s\"), then go to %2$s."
+msgstr "Клієнти платять у вашому магазині (дизайн «%1$s»), потім переходять на: %2$s."
+
+#. translators: %s: "your thank-you page" or "your own page"
+msgid "Customers pay on Receivify's page, then click \"Back to store\" to return to %s."
+msgstr "Клієнти платять на сторінці Receivify і натискають «Повернутися до магазину», щоб перейти на: %s."
+
+#. translators: 1: "your thank-you page" or "your own page", 2: seconds
+msgid "Customers pay on Receivify's page and come back to %1$s %2$d second after paying."
+msgid_plural "Customers pay on Receivify's page and come back to %1$s %2$d seconds after paying."
+msgstr[0] "Клієнти платять на сторінці Receivify і через %2$d секунду після оплати повертаються на: %1$s."
+msgstr[1] "Клієнти платять на сторінці Receivify і через %2$d секунди після оплати повертаються на: %1$s."
+msgstr[2] "Клієнти платять на сторінці Receivify і через %2$d секунд після оплати повертаються на: %1$s."
+
+msgid "your theme's colours"
+msgstr "кольори вашої теми"
+
+msgid "dark colours"
+msgstr "темні кольори"
+
+msgid "light or dark colours to match the device"
+msgstr "світлі або темні кольори залежно від пристрою"
+
+msgid "cards"
+msgstr "картки"
+
+msgid "a list"
+msgstr "список"
+
+msgid "a dropdown"
+msgstr "спадний список"
+
+#. translators: 1: payment method name, 2: colour description, 3: layout description
+msgid "Shown as \"%1$s\" at checkout, in %2$s, with coins as %3$s."
+msgstr "Відображається як «%1$s» під час оформлення замовлення, кольори: %2$s, монети: %3$s."
+
+msgid "Processing (or Completed for downloads)"
+msgstr "Обробка (або Виконано для завантажень)"
+
+msgid "when the payment arrives"
+msgstr "коли надходить платіж"
+
+msgid "when the order is placed"
+msgstr "під час оформлення замовлення"
+
+#. translators: 1: order status, 2: "when the order is placed" or "when the payment arrives"
+msgid "Paid orders become %1$s. Items leave stock %2$s."
+msgstr "Оплачені замовлення отримують статус: %1$s. Товари списуються зі складу: %2$s."
+
+msgid "Crypto is only offered for some orders (see \"When to offer crypto\")."
+msgstr "Криптовалюта пропонується лише для деяких замовлень (див. «Коли пропонувати криптовалюту»)."
+
+msgid "Crypto is offered for every order."
+msgstr "Криптовалюта пропонується для кожного замовлення."
+
+#. translators: 1: on/off, 2: on/off
+msgid "Debug log is %1$s. Test coins are %2$s."
+msgstr "Журнал налагодження: %1$s. Тестові монети: %2$s."
+
+msgid "Crypto is switched on, but there is no API key, so customers cannot pay. To fix it: paste your API key on the Connection tab and click Save changes."
+msgstr "Криптовалюту ввімкнено, але ключа API немає, тому клієнти не можуть платити. Як виправити: вставте ключ API на вкладці «Підключення» та натисніть «Зберегти зміни»."
+
+msgid "The API key does not look right: it should start with rcv_live_. To fix it: copy it again from your Receivify dashboard (Settings → API keys) and paste it on the Connection tab."
+msgstr "Ключ API виглядає неправильно: він має починатися з rcv_live_. Як виправити: скопіюйте його знову з панелі Receivify (Налаштування → Ключі API) і вставте на вкладці «Підключення»."
+
+msgid "The webhook secret does not look right: it should start with whsec_. To fix it: copy it again from your Receivify dashboard (Webhooks) and paste it on the Connection tab."
+msgstr "Секрет webhook виглядає неправильно: він має починатися з whsec_. Як виправити: скопіюйте його знову з панелі Receivify (Webhooks) і вставте на вкладці «Підключення»."
+
+msgid "There is no webhook secret, so paid orders will not update by themselves. To fix it: paste the webhook secret from your Receivify dashboard (Webhooks) on the Connection tab."
+msgstr "Секрету webhook немає, тому оплачені замовлення не оновлюватимуться самі. Як виправити: вставте секрет webhook із панелі Receivify (Webhooks) на вкладці «Підключення»."
+
+msgid "You chose \"My own image\" as the icon but gave no image address. To fix it: paste an https image address on the Appearance tab, or choose \"No icon\"."
+msgstr "Ви обрали значком «Моє зображення», але не вказали адресу зображення. Як виправити: вставте https-адресу зображення на вкладці «Вигляд» або оберіть «Без значка»."
+
+msgid "You chose \"A page you choose\" after payment but gave no address, so customers go to your thank-you page. To fix it: paste the page's https address on the Checkout tab."
+msgstr "Ви обрали після оплати «Обрана вами сторінка», але не вказали адресу, тому клієнти потрапляють на вашу сторінку подяки. Як виправити: вставте https-адресу сторінки на вкладці «Оформлення замовлення»."
+
+msgid "\"Largest order total\" is smaller than \"Smallest order total\", so crypto is never offered. To fix it: make the largest total bigger, or empty it, on the Order handling tab."
+msgstr "«Максимальна сума замовлення» менша за «Мінімальну суму замовлення», тому криптовалюта ніколи не пропонується. Як виправити: збільште максимальну суму або очистьте поле на вкладці «Обробка замовлень»."
+
+msgid "Crypto is switched on, but none of your accepted coins has a payout address, so it is hidden at checkout. To fix it: add a payout address for at least one coin in your Receivify dashboard, then click Refresh under Connection → \"Where your money goes\"."
+msgstr "Криптовалюту ввімкнено, але в жодної з монет, які ви приймаєте, немає адреси для виплат, тому її приховано під час оформлення замовлення. Як виправити: додайте адресу для виплат хоча б для однієї монети в панелі Receivify, потім натисніть «Оновити» в розділі Підключення → «Куди надходять ваші гроші»."
+
+msgid "Awaiting crypto payment via Receivify."
+msgstr "Очікується оплата криптовалютою через Receivify."
+
+msgid "No invoice returned."
+msgstr "Рахунок не отримано."
+
+#. translators: 1: attempt number, 2: coin
+msgid "Receivify: new payment attempt %1$d (%2$s)."
+msgstr "Receivify: нова спроба оплати %1$d (%2$s)."
+
+msgid "That coin is not available."
+msgstr "Ця монета недоступна."
+
+msgid "Invalid order."
+msgstr "Недійсне замовлення."
+
+msgid "This link has expired. Go back and try again."
+msgstr "Термін дії посилання минув. Поверніться назад і спробуйте ще раз."
+
+msgid "Please choose one of the listed coins."
+msgstr "Оберіть одну з перелічених монет."
+
+msgid "Receivify: the customer started a new payment after the time to pay ran out."
+msgstr "Receivify: клієнт розпочав новий платіж після завершення часу на оплату."
+
+#. translators: %s: coin, e.g. "Tether USDT — Tron (TRC-20)" translators: %s: coin
+msgid "Pay with %s"
+msgstr "Сплатити %s"
+
+msgid "Payment confirmed ✓"
+msgstr "Платіж підтверджено ✓"
+
+msgid "View your order"
+msgstr "Переглянути замовлення"
+
+msgid "Choose how you want to pay"
+msgstr "Оберіть спосіб оплати"
+
+msgid "Waiting for your payment…"
+msgstr "Очікуємо ваш платіж…"
+
+msgid "Part of the amount has arrived. Send the rest to the same address."
+msgstr "Частину суми отримано. Надішліть решту на ту саму адресу."
+
+msgid "This payment was cancelled."
+msgstr "Цей платіж скасовано."
+
+#. translators: %d: number of confirmations
+msgid "%d confirmation(s)"
+msgstr "Підтверджень: %d"
+
+#. translators: %s: a clock time, e.g. 14:32
+msgid "Expires at %s"
+msgstr "Спливає о %s"
+
+msgid "Payment sent, confirming…"
+msgstr "Платіж надіслано, підтвердження…"
+
+msgid "Transaction"
+msgstr "Транзакція"
+
+msgid "View on explorer"
+msgstr "Переглянути в оглядачі"
+
+msgid "Waiting for the network to finalise"
+msgstr "Очікування завершення в мережі"
+
+#. translators: %s: event name
+msgid "Receivify: payment confirmed on-chain (%s)."
+msgstr "Receivify: платіж підтверджено в блокчейні (%s)."
+
+msgid "Receivify: status set by the plugin's status mapping."
+msgstr "Receivify: статус задано зіставленням статусів плагіна."
+
+msgid "Receivify: payment detected, awaiting confirmations. Do not ship yet."
+msgstr "Receivify: платіж виявлено, очікуємо підтверджень. Поки не відправляйте замовлення."
+
+#. translators: 1: amount received, 2: amount expected (base units)
+msgid "Receivify: underpaid — received %1$s of %2$s base units. Needs a human."
+msgstr "Receivify: недоплата — отримано %1$s із %2$s у базових одиницях. Потрібна участь людини."
+
+#. translators: 1: invoice id, 2: what happened (expired, cancelled, failed)
+msgid "Receivify: an earlier payment attempt (%1$s) %2$s — ignored, a newer attempt is active."
+msgstr "Receivify: попередня спроба оплати (%1$s) %2$s — проігноровано, активна новіша спроба."
+
+msgid "Receivify: invoice expired unpaid."
+msgstr "Receivify: термін рахунку минув без оплати."
+
+msgid "Receivify: invoice cancelled unpaid."
+msgstr "Receivify: рахунок скасовано без оплати."
+
+msgid "Receivify: settlement failed — needs review."
+msgstr "Receivify: розрахунок не вдався — потрібна перевірка."
+
+msgid "Pay with Bitcoin or another cryptocurrency."
+msgstr "Оплатіть Bitcoin або іншою криптовалютою."
+
+msgid "Please choose a coin to pay with."
+msgstr "Оберіть монету для оплати."
+
+msgid "Receivify payment instructions"
+msgstr "Інструкції з оплати Receivify"
+
+msgid "Sent to the customer when a Receivify crypto invoice is created, if \"Payment instructions email\" is on in the Receivify gateway settings."
+msgstr "Надсилається клієнту під час створення криптовалютного рахунку Receivify, якщо в налаштуваннях шлюзу Receivify увімкнено «Лист із даними для оплати»."
+
+msgid "How to pay for order {order_number}"
+msgstr "Як сплатити замовлення {order_number}"
+
+msgid "Your crypto payment details"
+msgstr "Дані вашого криптовалютного платежу"
+
+#. translators: 1: required PHP version, 2: current PHP version
+msgid "PHP %1$s or newer (this server runs %2$s)."
+msgstr "PHP %1$s або новіший (на цьому сервері працює %2$s)."
+
+#. translators: 1: required WordPress version, 2: current version
+msgid "WordPress %1$s or newer (this site runs %2$s)."
+msgstr "WordPress %1$s або новіший (на цьому сайті працює %2$s)."
+
+msgid "WooCommerce, installed and active."
+msgstr "WooCommerce, установлений і активний."
+
+#. translators: 1: required WooCommerce version, 2: current version
+msgid "WooCommerce %1$s or newer (this site runs %2$s)."
+msgstr "WooCommerce %1$s або новіший (на цьому сайті працює %2$s)."
+
+msgid "Receivify Payments is inactive. It needs:"
+msgstr "Receivify Payments неактивний. Йому потрібні:"
+
+#. translators: %s: order number
+msgid "Thanks for your order %s. To complete it, send the exact amount below."
+msgstr "Дякуємо за замовлення %s. Щоб завершити його, надішліть точну суму, указану нижче."
+
+msgid "Coin"
+msgstr "Монета"
+
+msgid "Amount"
+msgstr "Сума"
+
+msgid "Pay before"
+msgstr "Сплатити до"
+
+msgid "Send on the network shown only, and send exactly this amount: network fees are on top. After the time above this address is no longer watched."
+msgstr "Надсилайте лише в указаній мережі та рівно цю суму: комісії мережі сплачуються окремо. Після зазначеного вище часу ця адреса більше не відстежується."
+
+msgid "Payment page:"
+msgstr "Сторінка оплати:"
+
+msgid "Open the payment page (QR code and live status)"
+msgstr "Відкрити сторінку оплати (QR-код і статус наживо)"
+
+#. translators: 1: coin symbol, 2: network name
+msgid "Send %1$s on the %2$s network only. Coins sent on another network are lost."
+msgstr "Надсилайте %1$s лише в мережі %2$s. Монети, надіслані в іншій мережі, буде втрачено."
+
+msgid "Payment QR code"
+msgstr "QR-код платежу"
+
+msgid "QR code unavailable. Copy the payment address instead."
+msgstr "QR-код недоступний. Скопіюйте адресу для оплати."
+
+msgid "Pay with wallet"
+msgstr "Сплатити через гаманець"
+
+msgid "Open in wallet"
+msgstr "Відкрити в гаманці"
+
+msgid "View the address on a block explorer"
+msgstr "Переглянути адресу в оглядачі блоків"
+
+msgid "Pay with a different coin"
+msgstr "Сплатити іншою монетою"
+
+msgid "This payment window has closed"
+msgstr "Вікно оплати закрито"
+
+msgid "Do not send funds to the address shown before — it is no longer watched. Start a new payment for this order instead."
+msgstr "Не надсилайте кошти на раніше показану адресу — вона більше не відстежується. Натомість розпочніть новий платіж для цього замовлення."
+
+msgid "Start a new payment"
+msgstr "Розпочати новий платіж"
+
+msgid "Choose a coin…"
+msgstr "Оберіть монету…"
+
+msgid "Choose another coin. Don't send to the previous address."
+msgstr "Оберіть іншу монету. Не надсилайте на попередню адресу."
+
+msgid "The previous payment window closed. Do not send funds to its address — start a new payment below."
+msgstr "Попереднє вікно оплати закрито. Не надсилайте кошти на його адресу — розпочніть новий платіж нижче."
+
+msgid "Crypto payments are temporarily unavailable. Please try again shortly or contact us."
+msgstr "Криптовалютні платежі тимчасово недоступні. Спробуйте ще раз пізніше або зв’яжіться з нами."
+
+msgid "Continue to payment"
+msgstr "Перейти до оплати"
+
+msgid "Your crypto payment for this order is still open."
+msgstr "Ваш криптовалютний платіж за це замовлення все ще відкритий."
+
+msgid "amount"
+msgstr "сума"
+
+msgid "address"
+msgstr "адреса"
+
+msgid "View on a block explorer"
+msgstr "Переглянути в оглядачі блоків"
+
+msgid "Payment received"
+msgstr "Платіж отримано"
+
+msgid "Taking you to your order…"
+msgstr "Переходимо до вашого замовлення…"
+
+msgid "send on this network only"
+msgstr "надсилайте лише в цій мережі"
+
+msgid "Show QR code"
+msgstr "Показати QR-код"
+
+msgid "Explorer"
+msgstr "Оглядач"
+
+msgid "Different coin"
+msgstr "Інша монета"
+
+msgid "Payment received."
+msgstr "Платіж отримано."
+
+msgid "Do not send funds to the address shown before — it is no longer watched."
+msgstr "Не надсилайте кошти на раніше показану адресу — вона більше не відстежується."
+
+#. translators: %s: order number
+msgid "Order #%s"
+msgstr "Замовлення №%s"
+
+msgid "Order summary"
+msgstr "Склад замовлення"
+
+msgid "Shipping"
+msgstr "Доставка"
+
+msgid "Tax"
+msgstr "Податок"
+
+msgid "Total"
+msgstr "Разом"
+
+msgid "Amount due"
+msgstr "До сплати"
+
+msgid "To address"
+msgstr "На адресу"
+
+msgid "Expires"
+msgstr "Спливає"
+
+msgid "Payment received. Taking you to your order…"
+msgstr "Платіж отримано. Переходимо до вашого замовлення…"
+
+msgid "Void"
+msgstr "Недійсно"
+
+msgid "You pay"
+msgstr "Ви платите"
+
+msgid "Block explorer"
+msgstr "Оглядач блоків"
+
+msgid "Send the payment"
+msgstr "Надішліть платіж"
+
+msgid "Confirming on the network"
+msgstr "Підтвердження в мережі"
+
+msgid "Once your payment is seen, it is confirmed automatically."
+msgstr "Щойно ваш платіж буде помічено, він підтвердиться автоматично."

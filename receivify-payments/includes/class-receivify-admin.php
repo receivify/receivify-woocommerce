@@ -18,6 +18,8 @@ final class Receivify_Admin {
         add_action('admin_enqueue_scripts', array(__CLASS__, 'enqueue'));
         add_action('wp_ajax_receivify_test_connection', array(__CLASS__, 'ajax_test_connection'));
         add_action('wp_ajax_receivify_test_webhook', array(__CLASS__, 'ajax_test_webhook'));
+        add_action('wp_ajax_receivify_connect_start', array(__CLASS__, 'ajax_connect_start'));
+        add_action('wp_ajax_receivify_connect_verify', array(__CLASS__, 'ajax_connect_verify'));
         add_action('wp_ajax_receivify_import_settings', array(__CLASS__, 'ajax_import'));
         add_action('admin_post_receivify_export_settings', array(__CLASS__, 'export'));
         add_action('wp_ajax_receivify_refresh_payouts', array(__CLASS__, 'ajax_refresh_payouts'));
@@ -67,6 +69,7 @@ final class Receivify_Admin {
                 'storageKey' => 'receivify-settings-tab',
                 'noMatch' => __('No coin matches.', 'receivify-payments'),
                 'refreshing' => __('Refreshing…', 'receivify-payments'),
+                'connecting' => __('Connecting…', 'receivify-payments'),
             ),
         ));
     }
@@ -88,7 +91,7 @@ final class Receivify_Admin {
     }
 
     private static function api_url($s) {
-        return rtrim(isset($s['api_url']) && $s['api_url'] !== '' ? (string) $s['api_url'] : 'https://receivify.io', '/');
+        return Receivify_Api::safe_base_url(isset($s['api_url']) ? (string) $s['api_url'] : '');
     }
 
     /** whsec_ followed by base64url (Receivify issues 32 characters). */
@@ -221,6 +224,98 @@ final class Receivify_Admin {
         wp_send_json_success(array('ok' => $delivered, 'lines' => self::escape_lines($lines)));
     }
 
+    /** The transient holding this admin's Connect attempt (email + challenge, never a secret). */
+    private static function connect_slot() {
+        return 'receivify_connect_' . get_current_user_id();
+    }
+
+    /** Receivify's address for Connect: https only, because the answer carries the secrets. '' when not https. */
+    private static function connect_url($s) {
+        $url = self::api_url($s);
+        return strpos($url, 'https://') === 0 ? $url : '';
+    }
+
+    /**
+     * "Connect" step 1 (1.7.0): Receivify emails a one-time code to the
+     * address. The same answer for any address; nothing secret comes back.
+     */
+    public static function ajax_connect_start() {
+        self::guard();
+        $email = isset($_POST['email']) ? sanitize_email(wp_unslash($_POST['email'])) : ''; // phpcs:ignore WordPress.Security.NonceVerification.Missing -- nonce checked in guard().
+        if ($email === '' || !is_email($email)) wp_send_json_error(array('message' => __('Enter the email address of your Receivify account.', 'receivify-payments')));
+        $url = self::connect_url(self::saved());
+        if ($url === '') wp_send_json_error(array('message' => __('Connect needs an https Receivify address (More options → Receivify address).', 'receivify-payments')));
+
+        $res = Receivify_Api::request($url, '', 'POST', '/api/v1/plugin-connect', array(
+            'action' => 'start',
+            'email' => $email,
+            'store_url' => home_url('/'),
+            'platform' => 'woocommerce',
+            'locale' => strtolower(substr((string) get_user_locale(), 0, 2)),
+        ));
+        if (is_wp_error($res) || empty($res['challenge'])) {
+            wp_send_json_error(array('message' => esc_html(is_wp_error($res) ? $res->get_error_message() : __('Unreadable response from Receivify.', 'receivify-payments'))));
+        }
+        set_transient(self::connect_slot(), array('email' => $email, 'challenge' => (string) $res['challenge']), 15 * MINUTE_IN_SECONDS);
+        wp_send_json_success(array('lines' => self::escape_lines(array(array('info',
+            /* translators: %s: email address */
+            sprintf(__('If %s has a Receivify account, a 6-digit code is on its way. Enter it below (it expires in 10 minutes).', 'receivify-payments'), $email))))));
+    }
+
+    /**
+     * "Connect" step 2: the code (and a two-factor code when the account has
+     * 2FA). On success Receivify answers ONCE with a new API key for this store
+     * and the account's webhook secret; both are saved straight into the
+     * gateway settings and never sent to the browser.
+     */
+    public static function ajax_connect_verify() {
+        self::guard();
+        $slot = get_transient(self::connect_slot());
+        if (!is_array($slot) || empty($slot['email']) || empty($slot['challenge'])) {
+            wp_send_json_error(array('message' => __('That attempt expired. Click Connect again.', 'receivify-payments')));
+        }
+        // phpcs:disable WordPress.Security.NonceVerification.Missing -- nonce checked in guard().
+        $code = isset($_POST['code']) ? preg_replace('/\D/', '', sanitize_text_field(wp_unslash($_POST['code']))) : '';
+        $totp = isset($_POST['totp']) ? preg_replace('/[^0-9A-Za-z-]/', '', sanitize_text_field(wp_unslash($_POST['totp']))) : '';
+        // phpcs:enable
+        if (strlen($code) !== 6) wp_send_json_error(array('message' => __('Enter the 6-digit code from the email.', 'receivify-payments')));
+        $s = self::saved();
+        $url = self::connect_url($s);
+        if ($url === '') wp_send_json_error(array('message' => __('Connect needs an https Receivify address (More options → Receivify address).', 'receivify-payments')));
+
+        $body = array('action' => 'verify', 'email' => $slot['email'], 'challenge' => $slot['challenge'], 'code' => $code, 'store_url' => home_url('/'), 'platform' => 'woocommerce');
+        if ($totp !== '') $body[strlen($totp) > 8 ? 'recovery_code' : 'totp'] = $totp;
+        $res = Receivify_Api::request($url, '', 'POST', '/api/v1/plugin-connect', $body);
+        if (is_wp_error($res)) {
+            if ($res->get_error_code() === 'totp_required') {
+                wp_send_json_success(array('totp' => true, 'lines' => self::escape_lines(array(array('warn', __('This account uses two-factor sign-in: also enter a code from your authenticator app.', 'receivify-payments'))))));
+            }
+            wp_send_json_error(array('message' => esc_html($res->get_error_message())));
+        }
+        $key = isset($res['api_key']) ? (string) $res['api_key'] : '';
+        $secret = isset($res['webhook_secret']) ? (string) $res['webhook_secret'] : '';
+        if (!self::key_format_ok($key) || !self::secret_format_ok($secret)) {
+            wp_send_json_error(array('message' => __('Unreadable response from Receivify.', 'receivify-payments')));
+        }
+
+        $old_secret = isset($s['webhook_secret']) ? (string) $s['webhook_secret'] : '';
+        $s['api_key'] = $key;
+        $s['webhook_secret'] = $secret;
+        // A different secret was in use: keep it as the previous one so updates already under way still verify.
+        if ($old_secret !== '' && $old_secret !== $secret) $s['webhook_secret_previous'] = $old_secret;
+        update_option(Receivify_Settings::OPTION, $s);
+        delete_transient(self::connect_slot());
+        Receivify_Coins::reset();
+        Receivify_Payouts::state(true);
+        Receivify_Logger::log('info', 'Connected with email code.', array('key_prefix' => isset($res['key_prefix']) ? (string) $res['key_prefix'] : ''));
+
+        $email = isset($res['email']) ? (string) $res['email'] : (string) $slot['email'];
+        wp_send_json_success(array('done' => true, 'lines' => self::escape_lines(array(
+            /* translators: %s: account email */
+            array('ok', sprintf(__('Connected to %s. The API key and webhook secret are saved. Reloading…', 'receivify-payments'), $email)),
+        ))));
+    }
+
     /** "Refresh" on the Payout addresses panel: re-read now (the page then reloads). */
     public static function ajax_refresh_payouts() {
         self::guard();
@@ -245,13 +340,14 @@ final class Receivify_Admin {
         if (!current_user_can('manage_woocommerce')) return;
         $screen = function_exists('get_current_screen') ? get_current_screen() : null;
         $id = $screen ? (string) $screen->id : '';
-        if (!self::is_settings_screen() && !in_array($id, array('dashboard', 'plugins'), true) && strpos($id, 'woocommerce') === false && strpos($id, 'wc-') !== 0) return;
+        // Only on the plugin's own settings page and the Plugins screen: never the main dashboard or other admin pages.
+        if (!self::is_settings_screen() && $id !== 'plugins') return;
         $s = self::saved();
         if (!isset($s['enabled']) || $s['enabled'] !== 'yes' || empty($s['api_key'])) return;
         $gateway = self::gateway();
         if (!$gateway || $gateway->has_payout_ready_coin(self::is_settings_screen())) return;
         $st = Receivify_Payouts::stored();
-        echo '<div class="notice notice-warning"><p><strong>' . esc_html__('Receivify is hidden at checkout.', 'receivify-payments') . '</strong> ';
+        echo '<div class="notice notice-warning is-dismissible"><p><strong>' . esc_html__('Receivify is hidden at checkout.', 'receivify-payments') . '</strong> ';
         echo esc_html__('Customers cannot pay because none of your accepted coins has a payout address. To fix it: add a payout address for at least one coin in your Receivify dashboard (for safety it cannot be changed from the store), then click Refresh in Receivify settings → Connection → "Where your money goes".', 'receivify-payments');
         echo '</p><p>';
         if ($st['dashboard_url'] !== '') {
@@ -431,7 +527,7 @@ wp_print_scripts('receivify-preview-checkout');
     public static function ajax_import() {
         self::guard();
         $raw = isset($_POST['json']) ? wp_unslash($_POST['json']) : ''; // phpcs:ignore WordPress.Security.NonceVerification.Missing, WordPress.Security.ValidatedSanitizedInput.InputNotSanitized -- nonce checked in guard(); decoded and validated per field below.
-        $doc = json_decode((string) $raw, true);
+        $doc = Receivify_Api::sanitize_payload(json_decode((string) $raw, true), true);
         if (!is_array($doc)) wp_send_json_error(array('message' => __('That is not valid JSON.', 'receivify-payments')));
         $incoming = isset($doc['settings']) && is_array($doc['settings']) ? $doc['settings'] : $doc;
         // A 1.5.0 export: "Show a Back to store button only" is now a delay of 0 seconds.

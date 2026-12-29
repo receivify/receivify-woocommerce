@@ -1,0 +1,1866 @@
+# Receivify Payments translation (vi). Distributed under the GPLv2 or later license, like the plugin.
+msgid ""
+msgstr "Project-Id-Version: Receivify Payments 1.7.0\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nLanguage: vi\nPlural-Forms: nplurals=1; plural=(0);\nX-Domain: receivify-payments\n"
+
+msgid "Payment emails to your customers"
+msgstr "Email thanh toán gửi đến khách hàng của bạn"
+
+msgid "Your branding instead of Receivify's"
+msgstr "Thương hiệu của bạn thay cho Receivify"
+
+msgid "Emails from your own domain"
+msgstr "Email gửi từ tên miền của riêng bạn"
+
+#. translators: %s: fee, e.g. "1%"
+msgid "%s fee"
+msgstr "Phí %s"
+
+#. translators: 1: amount in dollars, 2: lower fee, e.g. "0.65%"
+msgid "%1$s more this month for %2$s."
+msgstr "Nhận thêm %1$s trong tháng này với mức phí %2$s."
+
+msgid "Progress to the next fee level"
+msgstr "Tiến độ đến mức phí tiếp theo"
+
+#. translators: %s: number of credits
+msgid "Credits left: %s"
+msgstr "Số tín dụng còn lại: %s"
+
+msgid "Unlocked"
+msgstr "Đã mở khóa"
+
+msgid "Locked"
+msgstr "Đã khóa"
+
+msgid "Progress"
+msgstr "Tiến độ"
+
+msgid "Settings"
+msgstr "Cài đặt"
+
+msgid "How to unlock"
+msgstr "Cách mở khóa"
+
+#. translators: 1: number of networks ready, 2: number of networks without an address
+msgid "%1$d networks ready, %2$d without an address"
+msgstr "%1$d mạng đã sẵn sàng, %2$d mạng chưa có địa chỉ"
+
+#. translators: %d: number of held payments
+msgid "%d payment is held until you confirm a payout address."
+msgid_plural "%d payments are held until you confirm a payout address."
+msgstr[0] "%d khoản thanh toán đang bị giữ cho đến khi bạn xác nhận địa chỉ nhận tiền."
+
+msgid "Payouts"
+msgstr "Rút tiền"
+
+#. translators: %s: date and time
+msgid "Last update sent %s"
+msgstr "Cập nhật gần nhất đã gửi lúc %s"
+
+#. translators: %s: date and time
+msgid "No update sent yet"
+msgstr "Chưa gửi cập nhật nào"
+
+#. translators: %d: failed deliveries in the last 24 hours
+msgid "Failing: %d failed in the last 24 hours. Check the webhook secret on this page and the webhook address in your dashboard."
+msgstr "Lỗi: %d lượt gửi thất bại trong 24 giờ qua. Hãy kiểm tra khóa bí mật webhook trên trang này và địa chỉ webhook trong bảng điều khiển của bạn."
+
+msgid "Payment updates"
+msgstr "Cập nhật thanh toán"
+
+#. translators: 1: number of payments, 2: volume in dollars
+msgid "%1$s payments, %2$s in the last 30 days"
+msgstr "%1$s thanh toán, %2$s trong 30 ngày qua"
+
+#. translators: %s: date and time
+msgid "Last payment %s"
+msgstr "Thanh toán gần nhất %s"
+
+msgid "Activity"
+msgstr "Hoạt động"
+
+msgid "Open"
+msgstr "Mở"
+
+msgid "Dashboard"
+msgstr "Bảng điều khiển"
+
+msgid "Payout addresses"
+msgstr "Địa chỉ nhận tiền"
+
+msgid "Plan and billing"
+msgstr "Gói dịch vụ và thanh toán"
+
+msgid "Webhooks"
+msgstr "Webhook"
+
+msgid "Customer emails"
+msgstr "Email gửi khách hàng"
+
+msgid "Refresh"
+msgstr "Làm mới"
+
+#. translators: %d: number of coins selected
+msgid "%d selected"
+msgstr "Đã chọn %d"
+
+msgid "Testing…"
+msgstr "Đang kiểm tra…"
+
+msgid "Sending…"
+msgstr "Đang gửi…"
+
+msgid "Importing…"
+msgstr "Đang nhập…"
+
+msgid "Request failed. Check your connection and try again."
+msgstr "Yêu cầu không thành công. Hãy kiểm tra kết nối và thử lại."
+
+msgid "Replace the current non-secret settings with the imported ones?"
+msgstr "Thay thế các cài đặt không bí mật hiện tại bằng các cài đặt đã nhập?"
+
+msgid "Sections"
+msgstr "Các mục"
+
+msgid "No coin matches."
+msgstr "Không có tiền mã hóa nào phù hợp."
+
+msgid "Refreshing…"
+msgstr "Đang làm mới…"
+
+msgid "Connecting…"
+msgstr "Đang kết nối…"
+
+msgid "Your session expired. Reload the page and try again."
+msgstr "Phiên của bạn đã hết hạn. Hãy tải lại trang và thử lại."
+
+msgid "You are not allowed to do this."
+msgstr "Bạn không có quyền thực hiện thao tác này."
+
+msgid "Save an API key first."
+msgstr "Hãy lưu khóa API trước."
+
+msgid "The API key does not look like rcv_live_… — check it was pasted whole."
+msgstr "Khóa API không giống định dạng rcv_live_… — hãy kiểm tra xem bạn đã dán đầy đủ chưa."
+
+#. translators: %s: error message from Receivify
+msgid "Account: %s"
+msgstr "Tài khoản: %s"
+
+#. translators: 1: account email, 2: currency code, 3: fee percentage
+msgid "Connected to %1$s (display currency %2$s, fee %3$s)."
+msgstr "Đã kết nối với %1$s (tiền tệ hiển thị %2$s, phí %3$s)."
+
+msgid "Could not read the live coin list (GET /api/v1/assets)."
+msgstr "Không thể đọc danh sách tiền mã hóa trực tiếp (GET /api/v1/assets)."
+
+#. translators: 1: number of coins, 2: comma-separated coin names
+msgid "%1$d accepted coin(s) can settle now: %2$s"
+msgstr "%1$d loại tiền mã hóa được chấp nhận có thể thanh toán ngay: %2$s"
+
+#. translators: %s: comma-separated coin names
+msgid "Hidden from customers (your account cannot settle them right now): %s"
+msgstr "Đã ẩn khỏi khách hàng (tài khoản của bạn hiện chưa thể thanh toán các loại này): %s"
+
+msgid "No webhook secret saved: orders will never be marked paid."
+msgstr "Chưa lưu khóa bí mật webhook: đơn hàng sẽ không bao giờ được đánh dấu là đã thanh toán."
+
+msgid "The webhook secret does not look like whsec_… (32 characters after the prefix)."
+msgstr "Khóa bí mật webhook không giống định dạng whsec_… (32 ký tự sau tiền tố)."
+
+msgid "Webhook secret format looks right."
+msgstr "Định dạng khóa bí mật webhook có vẻ đúng."
+
+msgid "The previous webhook secret does not look like whsec_…."
+msgstr "Khóa bí mật webhook trước đó không giống định dạng whsec_…."
+
+#. translators: %s: webhook URL
+msgid "Webhook URL to register in Receivify: %s"
+msgstr "URL webhook cần đăng ký trong Receivify: %s"
+
+#. translators: %s: webhook URL
+msgid "Register %s as a webhook endpoint in Receivify first, then try again."
+msgstr "Hãy đăng ký %s làm điểm cuối webhook trong Receivify trước, rồi thử lại."
+
+#. translators: %d: HTTP status
+msgid "Delivered: your store answered HTTP %d."
+msgstr "Đã gửi thành công: cửa hàng của bạn phản hồi HTTP %d."
+
+msgid "Your store answered 401 (bad signature): the saved webhook secret does not match the account's, or the server clock is more than 5 minutes off."
+msgstr "Cửa hàng của bạn phản hồi 401 (chữ ký sai): khóa bí mật webhook đã lưu không khớp với khóa của tài khoản, hoặc đồng hồ máy chủ lệch hơn 5 phút."
+
+#. translators: %s: HTTP status or error
+msgid "Not delivered: %s."
+msgstr "Chưa gửi được: %s."
+
+msgid "Receivify sent nothing."
+msgstr "Receivify không gửi gì cả."
+
+msgid "Enter the email address of your Receivify account."
+msgstr "Nhập địa chỉ email của tài khoản Receivify của bạn."
+
+msgid "Connect needs an https Receivify address (More options → Receivify address)."
+msgstr "Kết nối cần địa chỉ Receivify dùng https (Tùy chọn khác → Địa chỉ Receivify)."
+
+msgid "Unreadable response from Receivify."
+msgstr "Không đọc được phản hồi từ Receivify."
+
+#. translators: %s: email address
+msgid "If %s has a Receivify account, a 6-digit code is on its way. Enter it below (it expires in 10 minutes)."
+msgstr "Nếu %s có tài khoản Receivify, mã gồm 6 chữ số đang được gửi đến. Hãy nhập mã bên dưới (mã hết hạn sau 10 phút)."
+
+msgid "That attempt expired. Click Connect again."
+msgstr "Lần thử đó đã hết hạn. Hãy nhấp Kết nối lại."
+
+msgid "Enter the 6-digit code from the email."
+msgstr "Nhập mã gồm 6 chữ số từ email."
+
+msgid "This account uses two-factor sign-in: also enter a code from your authenticator app."
+msgstr "Tài khoản này dùng đăng nhập hai lớp: hãy nhập thêm mã từ ứng dụng xác thực của bạn."
+
+#. translators: %s: account email
+msgid "Connected to %s. The API key and webhook secret are saved. Reloading…"
+msgstr "Đã kết nối với %s. Khóa API và khóa bí mật webhook đã được lưu. Đang tải lại…"
+
+msgid "Receivify is hidden at checkout."
+msgstr "Receivify đang bị ẩn ở bước thanh toán."
+
+msgid "Customers cannot pay because none of your accepted coins has a payout address. To fix it: add a payout address for at least one coin in your Receivify dashboard (for safety it cannot be changed from the store), then click Refresh in Receivify settings → Connection → \"Where your money goes\"."
+msgstr "Khách hàng không thể thanh toán vì không có loại tiền mã hóa nào bạn chấp nhận có địa chỉ nhận tiền. Cách khắc phục: thêm địa chỉ nhận tiền cho ít nhất một loại tiền trong bảng điều khiển Receivify (vì an toàn, không thể thay đổi từ cửa hàng), sau đó nhấp Làm mới trong Cài đặt Receivify → Kết nối → \"Nơi tiền của bạn được chuyển đến\"."
+
+msgid "Open the Receivify dashboard"
+msgstr "Mở bảng điều khiển Receivify"
+
+msgid "Open Receivify settings"
+msgstr "Mở cài đặt Receivify"
+
+msgid "The Receivify gateway is not loaded."
+msgstr "Cổng thanh toán Receivify chưa được tải."
+
+msgid "Sample product"
+msgstr "Sản phẩm mẫu"
+
+msgid "Another sample"
+msgstr "Sản phẩm mẫu khác"
+
+#. translators: %s: design name
+msgid "Preview: %s"
+msgstr "Xem trước: %s"
+
+msgid "Preview controls"
+msgstr "Điều khiển xem trước"
+
+msgid "Preview (your theme's header and footer will surround this on the real page)"
+msgstr "Xem trước (phần đầu trang và chân trang của giao diện sẽ bao quanh nội dung này trên trang thật)"
+
+msgid "Design"
+msgstr "Thiết kế"
+
+msgid "State"
+msgstr "Trạng thái"
+
+msgid "Waiting"
+msgstr "Đang chờ"
+
+msgid "Wallet sent"
+msgstr "Ví đã gửi"
+
+msgid "Confirming"
+msgstr "Đang xác nhận"
+
+msgid "Paid"
+msgstr "Đã thanh toán"
+
+msgid "Expired"
+msgstr "Đã hết hạn"
+
+msgid "Sample data only. Nothing is sent to Receivify; do not pay the sample address."
+msgstr "Chỉ là dữ liệu mẫu. Không có gì được gửi đến Receivify; đừng thanh toán vào địa chỉ mẫu."
+
+msgid "That is not valid JSON."
+msgstr "Đây không phải JSON hợp lệ."
+
+#. translators: %d: number of settings
+msgid "%d settings imported. Reloading…"
+msgstr "Đã nhập %d cài đặt. Đang tải lại…"
+
+msgid "Not reported by this Receivify version"
+msgstr "Phiên bản Receivify này không báo cáo"
+
+msgid "Yes"
+msgstr "Có"
+
+msgid "No"
+msgstr "Không"
+
+msgid "Plugin version"
+msgstr "Phiên bản plugin"
+
+msgid "Settings version"
+msgstr "Phiên bản cài đặt"
+
+msgid "Enabled"
+msgstr "Đã bật"
+
+msgid "API URL"
+msgstr "URL API"
+
+msgid "API key saved"
+msgstr "Đã lưu khóa API"
+
+msgid "Webhook secret"
+msgstr "Khóa bí mật webhook"
+
+msgid "Saved, format OK"
+msgstr "Đã lưu, định dạng đúng"
+
+msgid "Saved, format WRONG"
+msgstr "Đã lưu, định dạng SAI"
+
+msgid "Webhook URL"
+msgstr "URL webhook"
+
+msgid "Last webhook received"
+msgstr "Webhook nhận gần nhất"
+
+msgid "Never"
+msgstr "Chưa bao giờ"
+
+msgid "Last webhook result"
+msgstr "Kết quả webhook gần nhất"
+
+msgid "Checkout display"
+msgstr "Hiển thị khi thanh toán"
+
+msgid "Payment page design"
+msgstr "Thiết kế trang thanh toán"
+
+msgid "Return after payment"
+msgstr "Chuyển hướng sau thanh toán"
+
+msgid "Button only"
+msgstr "Chỉ nút"
+
+msgid "Payout-ready coins"
+msgstr "Tiền mã hóa sẵn sàng nhận tiền"
+
+msgid "Accepted coins"
+msgstr "Tiền mã hóa được chấp nhận"
+
+msgid "Sandbox (testnet coins)"
+msgstr "Sandbox (tiền mã hóa testnet)"
+
+msgid "Debug log"
+msgstr "Nhật ký gỡ lỗi"
+
+msgid "HPOS (custom order tables) in use"
+msgstr "Đang dùng HPOS (bảng đơn hàng tùy chỉnh)"
+
+msgid "Store token"
+msgstr "Mã thông báo cửa hàng"
+
+msgid "Receivify"
+msgstr "Receivify"
+
+#. translators: %d: HTTP status code
+msgid "Receivify returned HTTP %d."
+msgstr "Receivify trả về HTTP %d."
+
+msgid "Popular"
+msgstr "Phổ biến"
+
+msgid "Stablecoins"
+msgstr "Stablecoin"
+
+msgid "Bitcoin & payments coins"
+msgstr "Bitcoin và tiền mã hóa thanh toán"
+
+msgid "Ethereum & L2 native"
+msgstr "Ethereum và L2 gốc"
+
+msgid "DeFi & other tokens"
+msgstr "DeFi và token khác"
+
+msgid "Wrapped & bridged"
+msgstr "Token được bọc và cầu nối"
+
+msgid "Meme"
+msgstr "Meme"
+
+msgid "Testnet (sandbox)"
+msgstr "Testnet (sandbox)"
+
+msgid "Original"
+msgstr "Nguyên bản"
+
+msgid "The standard page: QR code next to the amount and address. Default."
+msgstr "Trang tiêu chuẩn: mã QR nằm cạnh số tiền và địa chỉ. Mặc định."
+
+msgid "Classic card"
+msgstr "Thẻ cổ điển"
+
+msgid "One centred box: QR code on top, amount and address below."
+msgstr "Một khung căn giữa: mã QR ở trên, số tiền và địa chỉ ở dưới."
+
+msgid "Split"
+msgstr "Chia đôi"
+
+msgid "Order summary on the left, payment on the right. Stacks on narrow screens."
+msgstr "Tóm tắt đơn hàng bên trái, thanh toán bên phải. Xếp chồng trên màn hình hẹp."
+
+msgid "Receipt"
+msgstr "Biên lai"
+
+msgid "Looks like a paper receipt listing the order and the amount to pay."
+msgstr "Trông như biên lai giấy liệt kê đơn hàng và số tiền cần thanh toán."
+
+msgid "Steps"
+msgstr "Từng bước"
+
+msgid "Shows the payment as three steps: Send, Confirming, Paid."
+msgstr "Hiển thị thanh toán thành ba bước: Gửi, Đang xác nhận, Đã thanh toán."
+
+msgid "Compact"
+msgstr "Gọn nhẹ"
+
+msgid "Small and tidy, for narrow themes. The QR code opens when tapped."
+msgstr "Nhỏ gọn, gọn gàng, dành cho giao diện hẹp. Mã QR mở ra khi chạm vào."
+
+#. translators: 1: transaction id, 2: amount and coin, e.g. "25.123 USDC", 3: network, e.g. "Base"
+msgid "Receivify: payment transaction %1$s (%2$s on %3$s)."
+msgstr "Receivify: giao dịch thanh toán %1$s (%2$s trên %3$s)."
+
+msgid "View on the block explorer"
+msgstr "Xem trên trình khám phá khối"
+
+msgid "Receivify payment"
+msgstr "Thanh toán Receivify"
+
+msgid "No payment recorded yet. Details appear here when Receivify reports the payment."
+msgstr "Chưa ghi nhận thanh toán nào. Chi tiết sẽ xuất hiện tại đây khi Receivify báo cáo khoản thanh toán."
+
+msgid "Order total (locked)"
+msgstr "Tổng đơn hàng (đã khóa)"
+
+#. translators: 1: amount and coin, e.g. "25.123 USDC", 2: network, e.g. "Base"
+msgid "Crypto amount"
+msgstr "Số tiền mã hóa"
+
+#. translators: 1: amount and coin, e.g. "25.123 USDC", 2: network, e.g. "Base"
+msgid "%1$s on %2$s"
+msgstr "%1$s trên %2$s"
+
+msgid "Received"
+msgstr "Đã nhận"
+
+msgid "Status"
+msgstr "Trạng thái"
+
+msgid "Paid at"
+msgstr "Thanh toán lúc"
+
+msgid "Transactions"
+msgstr "Giao dịch"
+
+msgid "Forwarded to the store"
+msgstr "Đã chuyển đến cửa hàng"
+
+msgid "Each order gets its own deposit address, so every payment can be matched to its order. Receivify then forwards the payment to the store's wallet automatically; the forward transaction is shown here once it is sent."
+msgstr "Mỗi đơn hàng có một địa chỉ nạp tiền riêng, nên mọi khoản thanh toán đều được đối chiếu với đơn hàng của nó. Sau đó Receivify tự động chuyển khoản thanh toán đến ví của cửa hàng; giao dịch chuyển tiếp sẽ hiển thị tại đây ngay khi được gửi đi."
+
+msgid "Each order gets its own deposit address, so every payment is matched to its order. Receivify forwards it to your wallet automatically; the forward transaction appears here once it is sent."
+msgstr "Mỗi đơn hàng có một địa chỉ nạp tiền riêng, nên mọi khoản thanh toán đều được đối chiếu với đơn hàng. Receivify tự động chuyển khoản thanh toán đến ví của bạn; giao dịch chuyển tiếp sẽ xuất hiện tại đây ngay khi được gửi đi."
+
+msgid "No transaction seen yet."
+msgstr "Chưa thấy giao dịch nào."
+
+msgid "Copied"
+msgstr "Đã sao chép"
+
+msgid "Copy"
+msgstr "Sao chép"
+
+msgid "Awaiting payment"
+msgstr "Đang chờ thanh toán"
+
+msgid "Payment detected, confirming"
+msgstr "Đã phát hiện thanh toán, đang xác nhận"
+
+msgid "Underpaid"
+msgstr "Thanh toán thiếu"
+
+msgid "Cancelled"
+msgstr "Đã hủy"
+
+msgid "Failed"
+msgstr "Thất bại"
+
+#. translators: 1: confirmations so far, 2: confirmations needed
+msgid "Confirmed"
+msgstr "Đã xác nhận"
+
+#. translators: 1: confirmations so far, 2: confirmations needed translators: 1: confirmations so far, 2: confirmations needed. Keep %1$d and %2$d.
+msgid "%1$d of %2$d confirmations"
+msgstr "%1$d trên %2$d lần xác nhận"
+
+#. translators: %s: the missing amount, e.g. "0.5 USDC ($0.50)"
+msgid "Underpaid: %s short."
+msgstr "Thanh toán thiếu: còn thiếu %s."
+
+#. translators: %s: the extra amount, e.g. "0.5 USDC ($0.50)"
+msgid "Overpaid: %s extra."
+msgstr "Thanh toán dư: dư %s."
+
+msgid "No API key saved."
+msgstr "Chưa lưu khóa API."
+
+msgid "Do not change the status (note only)"
+msgstr "Không thay đổi trạng thái (chỉ ghi chú)"
+
+msgid "WooCommerce default (Processing, or Completed for virtual/downloadable orders)"
+msgstr "Mặc định của WooCommerce (Đang xử lý, hoặc Hoàn thành đối với đơn hàng ảo/tải xuống)"
+
+msgctxt "Order status"
+msgid "Processing"
+msgstr "Đang xử lý"
+
+msgctxt "Order status"
+msgid "Completed"
+msgstr "Hoàn thành"
+
+msgctxt "Order status"
+msgid "On hold"
+msgstr "Tạm giữ"
+
+msgctxt "Order status"
+msgid "Failed"
+msgstr "Thất bại"
+
+msgctxt "Order status"
+msgid "Cancelled"
+msgstr "Đã hủy"
+
+msgid "Connection"
+msgstr "Kết nối"
+
+msgid "Coins"
+msgstr "Tiền mã hóa"
+
+msgid "Checkout"
+msgstr "Thanh toán"
+
+msgid "Appearance"
+msgstr "Giao diện"
+
+msgid "Order handling"
+msgstr "Xử lý đơn hàng"
+
+msgid "Advanced"
+msgstr "Nâng cao"
+
+msgid "Your Receivify account"
+msgstr "Tài khoản Receivify của bạn"
+
+msgid "Click Connect and sign in with your email and a one-time code: the API key and webhook secret are created and saved for you. Or paste them from your Receivify dashboard, click Save changes, then click Test connection."
+msgstr "Nhấp Kết nối và đăng nhập bằng email cùng mã dùng một lần: khóa API và khóa bí mật webhook sẽ được tạo và lưu giúp bạn. Hoặc dán chúng từ bảng điều khiển Receivify, nhấp Lưu thay đổi, rồi nhấp Kiểm tra kết nối."
+
+msgid "Offer crypto at checkout"
+msgstr "Cung cấp thanh toán bằng tiền mã hóa khi thanh toán"
+
+msgid "Customers see \"Pay with crypto\" as a payment option."
+msgstr "Khách hàng sẽ thấy \"Thanh toán bằng tiền mã hóa\" như một phương thức thanh toán."
+
+msgid "Default: off. Turn it on once Test connection says everything is OK."
+msgstr "Mặc định: tắt. Hãy bật khi Kiểm tra kết nối báo mọi thứ đều ổn."
+
+msgid "Connect this store"
+msgstr "Kết nối cửa hàng này"
+
+msgid "API key"
+msgstr "Khóa API"
+
+msgid "Starts with rcv_live_. Find it in your Receivify dashboard under Settings → API keys. It stays on your server and is never shown to customers."
+msgstr "Bắt đầu bằng rcv_live_. Tìm trong bảng điều khiển Receivify tại Cài đặt → Khóa API. Khóa chỉ nằm trên máy chủ của bạn và không bao giờ hiển thị cho khách hàng."
+
+#. translators: %s: this store's webhook address
+msgid "Starts with whsec_. Lets this store check that payment updates really come from Receivify. In your Receivify dashboard, add a webhook for this address: %s"
+msgstr "Bắt đầu bằng whsec_. Giúp cửa hàng này kiểm tra rằng các cập nhật thanh toán thực sự đến từ Receivify. Trong bảng điều khiển Receivify, hãy thêm một webhook cho địa chỉ này: %s"
+
+msgid "Starts with whsec_. Lets this store check that payment updates really come from Receivify."
+msgstr "Bắt đầu bằng whsec_. Giúp cửa hàng này kiểm tra rằng các cập nhật thanh toán thực sự đến từ Receivify."
+
+msgid "Check the connection"
+msgstr "Kiểm tra kết nối"
+
+msgid "Account summary"
+msgstr "Tóm tắt tài khoản"
+
+msgid "Where your money goes"
+msgstr "Nơi tiền của bạn được chuyển đến"
+
+msgid "Each coin is paid out to the address you set in your Receivify dashboard. Coins without an address are hidden from customers."
+msgstr "Mỗi loại tiền được chuyển đến địa chỉ bạn đặt trong bảng điều khiển Receivify. Các loại tiền chưa có địa chỉ sẽ bị ẩn khỏi khách hàng."
+
+msgid "Receivify address"
+msgstr "Địa chỉ Receivify"
+
+msgid "Only change this if Receivify gave you a different address. Must start with https:// and be a public address. Default: https://receivify.io"
+msgstr "Chỉ thay đổi nếu Receivify cung cấp cho bạn một địa chỉ khác. Địa chỉ phải bắt đầu bằng https:// và là địa chỉ công khai. Mặc định: https://receivify.io"
+
+msgid "Old webhook secret (while switching)"
+msgstr "Khóa bí mật webhook cũ (trong lúc chuyển đổi)"
+
+msgid "Only for the 24 hours after you create a new webhook secret: paste the old one here so payments already under way still update. Empty it afterwards."
+msgstr "Chỉ dùng trong 24 giờ sau khi bạn tạo khóa bí mật webhook mới: dán khóa cũ vào đây để các khoản thanh toán đang diễn ra vẫn được cập nhật. Sau đó hãy xóa trống."
+
+msgid "Which coins you accept"
+msgstr "Tiền mã hóa bạn chấp nhận"
+
+msgid "Tick the coins customers can pay with. A coin marked \"needs payout address\" stays hidden until you add an address for it in Receivify."
+msgstr "Đánh dấu các loại tiền mà khách hàng có thể dùng để thanh toán. Loại tiền ghi \"cần địa chỉ nhận tiền\" sẽ bị ẩn cho đến khi bạn thêm địa chỉ cho nó trong Receivify."
+
+msgid "How customers pick a coin"
+msgstr "Cách khách hàng chọn tiền mã hóa"
+
+msgid "Customers choose"
+msgstr "Khách hàng tự chọn"
+
+msgid "One coin only"
+msgstr "Chỉ một loại tiền"
+
+msgid "They pick from the coins you tick below. Recommended."
+msgstr "Khách hàng chọn trong số các loại tiền bạn đánh dấu bên dưới. Khuyên dùng."
+
+msgid "No choice: every order is paid in the one coin you pick."
+msgstr "Không có lựa chọn: mọi đơn hàng đều được thanh toán bằng một loại tiền bạn chọn."
+
+msgid "The one coin"
+msgstr "Loại tiền duy nhất"
+
+msgid "Every order is paid in this coin. Default: Bitcoin."
+msgstr "Mọi đơn hàng đều được thanh toán bằng loại tiền này. Mặc định: Bitcoin."
+
+msgid "Each coin on its network, in groups. Coins your Receivify account cannot accept right now are hidden from customers automatically."
+msgstr "Mỗi loại tiền trên mạng của nó, theo nhóm. Các loại tiền mà tài khoản Receivify của bạn hiện chưa thể nhận sẽ tự động bị ẩn khỏi khách hàng."
+
+msgid "Where customers pay"
+msgstr "Nơi khách hàng thanh toán"
+
+msgid "Choose whether customers pay on Receivify's secure page or stay on your store."
+msgstr "Chọn việc khách hàng thanh toán trên trang bảo mật của Receivify hay ở lại cửa hàng của bạn."
+
+msgid "On Receivify's page"
+msgstr "Trên trang của Receivify"
+
+msgid "On your store"
+msgstr "Trên cửa hàng của bạn"
+
+msgid "Customers go to a secure Receivify page to pay, then come back to your store. Default."
+msgstr "Khách hàng chuyển đến một trang Receivify bảo mật để thanh toán, rồi quay lại cửa hàng của bạn. Mặc định."
+
+msgid "Customers stay on your site and pay on your order page instead of going to Receivify."
+msgstr "Khách hàng ở lại trang web của bạn và thanh toán trên trang đơn hàng của bạn thay vì chuyển đến Receivify."
+
+msgid "WooCommerce order summary above the payment"
+msgstr "Tóm tắt đơn hàng WooCommerce phía trên phần thanh toán"
+
+msgid "Hide it"
+msgstr "Ẩn đi"
+
+msgid "Show it as cards"
+msgstr "Hiển thị dạng thẻ"
+
+msgid "WooCommerce's own list (order number, date, total, payment method) is hidden, because the payment box already shows the order. Default."
+msgstr "Danh sách riêng của WooCommerce (số đơn hàng, ngày, tổng tiền, phương thức thanh toán) bị ẩn vì khung thanh toán đã hiển thị đơn hàng. Mặc định."
+
+msgid "Shows that list as a neat row of labelled cards in your theme's style, above the payment box."
+msgstr "Hiển thị danh sách đó thành một hàng thẻ có nhãn gọn gàng theo phong cách giao diện của bạn, phía trên khung thanh toán."
+
+msgid "How the payment page looks when customers pay on your store. It sits inside your theme, between your own header and footer."
+msgstr "Giao diện trang thanh toán khi khách hàng thanh toán trên cửa hàng của bạn. Trang nằm trong giao diện của bạn, giữa phần đầu trang và chân trang của bạn."
+
+msgid "Pick a card, then Save changes. \"Preview\" opens a sample with made-up data in a new tab. Colours and texts come from the Appearance tab. Default: Original."
+msgstr "Chọn một thẻ, rồi Lưu thay đổi. \"Xem trước\" mở một bản mẫu với dữ liệu giả trong tab mới. Màu sắc và văn bản lấy từ tab Giao diện. Mặc định: Nguyên bản."
+
+msgid "After payment"
+msgstr "Sau thanh toán"
+
+msgid "Where customers end up once they have paid."
+msgstr "Nơi khách hàng được chuyển đến sau khi thanh toán xong."
+
+msgid "Back to your store after"
+msgstr "Quay lại cửa hàng của bạn sau"
+
+msgid "seconds"
+msgstr "giây"
+
+msgid "On Receivify's page, the \"Paid\" message shows this long before customers are sent back automatically. 0 = show a \"Back to store\" button instead. Default: 3 seconds."
+msgstr "Trên trang của Receivify, thông báo \"Đã thanh toán\" hiển thị trong khoảng thời gian này trước khi khách hàng tự động được chuyển về. 0 = hiển thị nút \"Quay lại cửa hàng\" thay thế. Mặc định: 3 giây."
+
+msgid "Page they come back to"
+msgstr "Trang họ quay về"
+
+msgid "Your thank-you page"
+msgstr "Trang cảm ơn của bạn"
+
+msgid "A page you choose"
+msgstr "Một trang do bạn chọn"
+
+msgid "WooCommerce's normal \"Order received\" page. Default."
+msgstr "Trang \"Đã nhận đơn hàng\" thông thường của WooCommerce. Mặc định."
+
+msgid "Any https page on your site, e.g. a special thank-you page."
+msgstr "Bất kỳ trang https nào trên trang web của bạn, ví dụ một trang cảm ơn riêng."
+
+msgid "Your page's address"
+msgstr "Địa chỉ trang của bạn"
+
+msgid "e.g. https://yourshop.com/thanks/?order={order}. {order} becomes the order number and {key} the order key. Must start with https://."
+msgstr "ví dụ https://yourshop.com/thanks/?order={order}. {order} sẽ thành số đơn hàng và {key} thành mã khóa đơn hàng. Phải bắt đầu bằng https://."
+
+msgid "Live status"
+msgstr "Trạng thái trực tiếp"
+
+msgid "Extra detail on the payment page on your store while the customer waits for their payment to go through. Only when customers pay on your store."
+msgstr "Thông tin bổ sung trên trang thanh toán tại cửa hàng của bạn trong lúc khách hàng chờ thanh toán được xử lý. Chỉ áp dụng khi khách hàng thanh toán trên cửa hàng của bạn."
+
+msgid "Transaction ID"
+msgstr "Mã giao dịch"
+
+msgid "Show the transaction ID once payment is seen."
+msgstr "Hiển thị mã giao dịch khi đã thấy thanh toán."
+
+msgid "A short version of the ID with a Copy button and a \"View on explorer\" link, so customers can see their payment on the network. Default: off."
+msgstr "Phiên bản rút gọn của mã giao dịch kèm nút Sao chép và liên kết \"Xem trên trình khám phá\", để khách hàng thấy khoản thanh toán của mình trên mạng. Mặc định: tắt."
+
+msgid "Progress bar"
+msgstr "Thanh tiến trình"
+
+msgid "Show a confirmations progress bar."
+msgstr "Hiển thị thanh tiến trình xác nhận."
+
+msgid "e.g. \"2 of 6 confirmations\". For networks that finalise instead of counting (Ethereum, Solana, Tron…) it shows \"Waiting for the network to finalise\". Default: off."
+msgstr "ví dụ \"2 trên 6 lần xác nhận\". Với các mạng chốt giao dịch thay vì đếm xác nhận (Ethereum, Solana, Tron…), thanh này hiển thị \"Đang chờ mạng chốt giao dịch\". Mặc định: tắt."
+
+msgid "Celebrate when paid"
+msgstr "Hiệu ứng khi thanh toán xong"
+
+msgid "Nothing"
+msgstr "Không có"
+
+msgid "Confetti"
+msgstr "Pháo giấy"
+
+msgid "Checkmark"
+msgstr "Dấu tích"
+
+msgid "Just the \"Payment received\" message. Default."
+msgstr "Chỉ thông báo \"Đã nhận thanh toán\". Mặc định."
+
+msgid "A short burst of confetti (a checkmark for customers who prefer less motion)."
+msgstr "Một đợt pháo giấy ngắn (dấu tích đối với khách hàng thích ít chuyển động)."
+
+msgid "A green tick that draws itself."
+msgstr "Một dấu tích xanh tự vẽ ra."
+
+msgid "You can use {confirmations}, {required} and {txid}. Empty = the standard text."
+msgstr "Bạn có thể dùng {confirmations}, {required} và {txid}. Để trống = văn bản chuẩn."
+
+msgid "Message: payment seen"
+msgstr "Thông báo: đã thấy thanh toán"
+
+msgid "Payment detected — waiting for confirmations."
+msgstr "Đã phát hiện thanh toán — đang chờ xác nhận."
+
+#. translators: %s: the list of placeholders
+msgid "Shown as soon as the payment appears on the network. %s"
+msgstr "Hiển thị ngay khi thanh toán xuất hiện trên mạng. %s"
+
+msgid "Message: confirming"
+msgstr "Thông báo: đang xác nhận"
+
+#. translators: %s: the list of placeholders
+msgid "Shown once it has at least one confirmation, e.g. \"Confirming: {confirmations} of {required}\". %s"
+msgstr "Hiển thị khi có ít nhất một lần xác nhận, ví dụ \"Đang xác nhận: {confirmations} trên {required}\". %s"
+
+msgid "Message: paid"
+msgstr "Thông báo: đã thanh toán"
+
+msgid "Payment received! Taking you to your order…"
+msgstr "Đã nhận thanh toán! Đang chuyển bạn đến đơn hàng…"
+
+#. translators: %s: the list of placeholders
+msgid "Shown when the payment is complete. %s"
+msgstr "Hiển thị khi thanh toán hoàn tất. %s"
+
+msgid "Message: time ran out"
+msgstr "Thông báo: hết thời gian"
+
+msgid "This payment window has closed."
+msgstr "Thời hạn thanh toán này đã kết thúc."
+
+#. translators: %s: the list of placeholders
+msgid "Shown when nobody paid in time. %s"
+msgstr "Hiển thị khi không ai thanh toán kịp thời. %s"
+
+msgid "At checkout"
+msgstr "Khi thanh toán"
+
+msgid "What customers see in your list of payment methods."
+msgstr "Nội dung khách hàng thấy trong danh sách phương thức thanh toán."
+
+msgid "Name at checkout"
+msgstr "Tên hiển thị khi thanh toán"
+
+msgid "Pay with crypto"
+msgstr "Thanh toán bằng tiền mã hóa"
+
+msgid "The name of this payment option, e.g. \"Pay with crypto\". Default: Pay with crypto."
+msgstr "Tên của phương thức thanh toán này, ví dụ \"Thanh toán bằng tiền mã hóa\". Mặc định: Thanh toán bằng tiền mã hóa."
+
+msgid "Text under the name"
+msgstr "Văn bản dưới tên"
+
+msgid "Pay with Bitcoin, USDT, USDC or another cryptocurrency."
+msgstr "Thanh toán bằng Bitcoin, USDT, USDC hoặc tiền mã hóa khác."
+
+msgid "One short sentence customers see when they choose crypto."
+msgstr "Một câu ngắn khách hàng thấy khi chọn tiền mã hóa."
+
+msgid "Icon next to the name"
+msgstr "Biểu tượng cạnh tên"
+
+msgid "No icon"
+msgstr "Không có biểu tượng"
+
+msgid "Coin logos"
+msgstr "Logo tiền mã hóa"
+
+msgid "My own image"
+msgstr "Hình ảnh của riêng tôi"
+
+msgid "Just the name. Default."
+msgstr "Chỉ hiển thị tên. Mặc định."
+
+msgid "Small logos of the first coins you accept."
+msgstr "Logo nhỏ của những loại tiền đầu tiên bạn chấp nhận."
+
+msgid "An image from a web address."
+msgstr "Một hình ảnh từ địa chỉ web."
+
+msgid "Image address"
+msgstr "Địa chỉ hình ảnh"
+
+msgid "An https image about 24 pixels high, e.g. one from your Media Library."
+msgstr "Hình ảnh https cao khoảng 24 pixel, ví dụ một ảnh trong Thư viện Media của bạn."
+
+msgid "Order button text"
+msgstr "Chữ trên nút đặt hàng"
+
+msgid "Place order"
+msgstr "Đặt hàng"
+
+msgid "Text on the order button when crypto is chosen, e.g. \"Continue to payment\". Empty keeps \"Place order\"."
+msgstr "Chữ trên nút đặt hàng khi chọn tiền mã hóa, ví dụ \"Tiếp tục thanh toán\". Để trống sẽ giữ \"Đặt hàng\"."
+
+msgid "Colours"
+msgstr "Màu sắc"
+
+msgid "By default everything uses your theme's font and colours. Set a colour only to change it."
+msgstr "Theo mặc định, mọi thứ dùng phông chữ và màu sắc của giao diện. Chỉ đặt màu khi bạn muốn thay đổi."
+
+msgid "Light or dark"
+msgstr "Sáng hoặc tối"
+
+msgid "Match my theme"
+msgstr "Theo giao diện của tôi"
+
+msgid "Dark"
+msgstr "Tối"
+
+msgid "Follow the device"
+msgstr "Theo thiết bị"
+
+msgid "Uses your theme's colours. Best for most shops. Default."
+msgstr "Dùng màu sắc của giao diện. Phù hợp với hầu hết cửa hàng. Mặc định."
+
+msgid "Dark boxes with light text, for dark themes."
+msgstr "Khung tối với chữ sáng, dành cho giao diện tối."
+
+msgid "Dark when the customer's phone or computer is set to dark mode."
+msgstr "Tối khi điện thoại hoặc máy tính của khách hàng đang ở chế độ tối."
+
+msgid "Main colour"
+msgstr "Màu chính"
+
+msgid "Buttons and the chosen coin, e.g. your brand colour #2271b1. Button text turns black or white by itself so it stays readable. Empty = theme default."
+msgstr "Nút bấm và loại tiền được chọn, ví dụ màu thương hiệu #2271b1. Chữ trên nút tự chuyển sang đen hoặc trắng để dễ đọc. Để trống = mặc định của giao diện."
+
+msgid "Text colour"
+msgstr "Màu chữ"
+
+msgid "Empty = your theme's text colour."
+msgstr "Để trống = màu chữ của giao diện."
+
+msgid "Background colour"
+msgstr "Màu nền"
+
+msgid "Behind the coin list and payment page. Empty = no background of its own."
+msgstr "Phía sau danh sách tiền mã hóa và trang thanh toán. Để trống = không có nền riêng."
+
+msgid "Coin list"
+msgstr "Danh sách tiền mã hóa"
+
+msgid "How the coins look when customers choose one."
+msgstr "Cách các loại tiền hiển thị khi khách hàng chọn."
+
+msgid "Layout"
+msgstr "Bố cục"
+
+msgid "Cards"
+msgstr "Thẻ"
+
+msgid "List"
+msgstr "Danh sách"
+
+msgid "Dropdown"
+msgstr "Menu thả xuống"
+
+msgid "A grid of coin cards. Default."
+msgstr "Lưới các thẻ tiền mã hóa. Mặc định."
+
+msgid "One coin per row."
+msgstr "Mỗi hàng một loại tiền."
+
+msgid "A single dropdown, saves space."
+msgstr "Một menu thả xuống duy nhất, tiết kiệm không gian."
+
+msgid "Show logos next to coins."
+msgstr "Hiển thị logo cạnh các loại tiền."
+
+msgid "Default: on."
+msgstr "Mặc định: bật."
+
+msgid "Network marks"
+msgstr "Dấu hiệu mạng"
+
+msgid "Show a small network mark on tokens, e.g. the Tron mark on USDT, so customers pick the right network."
+msgstr "Hiển thị dấu hiệu mạng nhỏ trên token, ví dụ dấu Tron trên USDT, để khách hàng chọn đúng mạng."
+
+msgid "Full coin names"
+msgstr "Tên đầy đủ của tiền mã hóa"
+
+msgid "Show the full name under the symbol, e.g. \"Tether\" under USDT."
+msgstr "Hiển thị tên đầy đủ dưới ký hiệu, ví dụ \"Tether\" dưới USDT."
+
+msgid "Default: off."
+msgstr "Mặc định: tắt."
+
+msgid "Coin groups"
+msgstr "Nhóm tiền mã hóa"
+
+msgid "Sort coins into groups such as Popular and Stablecoins."
+msgstr "Sắp xếp các loại tiền vào nhóm như Phổ biến và Stablecoin."
+
+msgid "Default: off. A search box appears by itself when more than 8 coins are shown."
+msgstr "Mặc định: tắt. Ô tìm kiếm tự xuất hiện khi hiển thị hơn 8 loại tiền."
+
+msgid "Payment page"
+msgstr "Trang thanh toán"
+
+msgid "What the payment page on your store shows (only when customers pay on your store, see the Checkout tab)."
+msgstr "Nội dung trang thanh toán trên cửa hàng của bạn hiển thị (chỉ khi khách hàng thanh toán trên cửa hàng của bạn, xem tab Thanh toán)."
+
+msgid "QR code"
+msgstr "Mã QR"
+
+msgid "Show a QR code customers can scan with their wallet app."
+msgstr "Hiển thị mã QR để khách hàng quét bằng ứng dụng ví."
+
+msgid "Copy buttons"
+msgstr "Nút sao chép"
+
+msgid "Show \"Copy\" buttons next to the amount and address."
+msgstr "Hiển thị nút \"Sao chép\" cạnh số tiền và địa chỉ."
+
+msgid "Time limit"
+msgstr "Thời hạn"
+
+msgid "Show how long the customer has left to pay."
+msgstr "Hiển thị thời gian khách hàng còn lại để thanh toán."
+
+msgid "Show the time limit as"
+msgstr "Hiển thị thời hạn dưới dạng"
+
+msgid "Countdown"
+msgstr "Đếm ngược"
+
+msgid "Clock time"
+msgstr "Giờ đồng hồ"
+
+msgid "Both"
+msgstr "Cả hai"
+
+msgid "e.g. 14:59 left. Default."
+msgstr "ví dụ còn 14:59. Mặc định."
+
+msgid "e.g. \"Expires at 14:32\"."
+msgstr "ví dụ \"Hết hạn lúc 14:32\"."
+
+msgid "The countdown and the clock time."
+msgstr "Cả đếm ngược và giờ đồng hồ."
+
+msgid "Show \"Waiting for payment\", \"Confirming…\" and \"Paid\" as it happens."
+msgstr "Hiển thị \"Đang chờ thanh toán\", \"Đang xác nhận…\" và \"Đã thanh toán\" khi sự việc diễn ra."
+
+msgid "\"Open in wallet\" link"
+msgstr "Liên kết \"Mở trong ví\""
+
+msgid "Show a link that opens the customer's wallet app with the payment filled in."
+msgstr "Hiển thị liên kết mở ứng dụng ví của khách hàng với thông tin thanh toán đã điền sẵn."
+
+msgid "Block explorer link"
+msgstr "Liên kết trình khám phá khối"
+
+msgid "Show a link to view the payment address on a public block explorer."
+msgstr "Hiển thị liên kết để xem địa chỉ thanh toán trên trình khám phá khối công khai."
+
+msgid "Text"
+msgstr "Văn bản"
+
+msgid "Your own wording. Leave a box empty to use the standard text, translated into the customer's language."
+msgstr "Cách diễn đạt của riêng bạn. Để trống ô nào thì dùng văn bản chuẩn, được dịch sang ngôn ngữ của khách hàng."
+
+msgid "Payment page heading"
+msgstr "Tiêu đề trang thanh toán"
+
+msgid "Pay with {coin}"
+msgstr "Thanh toán bằng {coin}"
+
+msgid "e.g. \"Pay {amount} {symbol} for order {order}\". You can use {coin}, {symbol}, {amount} and {order}."
+msgstr "ví dụ \"Thanh toán {amount} {symbol} cho đơn hàng {order}\". Bạn có thể dùng {coin}, {symbol}, {amount} và {order}."
+
+msgid "Payment instructions"
+msgstr "Hướng dẫn thanh toán"
+
+msgid "Send exactly this amount. Network fees are on top."
+msgstr "Hãy gửi chính xác số tiền này. Phí mạng được tính thêm."
+
+msgid "Shown under the amount. Same {placeholders} as the heading. Simple HTML such as <strong> is allowed."
+msgstr "Hiển thị dưới số tiền. Dùng cùng các {placeholders} như tiêu đề. Cho phép HTML đơn giản như <strong>."
+
+msgid "Thank-you page message"
+msgstr "Thông báo trên trang cảm ơn"
+
+msgid "Extra text on the \"Order received\" page for crypto orders, e.g. \"Thanks! Your order {order} ships today.\" Empty = nothing extra."
+msgstr "Văn bản bổ sung trên trang \"Đã nhận đơn hàng\" cho đơn hàng tiền mã hóa, ví dụ \"Cảm ơn bạn! Đơn hàng {order} sẽ được giao hôm nay.\" Để trống = không có gì thêm."
+
+msgid "Corner roundness"
+msgstr "Độ bo góc"
+
+msgid "pixels"
+msgstr "pixel"
+
+msgid "0 = square corners, 32 = very round. Empty = 10 pixels."
+msgstr "0 = góc vuông, 32 = rất tròn. Để trống = 10 pixel."
+
+msgid "Text size"
+msgstr "Cỡ chữ"
+
+msgid "Smaller (90%)"
+msgstr "Nhỏ hơn (90%)"
+
+msgid "Same as my theme (100%)"
+msgstr "Giống giao diện của tôi (100%)"
+
+msgid "Larger (110%)"
+msgstr "Lớn hơn (110%)"
+
+msgid "Largest (125%)"
+msgstr "Lớn nhất (125%)"
+
+msgid "Default: same as your theme."
+msgstr "Mặc định: giống giao diện của bạn."
+
+msgid "Order status"
+msgstr "Trạng thái đơn hàng"
+
+msgid "What happens to the WooCommerce order at each step. An order that is already paid is never moved back."
+msgstr "Điều gì xảy ra với đơn hàng WooCommerce ở mỗi bước. Đơn hàng đã thanh toán sẽ không bao giờ bị chuyển ngược lại."
+
+msgid "When the payment is complete"
+msgstr "Khi thanh toán hoàn tất"
+
+msgid "Default: WooCommerce decides (Processing, or Completed for downloads and virtual products)."
+msgstr "Mặc định: WooCommerce quyết định (Đang xử lý, hoặc Hoàn thành đối với sản phẩm tải xuống và sản phẩm ảo)."
+
+msgid "When a payment is on its way"
+msgstr "Khi một khoản thanh toán đang được thực hiện"
+
+msgid "The customer has paid but the network is still confirming it. Default: On hold."
+msgstr "Khách hàng đã thanh toán nhưng mạng vẫn đang xác nhận. Mặc định: Tạm giữ."
+
+msgid "When the time to pay runs out"
+msgstr "Khi hết thời hạn thanh toán"
+
+msgid "Nobody paid in time. Default: Cancelled (stock goes back)."
+msgstr "Không ai thanh toán kịp thời. Mặc định: Đã hủy (hàng tồn kho được hoàn lại)."
+
+msgid "When the customer paid too little"
+msgstr "Khi khách hàng thanh toán thiếu"
+
+msgid "Default: On hold, so you can contact the customer."
+msgstr "Mặc định: Tạm giữ, để bạn liên hệ với khách hàng."
+
+msgid "When the payment is cancelled"
+msgstr "Khi thanh toán bị hủy"
+
+msgid "Default: Cancelled."
+msgstr "Mặc định: Đã hủy."
+
+msgid "When the payment fails"
+msgstr "Khi thanh toán thất bại"
+
+msgid "Rare: Receivify could not complete the payout. Default: Failed."
+msgstr "Hiếm gặp: Receivify không thể hoàn tất việc chuyển tiền. Mặc định: Thất bại."
+
+msgid "When to offer crypto"
+msgstr "Khi nào cung cấp tiền mã hóa"
+
+msgid "Hide crypto payments for some orders. Leave a box empty to always offer it."
+msgstr "Ẩn thanh toán bằng tiền mã hóa với một số đơn hàng. Để trống ô nào thì luôn cung cấp."
+
+msgid "Smallest order total"
+msgstr "Tổng đơn hàng tối thiểu"
+
+msgid "No minimum"
+msgstr "Không có mức tối thiểu"
+
+msgid "Hide crypto for orders below this amount, in your store currency, e.g. 5."
+msgstr "Ẩn tiền mã hóa với đơn hàng dưới số tiền này, theo đơn vị tiền tệ cửa hàng, ví dụ 5."
+
+msgid "Largest order total"
+msgstr "Tổng đơn hàng tối đa"
+
+msgid "No maximum"
+msgstr "Không có mức tối đa"
+
+msgid "Hide crypto for orders above this amount, e.g. 5000."
+msgstr "Ẩn tiền mã hóa với đơn hàng trên số tiền này, ví dụ 5000."
+
+msgid "Only for these countries"
+msgstr "Chỉ cho các quốc gia này"
+
+msgid "Uses the billing country. Empty = every country."
+msgstr "Dùng quốc gia thanh toán. Để trống = mọi quốc gia."
+
+msgid "Emails and notes"
+msgstr "Email và ghi chú"
+
+msgid "Keep you and your customer informed."
+msgstr "Giúp bạn và khách hàng luôn nắm thông tin."
+
+msgid "Payment details email"
+msgstr "Email chi tiết thanh toán"
+
+msgid "Email the customer how to pay (coin, amount, address and a payment link) as soon as the order is placed."
+msgstr "Gửi email cho khách hàng cách thanh toán (loại tiền, số tiền, địa chỉ và liên kết thanh toán) ngay khi đặt hàng."
+
+msgid "Default: off. Change its subject under WooCommerce → Settings → Emails → \"Receivify payment instructions\"."
+msgstr "Mặc định: tắt. Đổi tiêu đề tại WooCommerce → Cài đặt → Email → \"Hướng dẫn thanh toán Receivify\"."
+
+msgid "Order notes"
+msgstr "Ghi chú đơn hàng"
+
+msgid "Add a note to the order for every payment update."
+msgstr "Thêm ghi chú vào đơn hàng cho mỗi cập nhật thanh toán."
+
+msgid "Default: on. Off = a note only when the order status changes."
+msgstr "Mặc định: bật. Tắt = chỉ ghi chú khi trạng thái đơn hàng thay đổi."
+
+msgid "Accept a small underpayment"
+msgstr "Chấp nhận thanh toán thiếu một chút"
+
+msgid "Up to this percentage short still counts as paid (0 to 5, e.g. 0.5 covers a wallet that rounds down). Empty: your Receivify account setting."
+msgstr "Thiếu tối đa tỷ lệ phần trăm này vẫn được tính là đã thanh toán (0 đến 5, ví dụ 0.5 cho ví làm tròn xuống). Để trống: dùng cài đặt tài khoản Receivify của bạn."
+
+msgid "Time to pay"
+msgstr "Thời gian thanh toán"
+
+msgid "minutes"
+msgstr "phút"
+
+msgid "How long the customer has to send the payment (15 to 1440 minutes). Empty: your Receivify account setting."
+msgstr "Khách hàng có bao lâu để gửi thanh toán (15 đến 1440 phút). Để trống: dùng cài đặt tài khoản Receivify của bạn."
+
+msgid "Take items out of stock"
+msgstr "Trừ hàng khỏi kho"
+
+msgid "When the order is placed"
+msgstr "Khi đặt hàng"
+
+msgid "When the payment arrives"
+msgstr "Khi nhận được thanh toán"
+
+msgid "Items are reserved straight away. Default."
+msgstr "Hàng được giữ ngay lập tức. Mặc định."
+
+msgid "Items stay available until the customer has paid."
+msgstr "Hàng vẫn còn trong kho cho đến khi khách hàng thanh toán."
+
+msgid "Only for these currencies"
+msgstr "Chỉ cho các loại tiền tệ này"
+
+msgid "For shops with a currency switcher. Empty = every currency."
+msgstr "Dành cho cửa hàng có công cụ chuyển đổi tiền tệ. Để trống = mọi loại tiền tệ."
+
+msgid "Only for these shipping methods"
+msgstr "Chỉ cho các phương thức vận chuyển này"
+
+msgid "e.g. hide crypto for \"Cash on pickup\". Empty = any shipping method."
+msgstr "ví dụ ẩn tiền mã hóa với \"Trả tiền mặt khi nhận tại cửa hàng\". Để trống = mọi phương thức vận chuyển."
+
+msgid "Testing and problems"
+msgstr "Kiểm thử và sự cố"
+
+msgid "Switch these on only while you test or when Receivify support asks you to."
+msgstr "Chỉ bật các mục này khi bạn đang kiểm thử hoặc khi bộ phận hỗ trợ Receivify yêu cầu."
+
+msgid "Test coins"
+msgstr "Tiền mã hóa thử nghiệm"
+
+msgid "Offer free test-network coins (Sepolia, Base Sepolia, Polygon Amoy) to logged-in shop managers only."
+msgstr "Cung cấp tiền mã hóa mạng thử nghiệm miễn phí (Sepolia, Base Sepolia, Polygon Amoy) chỉ cho quản lý cửa hàng đã đăng nhập."
+
+msgid "Default: off. Customers never see them. Only works for Receivify test accounts; tick the coins under Coins → group \"Testnet\"."
+msgstr "Mặc định: tắt. Khách hàng không bao giờ thấy chúng. Chỉ hoạt động với tài khoản thử nghiệm Receivify; đánh dấu các loại tiền tại Tiền mã hóa → nhóm \"Testnet\"."
+
+msgid "Write every Receivify request and update to WooCommerce → Status → Logs (source \"receivify\")."
+msgstr "Ghi mọi yêu cầu và cập nhật của Receivify vào WooCommerce → Trạng thái → Nhật ký (nguồn \"receivify\")."
+
+msgid "Default: off. Keys and secrets are never written. Turn it off when you are done."
+msgstr "Mặc định: tắt. Khóa và khóa bí mật không bao giờ được ghi lại. Hãy tắt khi bạn dùng xong."
+
+msgid "Receivify tells this store about payments through a webhook. This shows the last one that arrived."
+msgstr "Receivify thông báo cho cửa hàng này về các khoản thanh toán qua webhook. Mục này hiển thị webhook gần nhất đã nhận được."
+
+msgid "Last update received"
+msgstr "Cập nhật nhận gần nhất"
+
+msgid "Back up or copy settings"
+msgstr "Sao lưu hoặc sao chép cài đặt"
+
+msgid "Save these settings to a file, or copy them to another shop. The API key and secrets are never included."
+msgstr "Lưu các cài đặt này vào một tệp, hoặc sao chép sang cửa hàng khác. Khóa API và khóa bí mật không bao giờ được đưa vào."
+
+msgid "Export and import"
+msgstr "Xuất và nhập"
+
+msgid "For developers"
+msgstr "Dành cho nhà phát triển"
+
+msgid "The payment page sends browser events (receivify:detected, receivify:confirming, receivify:paid, receivify:underpaid, receivify:expired, receivify:cancelled, receivify:wallet_sent, receivify:status) on document. Listen to them from your own theme or analytics code, e.g. document.addEventListener('receivify:paid', e => { /* e.detail */ }). See the plugin README."
+msgstr "Trang thanh toán gửi các sự kiện trình duyệt (receivify:detected, receivify:confirming, receivify:paid, receivify:underpaid, receivify:expired, receivify:cancelled, receivify:wallet_sent, receivify:status) trên document. Hãy lắng nghe chúng từ giao diện hoặc mã phân tích của bạn, ví dụ document.addEventListener('receivify:paid', e => { /* e.detail */ }). Xem README của plugin."
+
+msgid "When you delete the plugin"
+msgstr "Khi bạn xóa plugin"
+
+msgid "Also delete these Receivify settings."
+msgstr "Xóa luôn các cài đặt Receivify này."
+
+msgid "Default: off. Orders and their payment details are always kept."
+msgstr "Mặc định: tắt. Đơn hàng và chi tiết thanh toán của chúng luôn được giữ lại."
+
+msgid "Your subscription has renewed. Crypto payments cannot be taken from your wallet automatically, so please pay this renewal yourself using the link below. Your subscription continues as soon as the payment is confirmed."
+msgstr "Gói đăng ký của bạn đã được gia hạn. Không thể tự động trừ tiền mã hóa từ ví của bạn, vì vậy hãy tự thanh toán khoản gia hạn này qua liên kết bên dưới. Gói đăng ký của bạn sẽ tiếp tục ngay khi thanh toán được xác nhận."
+
+msgid "Pay now:"
+msgstr "Thanh toán ngay:"
+
+msgid "Pay this renewal"
+msgstr "Thanh toán khoản gia hạn này"
+
+msgid "Receivify (Crypto)"
+msgstr "Receivify (Tiền mã hóa)"
+
+msgid "Accept Bitcoin, USDT, USDC and other crypto via Receivify. Non-custodial."
+msgstr "Chấp nhận Bitcoin, USDT, USDC và các loại tiền mã hóa khác qua Receivify. Phi lưu ký."
+
+#. translators: %s: error message
+msgid "Receivify: could not create the renewal invoice (%s). The customer can still pay from the link in the email."
+msgstr "Receivify: không thể tạo hóa đơn gia hạn (%s). Khách hàng vẫn có thể thanh toán từ liên kết trong email."
+
+msgid "Receivify: renewal due. Crypto cannot be charged automatically, so the customer was emailed a link to pay this renewal. The order is marked paid when the payment confirms."
+msgstr "Receivify: đến hạn gia hạn. Không thể tự động trừ tiền mã hóa, nên khách hàng đã được gửi email kèm liên kết để thanh toán khoản gia hạn này. Đơn hàng được đánh dấu đã thanh toán khi thanh toán được xác nhận."
+
+msgid "Receivify: renewal due. Crypto cannot be charged automatically, and no renewal email could be sent (check WooCommerce → Settings → Emails). Send the customer the order's payment link."
+msgstr "Receivify: đến hạn gia hạn. Không thể tự động trừ tiền mã hóa, và không gửi được email gia hạn (hãy kiểm tra WooCommerce → Cài đặt → Email). Hãy gửi cho khách hàng liên kết thanh toán của đơn hàng."
+
+msgid "This coin isn't available right now, please choose another."
+msgstr "Loại tiền này hiện không khả dụng, vui lòng chọn loại khác."
+
+#. translators: %s: error message
+msgid "Payment error: %s"
+msgstr "Lỗi thanh toán: %s"
+
+msgid "Pay with"
+msgstr "Thanh toán bằng"
+
+msgid "Please choose one of the listed coins to pay with."
+msgstr "Vui lòng chọn một trong các loại tiền trong danh sách để thanh toán."
+
+msgid "Search coins or networks…"
+msgstr "Tìm tiền mã hóa hoặc mạng…"
+
+msgid "Search coins"
+msgstr "Tìm tiền mã hóa"
+
+msgid "Select all"
+msgstr "Chọn tất cả"
+
+msgid "None"
+msgstr "Không chọn"
+
+msgid "needs payout address"
+msgstr "cần địa chỉ nhận tiền"
+
+#. translators: %s: design name
+msgid "Preview %s"
+msgstr "Xem trước %s"
+
+msgid "Test connection"
+msgstr "Kiểm tra kết nối"
+
+msgid "Send test webhook"
+msgstr "Gửi webhook thử nghiệm"
+
+msgid "Click Save changes first: both buttons use the saved settings. \"Test connection\" checks your API key, secret and coins. \"Send test webhook\" asks Receivify to send a test payment update to this store."
+msgstr "Hãy nhấp Lưu thay đổi trước: cả hai nút đều dùng các cài đặt đã lưu. \"Kiểm tra kết nối\" kiểm tra khóa API, khóa bí mật và các loại tiền của bạn. \"Gửi webhook thử nghiệm\" yêu cầu Receivify gửi một cập nhật thanh toán thử nghiệm đến cửa hàng này."
+
+msgid "Export settings (JSON)"
+msgstr "Xuất cài đặt (JSON)"
+
+msgid "API key and webhook secrets are never exported."
+msgstr "Khóa API và khóa bí mật webhook không bao giờ được xuất."
+
+msgid "Settings JSON to import"
+msgstr "JSON cài đặt cần nhập"
+
+msgid "Paste an exported settings JSON here…"
+msgstr "Dán JSON cài đặt đã xuất vào đây…"
+
+msgid "Import settings"
+msgstr "Nhập cài đặt"
+
+msgid "This store is connected. Connect again to replace the saved API key (the old Connect key for this store stops working)."
+msgstr "Cửa hàng này đã được kết nối. Hãy kết nối lại để thay thế khóa API đã lưu (khóa Kết nối cũ của cửa hàng này sẽ ngừng hoạt động)."
+
+msgid "Your Receivify email"
+msgstr "Email Receivify của bạn"
+
+msgid "Connect again"
+msgstr "Kết nối lại"
+
+msgid "Connect"
+msgstr "Kết nối"
+
+msgid "6-digit code from the email"
+msgstr "Mã 6 chữ số từ email"
+
+msgid "6-digit code"
+msgstr "Mã 6 chữ số"
+
+msgid "Two-factor code"
+msgstr "Mã xác thực hai lớp"
+
+msgid "Finish connecting"
+msgstr "Hoàn tất kết nối"
+
+msgid "We email you a one-time code. No account yet? Create one at receivify.io first. The key and secret are sent to this server once over HTTPS and stored in these settings; you can still paste them by hand below."
+msgstr "Chúng tôi gửi email cho bạn một mã dùng một lần. Chưa có tài khoản? Hãy tạo trước tại receivify.io. Khóa và khóa bí mật được gửi đến máy chủ này một lần qua HTTPS và lưu trong các cài đặt này; bạn vẫn có thể dán chúng thủ công bên dưới."
+
+msgid "Signature valid, processed"
+msgstr "Chữ ký hợp lệ, đã xử lý"
+
+msgid "Rejected: bad or missing signature (check the webhook secret and the server clock)"
+msgstr "Bị từ chối: chữ ký sai hoặc thiếu (hãy kiểm tra khóa bí mật webhook và đồng hồ máy chủ)"
+
+msgid "Rejected: signed, but not a Receivify event"
+msgstr "Bị từ chối: đã ký, nhưng không phải sự kiện của Receivify"
+
+msgid "No webhook has reached this store yet."
+msgstr "Chưa có webhook nào đến cửa hàng này."
+
+#. translators: %s: date and time
+msgid "Last received: %s"
+msgstr "Nhận gần nhất: %s"
+
+#. translators: %s: result description
+msgid "Result: %s"
+msgstr "Kết quả: %s"
+
+#. translators: %s: date and time
+msgid "Last valid signature: %s"
+msgstr "Chữ ký hợp lệ gần nhất: %s"
+
+msgid "Network"
+msgstr "Mạng"
+
+msgid "Address"
+msgstr "Địa chỉ"
+
+msgid "Set"
+msgstr "Đã đặt"
+
+#. translators: %s: date and time
+msgid "Change pending until %s"
+msgstr "Thay đổi đang chờ đến %s"
+
+msgid "Change pending"
+msgstr "Thay đổi đang chờ"
+
+msgid "Missing"
+msgstr "Thiếu"
+
+msgid "Receivify did not report payout addresses for this account."
+msgstr "Receivify không báo cáo địa chỉ nhận tiền nào cho tài khoản này."
+
+#. translators: %s: error message
+msgid "Could not read the payout addresses: %s"
+msgstr "Không thể đọc địa chỉ nhận tiền: %s"
+
+msgid "No coin is offered at checkout until they can be read again."
+msgstr "Sẽ không có loại tiền nào được cung cấp khi thanh toán cho đến khi đọc lại được."
+
+msgid "Change in your Receivify dashboard"
+msgstr "Thay đổi trong bảng điều khiển Receivify"
+
+#. translators: %s: date and time
+msgid "Checked %s"
+msgstr "Đã kiểm tra %s"
+
+msgid "Read-only on purpose. Payout addresses can only be changed in your Receivify dashboard: the API key is stored on this store's server, and anything that can read it must never be able to redirect your funds. Coins without an active payout address are hidden at checkout; if none of your accepted coins has one, Receivify is hidden entirely."
+msgstr "Chỉ đọc có chủ đích. Địa chỉ nhận tiền chỉ có thể thay đổi trong bảng điều khiển Receivify: khóa API được lưu trên máy chủ của cửa hàng này, và bất cứ thứ gì đọc được khóa đó đều không bao giờ được phép chuyển hướng tiền của bạn. Các loại tiền không có địa chỉ nhận tiền đang hoạt động sẽ bị ẩn khi thanh toán; nếu không loại tiền nào bạn chấp nhận có địa chỉ, Receivify sẽ bị ẩn hoàn toàn."
+
+msgid "Needs fixing"
+msgstr "Cần khắc phục"
+
+msgid "Receivify settings"
+msgstr "Cài đặt Receivify"
+
+msgid "Right now:"
+msgstr "Hiện tại:"
+
+msgid "More options"
+msgstr "Tùy chọn khác"
+
+msgid "Not connected"
+msgstr "Chưa kết nối"
+
+msgid "Needs webhook secret"
+msgstr "Cần khóa bí mật webhook"
+
+msgid "No payout-ready coins"
+msgstr "Không có tiền mã hóa sẵn sàng nhận tiền"
+
+msgid "Updates failing"
+msgstr "Cập nhật bị lỗi"
+
+msgid "on"
+msgstr "bật"
+
+msgid "off"
+msgstr "tắt"
+
+msgid "Not connected yet. Paste your API key and webhook secret below, then click Save changes."
+msgstr "Chưa kết nối. Hãy dán khóa API và khóa bí mật webhook bên dưới, rồi nhấp Lưu thay đổi."
+
+#. translators: %s: Receivify host, e.g. receivify.io
+msgid "Connected to %s. Customers can pay with crypto."
+msgstr "Đã kết nối với %s. Khách hàng có thể thanh toán bằng tiền mã hóa."
+
+#. translators: %s: Receivify host, e.g. receivify.io
+msgid "Connected to %s, but crypto is switched off, so customers do not see it yet."
+msgstr "Đã kết nối với %s, nhưng tiền mã hóa đang tắt nên khách hàng chưa thấy."
+
+#. translators: %s: coin name
+msgid "Every order is paid in %s."
+msgstr "Mọi đơn hàng được thanh toán bằng %s."
+
+#. translators: %d: number of coins
+msgid "Customers choose from %d coin."
+msgid_plural "Customers choose from %d coins."
+msgstr[0] "Khách hàng chọn trong %d loại tiền."
+
+#. translators: %d: number of coins
+msgid "%d of them has a payout address and is shown."
+msgid_plural "%d of them have a payout address and are shown."
+msgstr[0] "%d trong số đó có địa chỉ nhận tiền và được hiển thị."
+
+msgid "your own page"
+msgstr "trang riêng của bạn"
+
+msgid "your thank-you page"
+msgstr "trang cảm ơn của bạn"
+
+#. translators: 1: design name, 2: "your thank-you page" or "your own page"
+msgid "Customers pay on your store (design \"%1$s\"), then go to %2$s."
+msgstr "Khách hàng thanh toán trên cửa hàng của bạn (thiết kế \"%1$s\"), rồi chuyển đến %2$s."
+
+#. translators: %s: "your thank-you page" or "your own page"
+msgid "Customers pay on Receivify's page, then click \"Back to store\" to return to %s."
+msgstr "Khách hàng thanh toán trên trang của Receivify, rồi nhấp \"Quay lại cửa hàng\" để trở về %s."
+
+#. translators: 1: "your thank-you page" or "your own page", 2: seconds
+msgid "Customers pay on Receivify's page and come back to %1$s %2$d second after paying."
+msgid_plural "Customers pay on Receivify's page and come back to %1$s %2$d seconds after paying."
+msgstr[0] "Khách hàng thanh toán trên trang của Receivify và quay lại %1$s sau khi thanh toán %2$d giây."
+
+msgid "your theme's colours"
+msgstr "màu sắc của giao diện"
+
+msgid "dark colours"
+msgstr "màu tối"
+
+msgid "light or dark colours to match the device"
+msgstr "màu sáng hoặc tối phù hợp với thiết bị"
+
+msgid "cards"
+msgstr "thẻ"
+
+msgid "a list"
+msgstr "danh sách"
+
+msgid "a dropdown"
+msgstr "menu thả xuống"
+
+#. translators: 1: payment method name, 2: colour description, 3: layout description
+msgid "Shown as \"%1$s\" at checkout, in %2$s, with coins as %3$s."
+msgstr "Hiển thị là \"%1$s\" khi thanh toán, với %2$s, các loại tiền dạng %3$s."
+
+msgid "Processing (or Completed for downloads)"
+msgstr "Đang xử lý (hoặc Hoàn thành đối với sản phẩm tải xuống)"
+
+msgid "when the payment arrives"
+msgstr "khi nhận được thanh toán"
+
+msgid "when the order is placed"
+msgstr "khi đặt hàng"
+
+#. translators: 1: order status, 2: "when the order is placed" or "when the payment arrives"
+msgid "Paid orders become %1$s. Items leave stock %2$s."
+msgstr "Đơn hàng đã thanh toán chuyển thành %1$s. Hàng rời kho %2$s."
+
+msgid "Crypto is only offered for some orders (see \"When to offer crypto\")."
+msgstr "Tiền mã hóa chỉ được cung cấp cho một số đơn hàng (xem \"Khi nào cung cấp tiền mã hóa\")."
+
+msgid "Crypto is offered for every order."
+msgstr "Tiền mã hóa được cung cấp cho mọi đơn hàng."
+
+#. translators: 1: on/off, 2: on/off
+msgid "Debug log is %1$s. Test coins are %2$s."
+msgstr "Nhật ký gỡ lỗi: %1$s. Tiền mã hóa thử nghiệm: %2$s."
+
+msgid "Crypto is switched on, but there is no API key, so customers cannot pay. To fix it: paste your API key on the Connection tab and click Save changes."
+msgstr "Tiền mã hóa đang bật nhưng chưa có khóa API, nên khách hàng không thể thanh toán. Cách khắc phục: dán khóa API vào tab Kết nối và nhấp Lưu thay đổi."
+
+msgid "The API key does not look right: it should start with rcv_live_. To fix it: copy it again from your Receivify dashboard (Settings → API keys) and paste it on the Connection tab."
+msgstr "Khóa API có vẻ chưa đúng: phải bắt đầu bằng rcv_live_. Cách khắc phục: sao chép lại từ bảng điều khiển Receivify (Cài đặt → Khóa API) và dán vào tab Kết nối."
+
+msgid "The webhook secret does not look right: it should start with whsec_. To fix it: copy it again from your Receivify dashboard (Webhooks) and paste it on the Connection tab."
+msgstr "Khóa bí mật webhook có vẻ chưa đúng: phải bắt đầu bằng whsec_. Cách khắc phục: sao chép lại từ bảng điều khiển Receivify (Webhook) và dán vào tab Kết nối."
+
+msgid "There is no webhook secret, so paid orders will not update by themselves. To fix it: paste the webhook secret from your Receivify dashboard (Webhooks) on the Connection tab."
+msgstr "Chưa có khóa bí mật webhook, nên đơn hàng đã thanh toán sẽ không tự cập nhật. Cách khắc phục: dán khóa bí mật webhook từ bảng điều khiển Receivify (Webhook) vào tab Kết nối."
+
+msgid "You chose \"My own image\" as the icon but gave no image address. To fix it: paste an https image address on the Appearance tab, or choose \"No icon\"."
+msgstr "Bạn đã chọn \"Hình ảnh của riêng tôi\" làm biểu tượng nhưng chưa nhập địa chỉ hình ảnh. Cách khắc phục: dán địa chỉ hình ảnh https vào tab Giao diện, hoặc chọn \"Không có biểu tượng\"."
+
+msgid "You chose \"A page you choose\" after payment but gave no address, so customers go to your thank-you page. To fix it: paste the page's https address on the Checkout tab."
+msgstr "Bạn đã chọn \"Một trang do bạn chọn\" cho bước sau thanh toán nhưng chưa nhập địa chỉ, nên khách hàng sẽ được chuyển đến trang cảm ơn của bạn. Cách khắc phục: dán địa chỉ https của trang vào tab Thanh toán."
+
+msgid "\"Largest order total\" is smaller than \"Smallest order total\", so crypto is never offered. To fix it: make the largest total bigger, or empty it, on the Order handling tab."
+msgstr "\"Tổng đơn hàng tối đa\" nhỏ hơn \"Tổng đơn hàng tối thiểu\", nên tiền mã hóa không bao giờ được cung cấp. Cách khắc phục: tăng tổng tối đa, hoặc để trống, trong tab Xử lý đơn hàng."
+
+msgid "Crypto is switched on, but none of your accepted coins has a payout address, so it is hidden at checkout. To fix it: add a payout address for at least one coin in your Receivify dashboard, then click Refresh under Connection → \"Where your money goes\"."
+msgstr "Tiền mã hóa đang bật nhưng không loại tiền nào bạn chấp nhận có địa chỉ nhận tiền, nên bị ẩn khi thanh toán. Cách khắc phục: thêm địa chỉ nhận tiền cho ít nhất một loại tiền trong bảng điều khiển Receivify, rồi nhấp Làm mới tại Kết nối → \"Nơi tiền của bạn được chuyển đến\"."
+
+msgid "Awaiting crypto payment via Receivify."
+msgstr "Đang chờ thanh toán bằng tiền mã hóa qua Receivify."
+
+msgid "No invoice returned."
+msgstr "Không có hóa đơn nào được trả về."
+
+#. translators: 1: attempt number, 2: coin
+msgid "Receivify: new payment attempt %1$d (%2$s)."
+msgstr "Receivify: lần thanh toán mới %1$d (%2$s)."
+
+msgid "That coin is not available."
+msgstr "Loại tiền này không khả dụng."
+
+msgid "Invalid order."
+msgstr "Đơn hàng không hợp lệ."
+
+msgid "This link has expired. Go back and try again."
+msgstr "Liên kết này đã hết hạn. Hãy quay lại và thử lại."
+
+msgid "Please choose one of the listed coins."
+msgstr "Vui lòng chọn một trong các loại tiền trong danh sách."
+
+msgid "Receivify: the customer started a new payment after the time to pay ran out."
+msgstr "Receivify: khách hàng đã bắt đầu một lần thanh toán mới sau khi hết thời hạn thanh toán."
+
+#. translators: %s: coin, e.g. "Tether USDT — Tron (TRC-20)" translators: %s: coin
+msgid "Pay with %s"
+msgstr "Thanh toán bằng %s"
+
+msgid "Payment confirmed ✓"
+msgstr "Đã xác nhận thanh toán ✓"
+
+msgid "View your order"
+msgstr "Xem đơn hàng của bạn"
+
+msgid "Choose how you want to pay"
+msgstr "Chọn cách bạn muốn thanh toán"
+
+msgid "Waiting for your payment…"
+msgstr "Đang chờ thanh toán của bạn…"
+
+msgid "Part of the amount has arrived. Send the rest to the same address."
+msgstr "Một phần số tiền đã đến. Hãy gửi phần còn lại đến cùng địa chỉ."
+
+msgid "This payment was cancelled."
+msgstr "Thanh toán này đã bị hủy."
+
+#. translators: %d: number of confirmations
+msgid "%d confirmation(s)"
+msgstr "%d lần xác nhận"
+
+#. translators: %s: a clock time, e.g. 14:32
+msgid "Expires at %s"
+msgstr "Hết hạn lúc %s"
+
+msgid "Payment sent, confirming…"
+msgstr "Đã gửi thanh toán, đang xác nhận…"
+
+msgid "Transaction"
+msgstr "Giao dịch"
+
+msgid "View on explorer"
+msgstr "Xem trên trình khám phá"
+
+msgid "Waiting for the network to finalise"
+msgstr "Đang chờ mạng chốt giao dịch"
+
+#. translators: %s: event name
+msgid "Receivify: payment confirmed on-chain (%s)."
+msgstr "Receivify: thanh toán đã được xác nhận trên chuỗi (%s)."
+
+msgid "Receivify: status set by the plugin's status mapping."
+msgstr "Receivify: trạng thái được đặt theo ánh xạ trạng thái của plugin."
+
+msgid "Receivify: payment detected, awaiting confirmations. Do not ship yet."
+msgstr "Receivify: đã phát hiện thanh toán, đang chờ xác nhận. Chưa giao hàng."
+
+#. translators: 1: amount received, 2: amount expected (base units)
+msgid "Receivify: underpaid — received %1$s of %2$s base units. Needs a human."
+msgstr "Receivify: thanh toán thiếu — nhận được %1$s trên %2$s đơn vị cơ sở. Cần người xử lý."
+
+#. translators: 1: invoice id, 2: what happened (expired, cancelled, failed)
+msgid "Receivify: an earlier payment attempt (%1$s) %2$s — ignored, a newer attempt is active."
+msgstr "Receivify: một lần thanh toán trước đó (%1$s) %2$s — bị bỏ qua vì đang có lần thanh toán mới hơn."
+
+msgid "Receivify: invoice expired unpaid."
+msgstr "Receivify: hóa đơn đã hết hạn mà chưa được thanh toán."
+
+msgid "Receivify: invoice cancelled unpaid."
+msgstr "Receivify: hóa đơn đã bị hủy mà chưa được thanh toán."
+
+msgid "Receivify: settlement failed — needs review."
+msgstr "Receivify: quyết toán thất bại — cần xem xét."
+
+msgid "Pay with Bitcoin or another cryptocurrency."
+msgstr "Thanh toán bằng Bitcoin hoặc tiền mã hóa khác."
+
+msgid "Please choose a coin to pay with."
+msgstr "Vui lòng chọn loại tiền để thanh toán."
+
+msgid "Receivify payment instructions"
+msgstr "Hướng dẫn thanh toán Receivify"
+
+msgid "Sent to the customer when a Receivify crypto invoice is created, if \"Payment instructions email\" is on in the Receivify gateway settings."
+msgstr "Gửi cho khách hàng khi hóa đơn tiền mã hóa Receivify được tạo, nếu \"Email chi tiết thanh toán\" được bật trong cài đặt cổng thanh toán Receivify."
+
+msgid "How to pay for order {order_number}"
+msgstr "Cách thanh toán cho đơn hàng {order_number}"
+
+msgid "Your crypto payment details"
+msgstr "Chi tiết thanh toán bằng tiền mã hóa của bạn"
+
+#. translators: 1: required PHP version, 2: current PHP version
+msgid "PHP %1$s or newer (this server runs %2$s)."
+msgstr "PHP %1$s trở lên (máy chủ này đang chạy %2$s)."
+
+#. translators: 1: required WordPress version, 2: current version
+msgid "WordPress %1$s or newer (this site runs %2$s)."
+msgstr "WordPress %1$s trở lên (trang web này đang chạy %2$s)."
+
+msgid "WooCommerce, installed and active."
+msgstr "WooCommerce, đã cài đặt và đang hoạt động."
+
+#. translators: 1: required WooCommerce version, 2: current version
+msgid "WooCommerce %1$s or newer (this site runs %2$s)."
+msgstr "WooCommerce %1$s trở lên (trang web này đang chạy %2$s)."
+
+msgid "Receivify Payments is inactive. It needs:"
+msgstr "Receivify Payments đang không hoạt động. Plugin cần:"
+
+#. translators: %s: order number
+msgid "Thanks for your order %s. To complete it, send the exact amount below."
+msgstr "Cảm ơn bạn đã đặt hàng %s. Để hoàn tất, hãy gửi chính xác số tiền bên dưới."
+
+msgid "Coin"
+msgstr "Loại tiền"
+
+msgid "Amount"
+msgstr "Số tiền"
+
+msgid "Pay before"
+msgstr "Thanh toán trước"
+
+msgid "Send on the network shown only, and send exactly this amount: network fees are on top. After the time above this address is no longer watched."
+msgstr "Chỉ gửi trên mạng được hiển thị và gửi chính xác số tiền này: phí mạng được tính thêm. Sau thời gian nêu trên, địa chỉ này sẽ không còn được theo dõi."
+
+msgid "Payment page:"
+msgstr "Trang thanh toán:"
+
+msgid "Open the payment page (QR code and live status)"
+msgstr "Mở trang thanh toán (mã QR và trạng thái trực tiếp)"
+
+#. translators: 1: coin symbol, 2: network name
+msgid "Send %1$s on the %2$s network only. Coins sent on another network are lost."
+msgstr "Chỉ gửi %1$s trên mạng %2$s. Tiền gửi trên mạng khác sẽ bị mất."
+
+msgid "Payment QR code"
+msgstr "Mã QR thanh toán"
+
+msgid "QR code unavailable. Copy the payment address instead."
+msgstr "Không có mã QR. Hãy sao chép địa chỉ thanh toán."
+
+msgid "Pay with wallet"
+msgstr "Thanh toán bằng ví"
+
+msgid "Open in wallet"
+msgstr "Mở trong ví"
+
+msgid "View the address on a block explorer"
+msgstr "Xem địa chỉ trên trình khám phá khối"
+
+msgid "Pay with a different coin"
+msgstr "Thanh toán bằng loại tiền khác"
+
+msgid "This payment window has closed"
+msgstr "Thời hạn thanh toán này đã kết thúc"
+
+msgid "Do not send funds to the address shown before — it is no longer watched. Start a new payment for this order instead."
+msgstr "Đừng gửi tiền đến địa chỉ đã hiển thị trước đó — địa chỉ này không còn được theo dõi. Hãy bắt đầu một lần thanh toán mới cho đơn hàng này."
+
+msgid "Start a new payment"
+msgstr "Bắt đầu thanh toán mới"
+
+msgid "Choose a coin…"
+msgstr "Chọn loại tiền…"
+
+msgid "Choose another coin. Don't send to the previous address."
+msgstr "Hãy chọn loại tiền khác. Đừng gửi đến địa chỉ trước đó."
+
+msgid "The previous payment window closed. Do not send funds to its address — start a new payment below."
+msgstr "Thời hạn thanh toán trước đã kết thúc. Đừng gửi tiền đến địa chỉ của nó — hãy bắt đầu thanh toán mới bên dưới."
+
+msgid "Crypto payments are temporarily unavailable. Please try again shortly or contact us."
+msgstr "Thanh toán bằng tiền mã hóa tạm thời không khả dụng. Vui lòng thử lại sau ít phút hoặc liên hệ với chúng tôi."
+
+msgid "Continue to payment"
+msgstr "Tiếp tục thanh toán"
+
+msgid "Your crypto payment for this order is still open."
+msgstr "Thanh toán bằng tiền mã hóa cho đơn hàng này vẫn đang mở."
+
+msgid "amount"
+msgstr "số tiền"
+
+msgid "address"
+msgstr "địa chỉ"
+
+msgid "View on a block explorer"
+msgstr "Xem trên trình khám phá khối"
+
+msgid "Payment received"
+msgstr "Đã nhận thanh toán"
+
+msgid "Taking you to your order…"
+msgstr "Đang chuyển bạn đến đơn hàng…"
+
+msgid "send on this network only"
+msgstr "chỉ gửi trên mạng này"
+
+msgid "Show QR code"
+msgstr "Hiển thị mã QR"
+
+msgid "Explorer"
+msgstr "Trình khám phá"
+
+msgid "Different coin"
+msgstr "Loại tiền khác"
+
+msgid "Payment received."
+msgstr "Đã nhận thanh toán."
+
+msgid "Do not send funds to the address shown before — it is no longer watched."
+msgstr "Đừng gửi tiền đến địa chỉ đã hiển thị trước đó — địa chỉ này không còn được theo dõi."
+
+#. translators: %s: order number
+msgid "Order #%s"
+msgstr "Đơn hàng #%s"
+
+msgid "Order summary"
+msgstr "Tóm tắt đơn hàng"
+
+msgid "Shipping"
+msgstr "Vận chuyển"
+
+msgid "Tax"
+msgstr "Thuế"
+
+msgid "Total"
+msgstr "Tổng cộng"
+
+msgid "Amount due"
+msgstr "Số tiền cần thanh toán"
+
+msgid "To address"
+msgstr "Đến địa chỉ"
+
+msgid "Expires"
+msgstr "Hết hạn"
+
+msgid "Payment received. Taking you to your order…"
+msgstr "Đã nhận thanh toán. Đang chuyển bạn đến đơn hàng…"
+
+msgid "Void"
+msgstr "Vô hiệu"
+
+msgid "You pay"
+msgstr "Bạn thanh toán"
+
+msgid "Block explorer"
+msgstr "Trình khám phá khối"
+
+msgid "Send the payment"
+msgstr "Gửi thanh toán"
+
+msgid "Confirming on the network"
+msgstr "Đang xác nhận trên mạng"
+
+msgid "Once your payment is seen, it is confirmed automatically."
+msgstr "Khi thấy thanh toán của bạn, hệ thống sẽ tự động xác nhận."

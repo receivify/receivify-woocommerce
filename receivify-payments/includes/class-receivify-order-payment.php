@@ -121,8 +121,7 @@ final class Receivify_Order_Payment {
 
     private static function api_url() {
         $settings = get_option('woocommerce_receivify_settings', array());
-        $url = is_array($settings) && !empty($settings['api_url']) ? (string) $settings['api_url'] : 'https://receivify.io';
-        return rtrim($url, '/');
+        return Receivify_Api::safe_base_url(is_array($settings) && !empty($settings['api_url']) ? (string) $settings['api_url'] : '');
     }
 
     /** Every payment has the confirmations it needs (or the chain settles by finality). */
@@ -260,6 +259,10 @@ final class Receivify_Order_Payment {
             $payments[] = $p;
         }
 
+        // 1.7.0: the forward to the merchant's wallet (`sweep.sent` carries payout.txid). Kept once known.
+        $forward = isset($invoice['payout']['txid']) && is_string($invoice['payout']['txid']) ? trim($invoice['payout']['txid']) : '';
+        if (!preg_match('/^(0x)?[0-9A-Za-z]{16,128}$/', $forward)) $forward = (string) $old('forward_txid');
+
         $paid_at = (string) $old('paid_at');
         if ($paid_at === '' && $str('paid_at') !== '' && strtotime($str('paid_at')) !== false) $paid_at = $str('paid_at');
 
@@ -285,6 +288,7 @@ final class Receivify_Order_Payment {
             'payments' => $payments,
             'confirmations_required' => $required,
             'paid_at' => $paid_at,
+            'forward_txid' => $forward,
             'balance' => 'none',
             'difference' => '',
             'fiat_difference' => '',
@@ -382,6 +386,12 @@ final class Receivify_Order_Payment {
         }
         $html .= '<tr><th scope="row">' . esc_html__('Transactions', 'receivify-payments') . '</th><td>' . self::tx_list_html($d) . '</td></tr>';
         $html .= '</tbody></table>';
+        $forward = self::forward_html($d);
+        if ($forward !== '') $html .= '<tr><th scope="row">' . esc_html__('Forwarded to the store', 'receivify-payments') . '</th><td>' . $forward . '</td></tr>';
+        // 1.7.0: why the deposit address is not the store's own wallet, before anyone has to ask.
+        $html .= '<p class="receivify-payment-howto"><small>' . esc_html($customer
+            ? __('Each order gets its own deposit address, so every payment can be matched to its order. Receivify then forwards the payment to the store\'s wallet automatically; the forward transaction is shown here once it is sent.', 'receivify-payments')
+            : __('Each order gets its own deposit address, so every payment is matched to its order. Receivify forwards it to your wallet automatically; the forward transaction appears here once it is sent.', 'receivify-payments')) . '</small></p>';
         $balance = self::balance_text($d, $money);
         if ($balance !== '') {
             $html .= '<p class="receivify-payment-balance receivify-payment-' . esc_attr($d['balance']) . '"><strong>' . esc_html($balance) . '</strong></p>';
@@ -411,6 +421,27 @@ final class Receivify_Order_Payment {
             $html .= '</li>';
         }
         return $html . '</ul>';
+    }
+
+    /**
+     * The forward transaction (deposit address -> the store's wallet), linked
+     * on the same explorer as the payment: the payment's own explorer link with
+     * its txid swapped for the forward's. '' when not forwarded yet.
+     */
+    private static function forward_html(array $d) {
+        $txid = isset($d['forward_txid']) ? (string) $d['forward_txid'] : '';
+        if ($txid === '') return '';
+        $url = '';
+        foreach ($d['payments'] as $p) {
+            if ($p['explorer_url'] !== '' && strpos($p['explorer_url'], $p['txid']) !== false) {
+                $url = self::safe_url(str_replace($p['txid'], $txid, $p['explorer_url']));
+                break;
+            }
+        }
+        $short = self::short_txid($txid);
+        return $url !== ''
+            ? '<a href="' . esc_url($url, array('http', 'https')) . '" target="_blank" rel="noopener noreferrer" title="' . esc_attr(__('View on the block explorer', 'receivify-payments') . ': ' . $txid) . '"><code>' . esc_html($short) . '</code></a>'
+            : '<code title="' . esc_attr($txid) . '">' . esc_html($short) . '</code>';
     }
 
     public static function status_label($status) {

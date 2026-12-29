@@ -2,6 +2,22 @@
 
 All notable changes to Receivify for WooCommerce. Versions follow [semver](https://semver.org).
 
+## 1.7.2 (2026-12-29)
+
+- **Security hardening:** an order is completed only when the invoice in the webhook is itself paid. A forwarded part payment never completes an order.
+
+## 1.7.1 (2026-12-26)
+
+- **Security: a paid invoice completes an order only when its price and currency cover the order's current total.** If the total went up after the invoice was made, the order goes on hold with a note instead.
+- Fix: an open invoice is no longer reused after the order total changed; the old payment link is closed and a new invoice is made.
+
+## 1.7.0
+
+- WooCommerce Subscriptions: each renewal gets its own invoice and the customer is emailed the pay link.
+- One-click Connect: the API key and webhook secret are created and saved for you. Manual entry still works.
+- Order screens link the forward transaction to your wallet.
+- 16 bundled translations; optional "Accept a small underpayment" and "Time to pay" settings.
+
 ## 1.6.4 (2026-12-03)
 
 - Fee Guard (opt-in in your Receivify dashboard): a coin whose network fee is unusually high is left out of the checkout coin picker for a while and returns by itself. Read from the existing assets answer (`fee_guard.hidden`), no extra request. Never empties the picker, never touches a fixed coin or a sandbox coin, never refuses a payment.

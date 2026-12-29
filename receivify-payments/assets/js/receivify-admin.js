@@ -268,6 +268,45 @@
         .always(function () { $btn.prop('disabled', false); });
     });
 
+    // Connect (1.7.0): email -> code (-> two-factor code) -> key + secret saved server-side, then reload.
+    $('[data-receivify-connect]').each(function () {
+      var $box = $(this);
+      var $result = $box.find('[data-receivify-tool-result]');
+      function post(action, data, $btn) {
+        $btn.prop('disabled', true);
+        show($result, [{ level: 'info', text: i18n.connecting || 'Connecting…' }]);
+        return $.post(cfg.ajaxUrl, $.extend({ action: action, nonce: cfg.nonce }, data))
+          .fail(function (res) { show($result, failMsg(res)); })
+          .always(function () { $btn.prop('disabled', false); });
+      }
+      $box.on('click', '[data-receivify-connect-start]', function () {
+        var $btn = $(this);
+        post('receivify_connect_start', { email: $.trim($('#receivify-connect-email').val() || '') }, $btn).done(function (res) {
+          if (res && res.success) {
+            show($result, res.data.lines);
+            $box.find('[data-receivify-connect-step="code"]').prop('hidden', false);
+            $('#receivify-connect-code').trigger('focus');
+          } else {
+            show($result, [{ level: 'error', text: (res && res.data && res.data.message) || i18n.failed }]);
+          }
+        });
+      });
+      $box.on('click', '[data-receivify-connect-verify]', function () {
+        var $btn = $(this);
+        post('receivify_connect_verify', { code: $.trim($('#receivify-connect-code').val() || ''), totp: $.trim($('#receivify-connect-totp').val() || '') }, $btn).done(function (res) {
+          if (res && res.success) {
+            show($result, res.data.lines);
+            if (res.data.totp) { $box.find('[data-receivify-connect-totp]').prop('hidden', false); $('#receivify-connect-totp').trigger('focus'); }
+            if (res.data.done) window.setTimeout(function () { window.location.reload(); }, 1200);
+          } else {
+            show($result, [{ level: 'error', text: (res && res.data && res.data.message) || i18n.failed }]);
+          }
+        });
+      });
+      // Enter in these fields must not submit (and save) the settings form.
+      $box.on('keydown', 'input', function (e) { if (e.key === 'Enter') e.preventDefault(); });
+    });
+
     // Payout addresses / account panel: "Refresh" re-reads now, then reloads the screen.
     $('[data-receivify-payouts-refresh], [data-receivify-account-refresh]').on('click', function () {
       var action = this.hasAttribute('data-receivify-account-refresh') ? 'receivify_refresh_account' : 'receivify_refresh_payouts';

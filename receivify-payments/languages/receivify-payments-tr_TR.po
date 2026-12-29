@@ -1,0 +1,1870 @@
+# Receivify Payments translation (tr_TR). Distributed under the GPLv2 or later license, like the plugin.
+msgid ""
+msgstr "Project-Id-Version: Receivify Payments 1.7.0\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nLanguage: tr_TR\nPlural-Forms: nplurals=2; plural=(n > 1);\nX-Domain: receivify-payments\n"
+
+msgid "Payment emails to your customers"
+msgstr "Müşterilerinize ödeme e-postaları"
+
+msgid "Your branding instead of Receivify's"
+msgstr "Receivify yerine kendi markanız"
+
+msgid "Emails from your own domain"
+msgstr "Kendi alan adınızdan e-postalar"
+
+#. translators: %s: fee, e.g. "1%"
+msgid "%s fee"
+msgstr "%s komisyon"
+
+#. translators: 1: amount in dollars, 2: lower fee, e.g. "0.65%"
+msgid "%1$s more this month for %2$s."
+msgstr "Bu ay %2$s için %1$s daha fazla."
+
+msgid "Progress to the next fee level"
+msgstr "Sonraki komisyon seviyesine ilerleme"
+
+#. translators: %s: number of credits
+msgid "Credits left: %s"
+msgstr "Kalan kredi: %s"
+
+msgid "Unlocked"
+msgstr "Açık"
+
+msgid "Locked"
+msgstr "Kilitli"
+
+msgid "Progress"
+msgstr "İlerleme"
+
+msgid "Settings"
+msgstr "Ayarlar"
+
+msgid "How to unlock"
+msgstr "Nasıl açılır"
+
+#. translators: 1: number of networks ready, 2: number of networks without an address
+msgid "%1$d networks ready, %2$d without an address"
+msgstr "%1$d ağ hazır, %2$d ağın adresi yok"
+
+#. translators: %d: number of held payments
+msgid "%d payment is held until you confirm a payout address."
+msgid_plural "%d payments are held until you confirm a payout address."
+msgstr[0] "%d ödeme, ödeme adresini onaylamanızı bekliyor."
+msgstr[1] "%d ödeme, ödeme adresini onaylamanızı bekliyor."
+
+msgid "Payouts"
+msgstr "Ödemeler"
+
+#. translators: %s: date and time
+msgid "Last update sent %s"
+msgstr "Son güncelleme gönderildi: %s"
+
+#. translators: %s: date and time
+msgid "No update sent yet"
+msgstr "Henüz güncelleme gönderilmedi"
+
+#. translators: %d: failed deliveries in the last 24 hours
+msgid "Failing: %d failed in the last 24 hours. Check the webhook secret on this page and the webhook address in your dashboard."
+msgstr "Başarısız: son 24 saatte %d teslimat başarısız oldu. Bu sayfadaki webhook sırrını ve panelinizdeki webhook adresini kontrol edin."
+
+msgid "Payment updates"
+msgstr "Ödeme güncellemeleri"
+
+#. translators: 1: number of payments, 2: volume in dollars
+msgid "%1$s payments, %2$s in the last 30 days"
+msgstr "%1$s ödeme, son 30 günde %2$s"
+
+#. translators: %s: date and time
+msgid "Last payment %s"
+msgstr "Son ödeme: %s"
+
+msgid "Activity"
+msgstr "Etkinlik"
+
+msgid "Open"
+msgstr "Aç"
+
+msgid "Dashboard"
+msgstr "Panel"
+
+msgid "Payout addresses"
+msgstr "Ödeme adresleri"
+
+msgid "Plan and billing"
+msgstr "Plan ve faturalandırma"
+
+msgid "Webhooks"
+msgstr "Webhook'lar"
+
+msgid "Customer emails"
+msgstr "Müşteri e-postaları"
+
+msgid "Refresh"
+msgstr "Yenile"
+
+#. translators: %d: number of coins selected
+msgid "%d selected"
+msgstr "%d seçildi"
+
+msgid "Testing…"
+msgstr "Test ediliyor…"
+
+msgid "Sending…"
+msgstr "Gönderiliyor…"
+
+msgid "Importing…"
+msgstr "İçe aktarılıyor…"
+
+msgid "Request failed. Check your connection and try again."
+msgstr "İstek başarısız oldu. Bağlantınızı kontrol edip tekrar deneyin."
+
+msgid "Replace the current non-secret settings with the imported ones?"
+msgstr "Gizli olmayan mevcut ayarlar, içe aktarılanlarla değiştirilsin mi?"
+
+msgid "Sections"
+msgstr "Bölümler"
+
+msgid "No coin matches."
+msgstr "Eşleşen coin yok."
+
+msgid "Refreshing…"
+msgstr "Yenileniyor…"
+
+msgid "Connecting…"
+msgstr "Bağlanıyor…"
+
+msgid "Your session expired. Reload the page and try again."
+msgstr "Oturumunuzun süresi doldu. Sayfayı yeniden yükleyip tekrar deneyin."
+
+msgid "You are not allowed to do this."
+msgstr "Bu işlemi yapmaya yetkiniz yok."
+
+msgid "Save an API key first."
+msgstr "Önce bir API anahtarı kaydedin."
+
+msgid "The API key does not look like rcv_live_… — check it was pasted whole."
+msgstr "API anahtarı rcv_live_… ile başlıyor gibi görünmüyor — tamamının yapıştırıldığını kontrol edin."
+
+#. translators: %s: error message from Receivify
+msgid "Account: %s"
+msgstr "Hesap: %s"
+
+#. translators: 1: account email, 2: currency code, 3: fee percentage
+msgid "Connected to %1$s (display currency %2$s, fee %3$s)."
+msgstr "%1$s hesabına bağlandı (görüntüleme para birimi %2$s, komisyon %3$s)."
+
+msgid "Could not read the live coin list (GET /api/v1/assets)."
+msgstr "Canlı coin listesi okunamadı (GET /api/v1/assets)."
+
+#. translators: 1: number of coins, 2: comma-separated coin names
+msgid "%1$d accepted coin(s) can settle now: %2$s"
+msgstr "Kabul edilen %1$d coin şu anda ödeme alabilir: %2$s"
+
+#. translators: %s: comma-separated coin names
+msgid "Hidden from customers (your account cannot settle them right now): %s"
+msgstr "Müşterilerden gizlendi (hesabınız bunları şu anda işleyemiyor): %s"
+
+msgid "No webhook secret saved: orders will never be marked paid."
+msgstr "Kayıtlı webhook sırrı yok: siparişler hiçbir zaman ödendi olarak işaretlenmez."
+
+msgid "The webhook secret does not look like whsec_… (32 characters after the prefix)."
+msgstr "Webhook sırrı whsec_… gibi görünmüyor (önekten sonra 32 karakter)."
+
+msgid "Webhook secret format looks right."
+msgstr "Webhook sırrı biçimi doğru görünüyor."
+
+msgid "The previous webhook secret does not look like whsec_…."
+msgstr "Önceki webhook sırrı whsec_… gibi görünmüyor."
+
+#. translators: %s: webhook URL
+msgid "Webhook URL to register in Receivify: %s"
+msgstr "Receivify'a kaydedilecek webhook adresi: %s"
+
+#. translators: %s: webhook URL
+msgid "Register %s as a webhook endpoint in Receivify first, then try again."
+msgstr "Önce %s adresini Receivify'da bir webhook uç noktası olarak kaydedin, sonra tekrar deneyin."
+
+#. translators: %d: HTTP status
+msgid "Delivered: your store answered HTTP %d."
+msgstr "Teslim edildi: mağazanız HTTP %d yanıtı verdi."
+
+msgid "Your store answered 401 (bad signature): the saved webhook secret does not match the account's, or the server clock is more than 5 minutes off."
+msgstr "Mağazanız 401 (hatalı imza) yanıtı verdi: kayıtlı webhook sırrı hesabınızdakiyle eşleşmiyor veya sunucu saati 5 dakikadan fazla sapıyor."
+
+#. translators: %s: HTTP status or error
+msgid "Not delivered: %s."
+msgstr "Teslim edilemedi: %s."
+
+msgid "Receivify sent nothing."
+msgstr "Receivify hiçbir şey göndermedi."
+
+msgid "Enter the email address of your Receivify account."
+msgstr "Receivify hesabınızın e-posta adresini girin."
+
+msgid "Connect needs an https Receivify address (More options → Receivify address)."
+msgstr "Bağlanmak için https ile başlayan bir Receivify adresi gerekir (Daha fazla seçenek → Receivify adresi)."
+
+msgid "Unreadable response from Receivify."
+msgstr "Receivify'dan okunamayan yanıt."
+
+#. translators: %s: email address
+msgid "If %s has a Receivify account, a 6-digit code is on its way. Enter it below (it expires in 10 minutes)."
+msgstr "%s adresinin bir Receivify hesabı varsa, 6 haneli bir kod yolda. Aşağıya girin (10 dakika içinde geçerliliğini yitirir)."
+
+msgid "That attempt expired. Click Connect again."
+msgstr "Bu deneme zaman aşımına uğradı. Bağlan düğmesine tekrar tıklayın."
+
+msgid "Enter the 6-digit code from the email."
+msgstr "E-postadaki 6 haneli kodu girin."
+
+msgid "This account uses two-factor sign-in: also enter a code from your authenticator app."
+msgstr "Bu hesap iki adımlı girişi kullanıyor: kimlik doğrulayıcı uygulamanızdan bir kod da girin."
+
+#. translators: %s: account email
+msgid "Connected to %s. The API key and webhook secret are saved. Reloading…"
+msgstr "%s hesabına bağlandı. API anahtarı ve webhook sırrı kaydedildi. Yeniden yükleniyor…"
+
+msgid "Receivify is hidden at checkout."
+msgstr "Receivify ödeme sayfasında gizli."
+
+msgid "Customers cannot pay because none of your accepted coins has a payout address. To fix it: add a payout address for at least one coin in your Receivify dashboard (for safety it cannot be changed from the store), then click Refresh in Receivify settings → Connection → \"Where your money goes\"."
+msgstr "Müşteriler ödeme yapamıyor çünkü kabul ettiğiniz coinlerin hiçbirinde ödeme adresi yok. Düzeltmek için: Receivify panelinizde en az bir coin için ödeme adresi ekleyin (güvenlik nedeniyle mağazadan değiştirilemez), ardından Receivify ayarları → Bağlantı → \"Paranızın gittiği yer\" bölümünde Yenile'ye tıklayın."
+
+msgid "Open the Receivify dashboard"
+msgstr "Receivify panelini aç"
+
+msgid "Open Receivify settings"
+msgstr "Receivify ayarlarını aç"
+
+msgid "The Receivify gateway is not loaded."
+msgstr "Receivify ödeme yöntemi yüklenmedi."
+
+msgid "Sample product"
+msgstr "Örnek ürün"
+
+msgid "Another sample"
+msgstr "Başka bir örnek"
+
+#. translators: %s: design name
+msgid "Preview: %s"
+msgstr "Önizleme: %s"
+
+msgid "Preview controls"
+msgstr "Önizleme denetimleri"
+
+msgid "Preview (your theme's header and footer will surround this on the real page)"
+msgstr "Önizleme (gerçek sayfada temanızın üst ve alt bilgisi bunu çevreleyecektir)"
+
+msgid "Design"
+msgstr "Tasarım"
+
+msgid "State"
+msgstr "Durum"
+
+msgid "Waiting"
+msgstr "Bekleniyor"
+
+msgid "Wallet sent"
+msgstr "Cüzdandan gönderildi"
+
+msgid "Confirming"
+msgstr "Onaylanıyor"
+
+msgid "Paid"
+msgstr "Ödendi"
+
+msgid "Expired"
+msgstr "Süresi doldu"
+
+msgid "Sample data only. Nothing is sent to Receivify; do not pay the sample address."
+msgstr "Yalnızca örnek veri. Receivify'a hiçbir şey gönderilmez; örnek adrese ödeme yapmayın."
+
+msgid "That is not valid JSON."
+msgstr "Bu geçerli bir JSON değil."
+
+#. translators: %d: number of settings
+msgid "%d settings imported. Reloading…"
+msgstr "%d ayar içe aktarıldı. Yeniden yükleniyor…"
+
+msgid "Not reported by this Receivify version"
+msgstr "Bu Receivify sürümü tarafından bildirilmedi"
+
+msgid "Yes"
+msgstr "Evet"
+
+msgid "No"
+msgstr "Hayır"
+
+msgid "Plugin version"
+msgstr "Eklenti sürümü"
+
+msgid "Settings version"
+msgstr "Ayar sürümü"
+
+msgid "Enabled"
+msgstr "Etkin"
+
+msgid "API URL"
+msgstr "API URL'si"
+
+msgid "API key saved"
+msgstr "API anahtarı kaydedildi"
+
+msgid "Webhook secret"
+msgstr "Webhook sırrı"
+
+msgid "Saved, format OK"
+msgstr "Kaydedildi, biçim doğru"
+
+msgid "Saved, format WRONG"
+msgstr "Kaydedildi, biçim YANLIŞ"
+
+msgid "Webhook URL"
+msgstr "Webhook URL'si"
+
+msgid "Last webhook received"
+msgstr "Son alınan webhook"
+
+msgid "Never"
+msgstr "Hiç"
+
+msgid "Last webhook result"
+msgstr "Son webhook sonucu"
+
+msgid "Checkout display"
+msgstr "Ödeme sayfası görünümü"
+
+msgid "Payment page design"
+msgstr "Ödeme sayfası tasarımı"
+
+msgid "Return after payment"
+msgstr "Ödemeden sonra dönüş"
+
+msgid "Button only"
+msgstr "Yalnızca düğme"
+
+msgid "Payout-ready coins"
+msgstr "Ödemeye hazır coinler"
+
+msgid "Accepted coins"
+msgstr "Kabul edilen coinler"
+
+msgid "Sandbox (testnet coins)"
+msgstr "Sandbox (testnet coinleri)"
+
+msgid "Debug log"
+msgstr "Hata ayıklama günlüğü"
+
+msgid "HPOS (custom order tables) in use"
+msgstr "HPOS (özel sipariş tabloları) kullanımda"
+
+msgid "Store token"
+msgstr "Mağaza jetonu"
+
+msgid "Receivify"
+msgstr "Receivify"
+
+#. translators: %d: HTTP status code
+msgid "Receivify returned HTTP %d."
+msgstr "Receivify HTTP %d döndürdü."
+
+msgid "Popular"
+msgstr "Popüler"
+
+msgid "Stablecoins"
+msgstr "Stablecoin'ler"
+
+msgid "Bitcoin & payments coins"
+msgstr "Bitcoin ve ödeme coinleri"
+
+msgid "Ethereum & L2 native"
+msgstr "Ethereum ve L2 yerel coinleri"
+
+msgid "DeFi & other tokens"
+msgstr "DeFi ve diğer tokenlar"
+
+msgid "Wrapped & bridged"
+msgstr "Sarmalanmış ve köprülenmiş"
+
+msgid "Meme"
+msgstr "Meme"
+
+msgid "Testnet (sandbox)"
+msgstr "Testnet (sandbox)"
+
+msgid "Original"
+msgstr "Orijinal"
+
+msgid "The standard page: QR code next to the amount and address. Default."
+msgstr "Standart sayfa: tutar ve adresin yanında QR kodu. Varsayılan."
+
+msgid "Classic card"
+msgstr "Klasik kart"
+
+msgid "One centred box: QR code on top, amount and address below."
+msgstr "Ortalanmış tek kutu: üstte QR kodu, altta tutar ve adres."
+
+msgid "Split"
+msgstr "Bölünmüş"
+
+msgid "Order summary on the left, payment on the right. Stacks on narrow screens."
+msgstr "Solda sipariş özeti, sağda ödeme. Dar ekranlarda alt alta dizilir."
+
+msgid "Receipt"
+msgstr "Makbuz"
+
+msgid "Looks like a paper receipt listing the order and the amount to pay."
+msgstr "Siparişi ve ödenecek tutarı listeleyen kâğıt bir makbuza benzer."
+
+msgid "Steps"
+msgstr "Adımlar"
+
+msgid "Shows the payment as three steps: Send, Confirming, Paid."
+msgstr "Ödemeyi üç adım olarak gösterir: Gönder, Onaylanıyor, Ödendi."
+
+msgid "Compact"
+msgstr "Kompakt"
+
+msgid "Small and tidy, for narrow themes. The QR code opens when tapped."
+msgstr "Dar temalar için küçük ve derli toplu. QR kodu dokunulunca açılır."
+
+#. translators: 1: transaction id, 2: amount and coin, e.g. "25.123 USDC", 3: network, e.g. "Base"
+msgid "Receivify: payment transaction %1$s (%2$s on %3$s)."
+msgstr "Receivify: ödeme işlemi %1$s (%3$s ağında %2$s)."
+
+msgid "View on the block explorer"
+msgstr "Blok gezgininde görüntüle"
+
+msgid "Receivify payment"
+msgstr "Receivify ödemesi"
+
+msgid "No payment recorded yet. Details appear here when Receivify reports the payment."
+msgstr "Henüz kayıtlı ödeme yok. Receivify ödemeyi bildirdiğinde ayrıntılar burada görünür."
+
+msgid "Order total (locked)"
+msgstr "Sipariş toplamı (kilitli)"
+
+#. translators: 1: amount and coin, e.g. "25.123 USDC", 2: network, e.g. "Base"
+msgid "Crypto amount"
+msgstr "Kripto tutarı"
+
+#. translators: 1: amount and coin, e.g. "25.123 USDC", 2: network, e.g. "Base"
+msgid "%1$s on %2$s"
+msgstr "%2$s ağında %1$s"
+
+msgid "Received"
+msgstr "Alındı"
+
+msgid "Status"
+msgstr "Durum"
+
+msgid "Paid at"
+msgstr "Ödeme zamanı"
+
+msgid "Transactions"
+msgstr "İşlemler"
+
+msgid "Forwarded to the store"
+msgstr "Mağazaya iletildi"
+
+msgid "Each order gets its own deposit address, so every payment can be matched to its order. Receivify then forwards the payment to the store's wallet automatically; the forward transaction is shown here once it is sent."
+msgstr "Her siparişin kendine ait bir yatırma adresi vardır, böylece her ödeme siparişiyle eşleştirilebilir. Receivify daha sonra ödemeyi mağazanın cüzdanına otomatik olarak iletir; iletme işlemi gönderildiğinde burada gösterilir."
+
+msgid "Each order gets its own deposit address, so every payment is matched to its order. Receivify forwards it to your wallet automatically; the forward transaction appears here once it is sent."
+msgstr "Her siparişin kendine ait bir yatırma adresi vardır, böylece her ödeme siparişiyle eşleştirilir. Receivify ödemeyi cüzdanınıza otomatik olarak iletir; iletme işlemi gönderildiğinde burada görünür."
+
+msgid "No transaction seen yet."
+msgstr "Henüz işlem görülmedi."
+
+msgid "Copied"
+msgstr "Kopyalandı"
+
+msgid "Copy"
+msgstr "Kopyala"
+
+msgid "Awaiting payment"
+msgstr "Ödeme bekleniyor"
+
+msgid "Payment detected, confirming"
+msgstr "Ödeme algılandı, onaylanıyor"
+
+msgid "Underpaid"
+msgstr "Eksik ödeme"
+
+msgid "Cancelled"
+msgstr "İptal edildi"
+
+msgid "Failed"
+msgstr "Başarısız"
+
+#. translators: 1: confirmations so far, 2: confirmations needed
+msgid "Confirmed"
+msgstr "Onaylandı"
+
+#. translators: 1: confirmations so far, 2: confirmations needed translators: 1: confirmations so far, 2: confirmations needed. Keep %1$d and %2$d.
+msgid "%1$d of %2$d confirmations"
+msgstr "%1$d / %2$d onay"
+
+#. translators: %s: the missing amount, e.g. "0.5 USDC ($0.50)"
+msgid "Underpaid: %s short."
+msgstr "Eksik ödeme: %s eksik."
+
+#. translators: %s: the extra amount, e.g. "0.5 USDC ($0.50)"
+msgid "Overpaid: %s extra."
+msgstr "Fazla ödeme: %s fazla."
+
+msgid "No API key saved."
+msgstr "Kayıtlı API anahtarı yok."
+
+msgid "Do not change the status (note only)"
+msgstr "Durumu değiştirme (yalnızca not)"
+
+msgid "WooCommerce default (Processing, or Completed for virtual/downloadable orders)"
+msgstr "WooCommerce varsayılanı (Hazırlanıyor, sanal/indirilebilir siparişler için Tamamlandı)"
+
+msgctxt "Order status"
+msgid "Processing"
+msgstr "Hazırlanıyor"
+
+msgctxt "Order status"
+msgid "Completed"
+msgstr "Tamamlandı"
+
+msgctxt "Order status"
+msgid "On hold"
+msgstr "Beklemede"
+
+msgctxt "Order status"
+msgid "Failed"
+msgstr "Başarısız"
+
+msgctxt "Order status"
+msgid "Cancelled"
+msgstr "İptal edildi"
+
+msgid "Connection"
+msgstr "Bağlantı"
+
+msgid "Coins"
+msgstr "Coinler"
+
+msgid "Checkout"
+msgstr "Ödeme sayfası"
+
+msgid "Appearance"
+msgstr "Görünüm"
+
+msgid "Order handling"
+msgstr "Sipariş yönetimi"
+
+msgid "Advanced"
+msgstr "Gelişmiş"
+
+msgid "Your Receivify account"
+msgstr "Receivify hesabınız"
+
+msgid "Click Connect and sign in with your email and a one-time code: the API key and webhook secret are created and saved for you. Or paste them from your Receivify dashboard, click Save changes, then click Test connection."
+msgstr "Bağlan'a tıklayıp e-postanız ve tek kullanımlık bir kodla oturum açın: API anahtarı ve webhook sırrı sizin için oluşturulup kaydedilir. Ya da bunları Receivify panelinizden yapıştırın, Değişiklikleri kaydet'e ve ardından Bağlantıyı test et'e tıklayın."
+
+msgid "Offer crypto at checkout"
+msgstr "Ödeme sayfasında kripto sunun"
+
+msgid "Customers see \"Pay with crypto\" as a payment option."
+msgstr "Müşteriler bir ödeme seçeneği olarak \"Kripto ile öde\" seçeneğini görür."
+
+msgid "Default: off. Turn it on once Test connection says everything is OK."
+msgstr "Varsayılan: kapalı. Bağlantıyı test et her şeyin tamam olduğunu söylediğinde açın."
+
+msgid "Connect this store"
+msgstr "Bu mağazayı bağlayın"
+
+msgid "API key"
+msgstr "API anahtarı"
+
+msgid "Starts with rcv_live_. Find it in your Receivify dashboard under Settings → API keys. It stays on your server and is never shown to customers."
+msgstr "rcv_live_ ile başlar. Receivify panelinizde Ayarlar → API anahtarları altında bulabilirsiniz. Sunucunuzda kalır ve müşterilere asla gösterilmez."
+
+#. translators: %s: this store's webhook address
+msgid "Starts with whsec_. Lets this store check that payment updates really come from Receivify. In your Receivify dashboard, add a webhook for this address: %s"
+msgstr "whsec_ ile başlar. Bu mağazanın ödeme güncellemelerinin gerçekten Receivify'dan geldiğini doğrulamasını sağlar. Receivify panelinizde bu adres için bir webhook ekleyin: %s"
+
+msgid "Starts with whsec_. Lets this store check that payment updates really come from Receivify."
+msgstr "whsec_ ile başlar. Bu mağazanın ödeme güncellemelerinin gerçekten Receivify'dan geldiğini doğrulamasını sağlar."
+
+msgid "Check the connection"
+msgstr "Bağlantıyı kontrol edin"
+
+msgid "Account summary"
+msgstr "Hesap özeti"
+
+msgid "Where your money goes"
+msgstr "Paranızın gittiği yer"
+
+msgid "Each coin is paid out to the address you set in your Receivify dashboard. Coins without an address are hidden from customers."
+msgstr "Her coin, Receivify panelinizde belirlediğiniz adrese ödenir. Adresi olmayan coinler müşterilerden gizlenir."
+
+msgid "Receivify address"
+msgstr "Receivify adresi"
+
+msgid "Only change this if Receivify gave you a different address. Must start with https:// and be a public address. Default: https://receivify.io"
+msgstr "Bunu yalnızca Receivify size farklı bir adres verdiyse değiştirin. Adres https:// ile başlamalı ve herkese açık olmalıdır. Varsayılan: https://receivify.io"
+
+msgid "Old webhook secret (while switching)"
+msgstr "Eski webhook sırrı (geçiş sırasında)"
+
+msgid "Only for the 24 hours after you create a new webhook secret: paste the old one here so payments already under way still update. Empty it afterwards."
+msgstr "Yalnızca yeni bir webhook sırrı oluşturduktan sonraki 24 saat için: devam eden ödemelerin yine de güncellenmesi için eskisini buraya yapıştırın. Sonrasında boşaltın."
+
+msgid "Which coins you accept"
+msgstr "Hangi coinleri kabul ediyorsunuz"
+
+msgid "Tick the coins customers can pay with. A coin marked \"needs payout address\" stays hidden until you add an address for it in Receivify."
+msgstr "Müşterilerin ödeme yapabileceği coinleri işaretleyin. \"Ödeme adresi gerekli\" olarak işaretli bir coin, Receivify'da onun için adres ekleyene kadar gizli kalır."
+
+msgid "How customers pick a coin"
+msgstr "Müşteriler coini nasıl seçer"
+
+msgid "Customers choose"
+msgstr "Müşteriler seçer"
+
+msgid "One coin only"
+msgstr "Yalnızca tek coin"
+
+msgid "They pick from the coins you tick below. Recommended."
+msgstr "Aşağıda işaretlediğiniz coinler arasından seçerler. Önerilir."
+
+msgid "No choice: every order is paid in the one coin you pick."
+msgstr "Seçim yok: her sipariş seçtiğiniz tek coinle ödenir."
+
+msgid "The one coin"
+msgstr "Tek coin"
+
+msgid "Every order is paid in this coin. Default: Bitcoin."
+msgstr "Her sipariş bu coinle ödenir. Varsayılan: Bitcoin."
+
+msgid "Each coin on its network, in groups. Coins your Receivify account cannot accept right now are hidden from customers automatically."
+msgstr "Her coin kendi ağında, gruplar halinde. Receivify hesabınızın şu anda kabul edemediği coinler müşterilerden otomatik olarak gizlenir."
+
+msgid "Where customers pay"
+msgstr "Müşteriler nerede ödeme yapar"
+
+msgid "Choose whether customers pay on Receivify's secure page or stay on your store."
+msgstr "Müşterilerin Receivify'ın güvenli sayfasında mı yoksa mağazanızda mı ödeme yapacağını seçin."
+
+msgid "On Receivify's page"
+msgstr "Receivify'ın sayfasında"
+
+msgid "On your store"
+msgstr "Mağazanızda"
+
+msgid "Customers go to a secure Receivify page to pay, then come back to your store. Default."
+msgstr "Müşteriler ödeme yapmak için güvenli bir Receivify sayfasına gider, ardından mağazanıza döner. Varsayılan."
+
+msgid "Customers stay on your site and pay on your order page instead of going to Receivify."
+msgstr "Müşteriler Receivify'a gitmek yerine sitenizde kalır ve sipariş sayfanızda ödeme yapar."
+
+msgid "WooCommerce order summary above the payment"
+msgstr "Ödemenin üstünde WooCommerce sipariş özeti"
+
+msgid "Hide it"
+msgstr "Gizle"
+
+msgid "Show it as cards"
+msgstr "Kart olarak göster"
+
+msgid "WooCommerce's own list (order number, date, total, payment method) is hidden, because the payment box already shows the order. Default."
+msgstr "WooCommerce'in kendi listesi (sipariş numarası, tarih, toplam, ödeme yöntemi) gizlenir, çünkü ödeme kutusu zaten siparişi gösterir. Varsayılan."
+
+msgid "Shows that list as a neat row of labelled cards in your theme's style, above the payment box."
+msgstr "Bu listeyi, ödeme kutusunun üstünde temanızın stilinde etiketli kartlardan oluşan düzenli bir satır olarak gösterir."
+
+msgid "How the payment page looks when customers pay on your store. It sits inside your theme, between your own header and footer."
+msgstr "Müşteriler mağazanızda ödeme yaptığında ödeme sayfasının görünümü. Temanızın içinde, kendi üst ve alt bilginizin arasında yer alır."
+
+msgid "Pick a card, then Save changes. \"Preview\" opens a sample with made-up data in a new tab. Colours and texts come from the Appearance tab. Default: Original."
+msgstr "Bir kart seçin, sonra Değişiklikleri kaydet'e tıklayın. \"Önizleme\", örnek verilerle yeni bir sekmede bir örnek açar. Renkler ve metinler Görünüm sekmesinden gelir. Varsayılan: Orijinal."
+
+msgid "After payment"
+msgstr "Ödemeden sonra"
+
+msgid "Where customers end up once they have paid."
+msgstr "Müşterilerin ödeme yaptıktan sonra gideceği yer."
+
+msgid "Back to your store after"
+msgstr "Şu süre sonra mağazanıza dön"
+
+msgid "seconds"
+msgstr "saniye"
+
+msgid "On Receivify's page, the \"Paid\" message shows this long before customers are sent back automatically. 0 = show a \"Back to store\" button instead. Default: 3 seconds."
+msgstr "Receivify'ın sayfasında, müşteriler otomatik olarak geri yönlendirilmeden önce \"Ödendi\" mesajı bu süre boyunca görünür. 0 = bunun yerine \"Mağazaya dön\" düğmesini göster. Varsayılan: 3 saniye."
+
+msgid "Page they come back to"
+msgstr "Döndükleri sayfa"
+
+msgid "Your thank-you page"
+msgstr "Teşekkür sayfanız"
+
+msgid "A page you choose"
+msgstr "Seçtiğiniz bir sayfa"
+
+msgid "WooCommerce's normal \"Order received\" page. Default."
+msgstr "WooCommerce'in normal \"Sipariş alındı\" sayfası. Varsayılan."
+
+msgid "Any https page on your site, e.g. a special thank-you page."
+msgstr "Sitenizdeki herhangi bir https sayfası, örn. özel bir teşekkür sayfası."
+
+msgid "Your page's address"
+msgstr "Sayfanızın adresi"
+
+msgid "e.g. https://yourshop.com/thanks/?order={order}. {order} becomes the order number and {key} the order key. Must start with https://."
+msgstr "örn. https://yourshop.com/thanks/?order={order}. {order} sipariş numarası, {key} ise sipariş anahtarı olur. https:// ile başlamalıdır."
+
+msgid "Live status"
+msgstr "Canlı durum"
+
+msgid "Extra detail on the payment page on your store while the customer waits for their payment to go through. Only when customers pay on your store."
+msgstr "Müşteri ödemesinin tamamlanmasını beklerken mağazanızdaki ödeme sayfasında ek ayrıntılar. Yalnızca müşteriler mağazanızda ödeme yaptığında."
+
+msgid "Transaction ID"
+msgstr "İşlem kimliği"
+
+msgid "Show the transaction ID once payment is seen."
+msgstr "Ödeme görüldüğünde işlem kimliğini göster."
+
+msgid "A short version of the ID with a Copy button and a \"View on explorer\" link, so customers can see their payment on the network. Default: off."
+msgstr "Kimliğin kısa bir hali, Kopyala düğmesi ve \"Gezginde görüntüle\" bağlantısıyla birlikte; müşteriler ödemelerini ağda görebilir. Varsayılan: kapalı."
+
+msgid "Progress bar"
+msgstr "İlerleme çubuğu"
+
+msgid "Show a confirmations progress bar."
+msgstr "Onay ilerleme çubuğunu göster."
+
+msgid "e.g. \"2 of 6 confirmations\". For networks that finalise instead of counting (Ethereum, Solana, Tron…) it shows \"Waiting for the network to finalise\". Default: off."
+msgstr "örn. \"6 onaydan 2'si\". Onay saymak yerine kesinleştiren ağlarda (Ethereum, Solana, Tron…) \"Ağın kesinleştirmesi bekleniyor\" gösterilir. Varsayılan: kapalı."
+
+msgid "Celebrate when paid"
+msgstr "Ödendiğinde kutla"
+
+msgid "Nothing"
+msgstr "Hiçbir şey"
+
+msgid "Confetti"
+msgstr "Konfeti"
+
+msgid "Checkmark"
+msgstr "Onay işareti"
+
+msgid "Just the \"Payment received\" message. Default."
+msgstr "Yalnızca \"Ödeme alındı\" mesajı. Varsayılan."
+
+msgid "A short burst of confetti (a checkmark for customers who prefer less motion)."
+msgstr "Kısa bir konfeti yağmuru (daha az hareket tercih eden müşteriler için onay işareti)."
+
+msgid "A green tick that draws itself."
+msgstr "Kendi kendine çizilen yeşil bir onay işareti."
+
+msgid "You can use {confirmations}, {required} and {txid}. Empty = the standard text."
+msgstr "{confirmations}, {required} ve {txid} kullanabilirsiniz. Boş = standart metin."
+
+msgid "Message: payment seen"
+msgstr "Mesaj: ödeme görüldü"
+
+msgid "Payment detected — waiting for confirmations."
+msgstr "Ödeme algılandı — onaylar bekleniyor."
+
+#. translators: %s: the list of placeholders
+msgid "Shown as soon as the payment appears on the network. %s"
+msgstr "Ödeme ağda göründüğü anda gösterilir. %s"
+
+msgid "Message: confirming"
+msgstr "Mesaj: onaylanıyor"
+
+#. translators: %s: the list of placeholders
+msgid "Shown once it has at least one confirmation, e.g. \"Confirming: {confirmations} of {required}\". %s"
+msgstr "En az bir onay alındığında gösterilir, örn. \"Onaylanıyor: {confirmations} / {required}\". %s"
+
+msgid "Message: paid"
+msgstr "Mesaj: ödendi"
+
+msgid "Payment received! Taking you to your order…"
+msgstr "Ödeme alındı! Siparişinize yönlendiriliyorsunuz…"
+
+#. translators: %s: the list of placeholders
+msgid "Shown when the payment is complete. %s"
+msgstr "Ödeme tamamlandığında gösterilir. %s"
+
+msgid "Message: time ran out"
+msgstr "Mesaj: süre doldu"
+
+msgid "This payment window has closed."
+msgstr "Bu ödeme penceresi kapandı."
+
+#. translators: %s: the list of placeholders
+msgid "Shown when nobody paid in time. %s"
+msgstr "Süresi içinde kimse ödeme yapmadığında gösterilir. %s"
+
+msgid "At checkout"
+msgstr "Ödeme sayfasında"
+
+msgid "What customers see in your list of payment methods."
+msgstr "Müşterilerin ödeme yöntemleri listenizde gördükleri."
+
+msgid "Name at checkout"
+msgstr "Ödeme sayfasındaki ad"
+
+msgid "Pay with crypto"
+msgstr "Kripto ile öde"
+
+msgid "The name of this payment option, e.g. \"Pay with crypto\". Default: Pay with crypto."
+msgstr "Bu ödeme seçeneğinin adı, örn. \"Kripto ile öde\". Varsayılan: Kripto ile öde."
+
+msgid "Text under the name"
+msgstr "Adın altındaki metin"
+
+msgid "Pay with Bitcoin, USDT, USDC or another cryptocurrency."
+msgstr "Bitcoin, USDT, USDC veya başka bir kripto para birimiyle ödeyin."
+
+msgid "One short sentence customers see when they choose crypto."
+msgstr "Müşterilerin kripto seçtiğinde gördüğü kısa bir cümle."
+
+msgid "Icon next to the name"
+msgstr "Adın yanındaki simge"
+
+msgid "No icon"
+msgstr "Simge yok"
+
+msgid "Coin logos"
+msgstr "Coin logoları"
+
+msgid "My own image"
+msgstr "Kendi görselim"
+
+msgid "Just the name. Default."
+msgstr "Yalnızca ad. Varsayılan."
+
+msgid "Small logos of the first coins you accept."
+msgstr "Kabul ettiğiniz ilk coinlerin küçük logoları."
+
+msgid "An image from a web address."
+msgstr "Bir web adresinden görsel."
+
+msgid "Image address"
+msgstr "Görsel adresi"
+
+msgid "An https image about 24 pixels high, e.g. one from your Media Library."
+msgstr "Yaklaşık 24 piksel yüksekliğinde bir https görseli, örn. Ortam Kitaplığınızdan biri."
+
+msgid "Order button text"
+msgstr "Sipariş düğmesi metni"
+
+msgid "Place order"
+msgstr "Sipariş ver"
+
+msgid "Text on the order button when crypto is chosen, e.g. \"Continue to payment\". Empty keeps \"Place order\"."
+msgstr "Kripto seçildiğinde sipariş düğmesindeki metin, örn. \"Ödemeye devam et\". Boş bırakılırsa \"Sipariş ver\" kalır."
+
+msgid "Colours"
+msgstr "Renkler"
+
+msgid "By default everything uses your theme's font and colours. Set a colour only to change it."
+msgstr "Varsayılan olarak her şey temanızın yazı tipini ve renklerini kullanır. Bir rengi yalnızca değiştirmek için ayarlayın."
+
+msgid "Light or dark"
+msgstr "Açık veya koyu"
+
+msgid "Match my theme"
+msgstr "Temama uy"
+
+msgid "Dark"
+msgstr "Koyu"
+
+msgid "Follow the device"
+msgstr "Cihazı izle"
+
+msgid "Uses your theme's colours. Best for most shops. Default."
+msgstr "Temanızın renklerini kullanır. Çoğu mağaza için en iyisi. Varsayılan."
+
+msgid "Dark boxes with light text, for dark themes."
+msgstr "Açık renkli metinli koyu kutular, koyu temalar için."
+
+msgid "Dark when the customer's phone or computer is set to dark mode."
+msgstr "Müşterinin telefonu veya bilgisayarı koyu moda ayarlıysa koyu olur."
+
+msgid "Main colour"
+msgstr "Ana renk"
+
+msgid "Buttons and the chosen coin, e.g. your brand colour #2271b1. Button text turns black or white by itself so it stays readable. Empty = theme default."
+msgstr "Düğmeler ve seçilen coin, örn. marka renginiz #2271b1. Düğme metni okunabilir kalması için otomatik olarak siyah veya beyaz olur. Boş = tema varsayılanı."
+
+msgid "Text colour"
+msgstr "Metin rengi"
+
+msgid "Empty = your theme's text colour."
+msgstr "Boş = temanızın metin rengi."
+
+msgid "Background colour"
+msgstr "Arka plan rengi"
+
+msgid "Behind the coin list and payment page. Empty = no background of its own."
+msgstr "Coin listesinin ve ödeme sayfasının arkasında. Boş = kendi arka planı yok."
+
+msgid "Coin list"
+msgstr "Coin listesi"
+
+msgid "How the coins look when customers choose one."
+msgstr "Müşteriler bir coin seçerken coinlerin görünümü."
+
+msgid "Layout"
+msgstr "Düzen"
+
+msgid "Cards"
+msgstr "Kartlar"
+
+msgid "List"
+msgstr "Liste"
+
+msgid "Dropdown"
+msgstr "Açılır liste"
+
+msgid "A grid of coin cards. Default."
+msgstr "Coin kartlarından oluşan bir ızgara. Varsayılan."
+
+msgid "One coin per row."
+msgstr "Satır başına bir coin."
+
+msgid "A single dropdown, saves space."
+msgstr "Tek bir açılır liste, yerden tasarruf sağlar."
+
+msgid "Show logos next to coins."
+msgstr "Coinlerin yanında logoları göster."
+
+msgid "Default: on."
+msgstr "Varsayılan: açık."
+
+msgid "Network marks"
+msgstr "Ağ işaretleri"
+
+msgid "Show a small network mark on tokens, e.g. the Tron mark on USDT, so customers pick the right network."
+msgstr "Tokenlarda küçük bir ağ işareti göster, örn. USDT üzerinde Tron işareti; böylece müşteriler doğru ağı seçer."
+
+msgid "Full coin names"
+msgstr "Tam coin adları"
+
+msgid "Show the full name under the symbol, e.g. \"Tether\" under USDT."
+msgstr "Sembolün altında tam adı göster, örn. USDT'nin altında \"Tether\"."
+
+msgid "Default: off."
+msgstr "Varsayılan: kapalı."
+
+msgid "Coin groups"
+msgstr "Coin grupları"
+
+msgid "Sort coins into groups such as Popular and Stablecoins."
+msgstr "Coinleri Popüler ve Stablecoin'ler gibi gruplara ayırın."
+
+msgid "Default: off. A search box appears by itself when more than 8 coins are shown."
+msgstr "Varsayılan: kapalı. 8'den fazla coin gösterildiğinde bir arama kutusu kendiliğinden belirir."
+
+msgid "Payment page"
+msgstr "Ödeme sayfası"
+
+msgid "What the payment page on your store shows (only when customers pay on your store, see the Checkout tab)."
+msgstr "Mağazanızdaki ödeme sayfasının gösterdikleri (yalnızca müşteriler mağazanızda ödeme yaptığında, bkz. Ödeme sayfası sekmesi)."
+
+msgid "QR code"
+msgstr "QR kodu"
+
+msgid "Show a QR code customers can scan with their wallet app."
+msgstr "Müşterilerin cüzdan uygulamasıyla tarayabileceği bir QR kodu göster."
+
+msgid "Copy buttons"
+msgstr "Kopyala düğmeleri"
+
+msgid "Show \"Copy\" buttons next to the amount and address."
+msgstr "Tutarın ve adresin yanında \"Kopyala\" düğmelerini göster."
+
+msgid "Time limit"
+msgstr "Süre sınırı"
+
+msgid "Show how long the customer has left to pay."
+msgstr "Müşterinin ödeme için ne kadar süresi kaldığını göster."
+
+msgid "Show the time limit as"
+msgstr "Süre sınırını şöyle göster"
+
+msgid "Countdown"
+msgstr "Geri sayım"
+
+msgid "Clock time"
+msgstr "Saat"
+
+msgid "Both"
+msgstr "İkisi birden"
+
+msgid "e.g. 14:59 left. Default."
+msgstr "örn. 14:59 kaldı. Varsayılan."
+
+msgid "e.g. \"Expires at 14:32\"."
+msgstr "örn. \"Bitiş saati 14:32\"."
+
+msgid "The countdown and the clock time."
+msgstr "Geri sayım ve saat birlikte."
+
+msgid "Show \"Waiting for payment\", \"Confirming…\" and \"Paid\" as it happens."
+msgstr "\"Ödeme bekleniyor\", \"Onaylanıyor…\" ve \"Ödendi\" durumlarını gerçekleştikçe göster."
+
+msgid "\"Open in wallet\" link"
+msgstr "\"Cüzdanda aç\" bağlantısı"
+
+msgid "Show a link that opens the customer's wallet app with the payment filled in."
+msgstr "Müşterinin cüzdan uygulamasını ödeme bilgileri doldurulmuş olarak açan bir bağlantı göster."
+
+msgid "Block explorer link"
+msgstr "Blok gezgini bağlantısı"
+
+msgid "Show a link to view the payment address on a public block explorer."
+msgstr "Ödeme adresini herkese açık bir blok gezgininde görüntülemek için bir bağlantı göster."
+
+msgid "Text"
+msgstr "Metin"
+
+msgid "Your own wording. Leave a box empty to use the standard text, translated into the customer's language."
+msgstr "Kendi ifadeleriniz. Standart metni, müşterinin diline çevrilmiş haliyle kullanmak için kutuyu boş bırakın."
+
+msgid "Payment page heading"
+msgstr "Ödeme sayfası başlığı"
+
+msgid "Pay with {coin}"
+msgstr "{coin} ile öde"
+
+msgid "e.g. \"Pay {amount} {symbol} for order {order}\". You can use {coin}, {symbol}, {amount} and {order}."
+msgstr "örn. \"{order} siparişi için {amount} {symbol} öde\". {coin}, {symbol}, {amount} ve {order} kullanabilirsiniz."
+
+msgid "Payment instructions"
+msgstr "Ödeme talimatları"
+
+msgid "Send exactly this amount. Network fees are on top."
+msgstr "Tam olarak bu tutarı gönderin. Ağ ücretleri ayrıca eklenir."
+
+msgid "Shown under the amount. Same {placeholders} as the heading. Simple HTML such as <strong> is allowed."
+msgstr "Tutarın altında gösterilir. Başlıktakiyle aynı {placeholders}. <strong> gibi basit HTML kullanılabilir."
+
+msgid "Thank-you page message"
+msgstr "Teşekkür sayfası mesajı"
+
+msgid "Extra text on the \"Order received\" page for crypto orders, e.g. \"Thanks! Your order {order} ships today.\" Empty = nothing extra."
+msgstr "Kripto siparişleri için \"Sipariş alındı\" sayfasında ek metin, örn. \"Teşekkürler! {order} siparişiniz bugün kargoya verilecek.\" Boş = ek metin yok."
+
+msgid "Corner roundness"
+msgstr "Köşe yuvarlaklığı"
+
+msgid "pixels"
+msgstr "piksel"
+
+msgid "0 = square corners, 32 = very round. Empty = 10 pixels."
+msgstr "0 = köşeli, 32 = çok yuvarlak. Boş = 10 piksel."
+
+msgid "Text size"
+msgstr "Metin boyutu"
+
+msgid "Smaller (90%)"
+msgstr "Daha küçük (%90)"
+
+msgid "Same as my theme (100%)"
+msgstr "Temamla aynı (%100)"
+
+msgid "Larger (110%)"
+msgstr "Daha büyük (%110)"
+
+msgid "Largest (125%)"
+msgstr "En büyük (%125)"
+
+msgid "Default: same as your theme."
+msgstr "Varsayılan: temanızla aynı."
+
+msgid "Order status"
+msgstr "Sipariş durumu"
+
+msgid "What happens to the WooCommerce order at each step. An order that is already paid is never moved back."
+msgstr "Her adımda WooCommerce siparişine ne olacağı. Zaten ödenmiş bir sipariş asla geri alınmaz."
+
+msgid "When the payment is complete"
+msgstr "Ödeme tamamlandığında"
+
+msgid "Default: WooCommerce decides (Processing, or Completed for downloads and virtual products)."
+msgstr "Varsayılan: WooCommerce karar verir (Hazırlanıyor, indirilebilir ve sanal ürünler için Tamamlandı)."
+
+msgid "When a payment is on its way"
+msgstr "Ödeme yoldayken"
+
+msgid "The customer has paid but the network is still confirming it. Default: On hold."
+msgstr "Müşteri ödemeyi yaptı ancak ağ hâlâ onaylıyor. Varsayılan: Beklemede."
+
+msgid "When the time to pay runs out"
+msgstr "Ödeme süresi dolduğunda"
+
+msgid "Nobody paid in time. Default: Cancelled (stock goes back)."
+msgstr "Süresi içinde kimse ödeme yapmadı. Varsayılan: İptal edildi (stok geri döner)."
+
+msgid "When the customer paid too little"
+msgstr "Müşteri eksik ödediğinde"
+
+msgid "Default: On hold, so you can contact the customer."
+msgstr "Varsayılan: Beklemede, böylece müşteriyle iletişime geçebilirsiniz."
+
+msgid "When the payment is cancelled"
+msgstr "Ödeme iptal edildiğinde"
+
+msgid "Default: Cancelled."
+msgstr "Varsayılan: İptal edildi."
+
+msgid "When the payment fails"
+msgstr "Ödeme başarısız olduğunda"
+
+msgid "Rare: Receivify could not complete the payout. Default: Failed."
+msgstr "Nadir: Receivify ödemeyi tamamlayamadı. Varsayılan: Başarısız."
+
+msgid "When to offer crypto"
+msgstr "Kripto ne zaman sunulsun"
+
+msgid "Hide crypto payments for some orders. Leave a box empty to always offer it."
+msgstr "Bazı siparişlerde kripto ödemelerini gizleyin. Her zaman sunmak için bir kutuyu boş bırakın."
+
+msgid "Smallest order total"
+msgstr "En düşük sipariş toplamı"
+
+msgid "No minimum"
+msgstr "Alt sınır yok"
+
+msgid "Hide crypto for orders below this amount, in your store currency, e.g. 5."
+msgstr "Bu tutarın altındaki siparişlerde kriptoyu gizleyin, mağaza para biriminizde, örn. 5."
+
+msgid "Largest order total"
+msgstr "En yüksek sipariş toplamı"
+
+msgid "No maximum"
+msgstr "Üst sınır yok"
+
+msgid "Hide crypto for orders above this amount, e.g. 5000."
+msgstr "Bu tutarın üstündeki siparişlerde kriptoyu gizleyin, örn. 5000."
+
+msgid "Only for these countries"
+msgstr "Yalnızca bu ülkeler için"
+
+msgid "Uses the billing country. Empty = every country."
+msgstr "Fatura ülkesini kullanır. Boş = tüm ülkeler."
+
+msgid "Emails and notes"
+msgstr "E-postalar ve notlar"
+
+msgid "Keep you and your customer informed."
+msgstr "Siz ve müşteriniz bilgilendirilsin."
+
+msgid "Payment details email"
+msgstr "Ödeme ayrıntıları e-postası"
+
+msgid "Email the customer how to pay (coin, amount, address and a payment link) as soon as the order is placed."
+msgstr "Sipariş verilir verilmez müşteriye nasıl ödeme yapacağını (coin, tutar, adres ve ödeme bağlantısı) e-postayla gönderin."
+
+msgid "Default: off. Change its subject under WooCommerce → Settings → Emails → \"Receivify payment instructions\"."
+msgstr "Varsayılan: kapalı. Konusunu WooCommerce → Ayarlar → E-postalar → \"Receivify ödeme talimatları\" altında değiştirebilirsiniz."
+
+msgid "Order notes"
+msgstr "Sipariş notları"
+
+msgid "Add a note to the order for every payment update."
+msgstr "Her ödeme güncellemesi için siparişe bir not ekleyin."
+
+msgid "Default: on. Off = a note only when the order status changes."
+msgstr "Varsayılan: açık. Kapalı = yalnızca sipariş durumu değiştiğinde not."
+
+msgid "Accept a small underpayment"
+msgstr "Küçük eksik ödemeyi kabul et"
+
+msgid "Up to this percentage short still counts as paid (0 to 5, e.g. 0.5 covers a wallet that rounds down). Empty: your Receivify account setting."
+msgstr "Bu yüzdeye kadar eksik ödeme yine ödenmiş sayılır (0 ile 5 arası; ör. 0.5 aşağı yuvarlayan bir cüzdanı karşılar). Boş: Receivify hesap ayarınız."
+
+msgid "Time to pay"
+msgstr "Ödeme süresi"
+
+msgid "minutes"
+msgstr "dakika"
+
+msgid "How long the customer has to send the payment (15 to 1440 minutes). Empty: your Receivify account setting."
+msgstr "Müşterinin ödemeyi göndermek için ne kadar süresi olduğu (15 ile 1440 dakika arası). Boş: Receivify hesap ayarınız."
+
+msgid "Take items out of stock"
+msgstr "Ürünleri stoktan düş"
+
+msgid "When the order is placed"
+msgstr "Sipariş verildiğinde"
+
+msgid "When the payment arrives"
+msgstr "Ödeme geldiğinde"
+
+msgid "Items are reserved straight away. Default."
+msgstr "Ürünler hemen ayrılır. Varsayılan."
+
+msgid "Items stay available until the customer has paid."
+msgstr "Müşteri ödeme yapana kadar ürünler stokta kalır."
+
+msgid "Only for these currencies"
+msgstr "Yalnızca bu para birimleri için"
+
+msgid "For shops with a currency switcher. Empty = every currency."
+msgstr "Para birimi değiştiricisi olan mağazalar için. Boş = tüm para birimleri."
+
+msgid "Only for these shipping methods"
+msgstr "Yalnızca bu kargo yöntemleri için"
+
+msgid "e.g. hide crypto for \"Cash on pickup\". Empty = any shipping method."
+msgstr "örn. \"Mağazadan teslim, kapıda ödeme\" için kriptoyu gizleyin. Boş = tüm kargo yöntemleri."
+
+msgid "Testing and problems"
+msgstr "Test ve sorunlar"
+
+msgid "Switch these on only while you test or when Receivify support asks you to."
+msgstr "Bunları yalnızca test ederken veya Receivify desteği istediğinde açın."
+
+msgid "Test coins"
+msgstr "Test coinleri"
+
+msgid "Offer free test-network coins (Sepolia, Base Sepolia, Polygon Amoy) to logged-in shop managers only."
+msgstr "Ücretsiz test ağı coinlerini (Sepolia, Base Sepolia, Polygon Amoy) yalnızca oturum açmış mağaza yöneticilerine sunun."
+
+msgid "Default: off. Customers never see them. Only works for Receivify test accounts; tick the coins under Coins → group \"Testnet\"."
+msgstr "Varsayılan: kapalı. Müşteriler bunları asla görmez. Yalnızca Receivify test hesaplarında çalışır; coinleri Coinler → \"Testnet\" grubunda işaretleyin."
+
+msgid "Write every Receivify request and update to WooCommerce → Status → Logs (source \"receivify\")."
+msgstr "Her Receivify isteğini ve güncellemesini WooCommerce → Durum → Günlükler'e yazın (kaynak \"receivify\")."
+
+msgid "Default: off. Keys and secrets are never written. Turn it off when you are done."
+msgstr "Varsayılan: kapalı. Anahtarlar ve sırlar asla yazılmaz. İşiniz bitince kapatın."
+
+msgid "Receivify tells this store about payments through a webhook. This shows the last one that arrived."
+msgstr "Receivify bu mağazaya ödemeleri bir webhook ile bildirir. Burada en son gelen gösterilir."
+
+msgid "Last update received"
+msgstr "Son alınan güncelleme"
+
+msgid "Back up or copy settings"
+msgstr "Ayarları yedekleyin veya kopyalayın"
+
+msgid "Save these settings to a file, or copy them to another shop. The API key and secrets are never included."
+msgstr "Bu ayarları bir dosyaya kaydedin veya başka bir mağazaya kopyalayın. API anahtarı ve sırlar asla dahil edilmez."
+
+msgid "Export and import"
+msgstr "Dışa ve içe aktarma"
+
+msgid "For developers"
+msgstr "Geliştiriciler için"
+
+msgid "The payment page sends browser events (receivify:detected, receivify:confirming, receivify:paid, receivify:underpaid, receivify:expired, receivify:cancelled, receivify:wallet_sent, receivify:status) on document. Listen to them from your own theme or analytics code, e.g. document.addEventListener('receivify:paid', e => { /* e.detail */ }). See the plugin README."
+msgstr "Ödeme sayfası, document üzerinde tarayıcı olayları gönderir (receivify:detected, receivify:confirming, receivify:paid, receivify:underpaid, receivify:expired, receivify:cancelled, receivify:wallet_sent, receivify:status). Bunları kendi temanızdan veya analitik kodunuzdan dinleyin, örn. document.addEventListener('receivify:paid', e => { /* e.detail */ }). Eklenti README dosyasına bakın."
+
+msgid "When you delete the plugin"
+msgstr "Eklentiyi sildiğinizde"
+
+msgid "Also delete these Receivify settings."
+msgstr "Bu Receivify ayarlarını da sil."
+
+msgid "Default: off. Orders and their payment details are always kept."
+msgstr "Varsayılan: kapalı. Siparişler ve ödeme ayrıntıları her zaman saklanır."
+
+msgid "Your subscription has renewed. Crypto payments cannot be taken from your wallet automatically, so please pay this renewal yourself using the link below. Your subscription continues as soon as the payment is confirmed."
+msgstr "Aboneliğiniz yenilendi. Kripto ödemeler cüzdanınızdan otomatik olarak çekilemez, bu nedenle lütfen bu yenilemeyi aşağıdaki bağlantıyla kendiniz ödeyin. Ödeme onaylanır onaylanmaz aboneliğiniz devam eder."
+
+msgid "Pay now:"
+msgstr "Şimdi öde:"
+
+msgid "Pay this renewal"
+msgstr "Bu yenilemeyi öde"
+
+msgid "Receivify (Crypto)"
+msgstr "Receivify (Kripto)"
+
+msgid "Accept Bitcoin, USDT, USDC and other crypto via Receivify. Non-custodial."
+msgstr "Receivify ile Bitcoin, USDT, USDC ve diğer kripto paraları kabul edin. Emanet tutmayan (non-custodial)."
+
+#. translators: %s: error message
+msgid "Receivify: could not create the renewal invoice (%s). The customer can still pay from the link in the email."
+msgstr "Receivify: yenileme faturası oluşturulamadı (%s). Müşteri yine de e-postadaki bağlantıdan ödeme yapabilir."
+
+msgid "Receivify: renewal due. Crypto cannot be charged automatically, so the customer was emailed a link to pay this renewal. The order is marked paid when the payment confirms."
+msgstr "Receivify: yenileme zamanı geldi. Kripto otomatik olarak tahsil edilemez, bu yüzden müşteriye bu yenilemeyi ödemesi için e-postayla bir bağlantı gönderildi. Ödeme onaylandığında sipariş ödendi olarak işaretlenir."
+
+msgid "Receivify: renewal due. Crypto cannot be charged automatically, and no renewal email could be sent (check WooCommerce → Settings → Emails). Send the customer the order's payment link."
+msgstr "Receivify: yenileme zamanı geldi. Kripto otomatik olarak tahsil edilemez ve yenileme e-postası gönderilemedi (WooCommerce → Ayarlar → E-postalar bölümünü kontrol edin). Müşteriye siparişin ödeme bağlantısını gönderin."
+
+msgid "This coin isn't available right now, please choose another."
+msgstr "Bu coin şu anda kullanılamıyor, lütfen başka birini seçin."
+
+#. translators: %s: error message
+msgid "Payment error: %s"
+msgstr "Ödeme hatası: %s"
+
+msgid "Pay with"
+msgstr "Şununla öde"
+
+msgid "Please choose one of the listed coins to pay with."
+msgstr "Lütfen ödeme yapmak için listelenen coinlerden birini seçin."
+
+msgid "Search coins or networks…"
+msgstr "Coin veya ağ arayın…"
+
+msgid "Search coins"
+msgstr "Coin ara"
+
+msgid "Select all"
+msgstr "Tümünü seç"
+
+msgid "None"
+msgstr "Hiçbiri"
+
+msgid "needs payout address"
+msgstr "ödeme adresi gerekli"
+
+#. translators: %s: design name
+msgid "Preview %s"
+msgstr "Önizleme %s"
+
+msgid "Test connection"
+msgstr "Bağlantıyı test et"
+
+msgid "Send test webhook"
+msgstr "Test webhook'u gönder"
+
+msgid "Click Save changes first: both buttons use the saved settings. \"Test connection\" checks your API key, secret and coins. \"Send test webhook\" asks Receivify to send a test payment update to this store."
+msgstr "Önce Değişiklikleri kaydet'e tıklayın: her iki düğme de kayıtlı ayarları kullanır. \"Bağlantıyı test et\" API anahtarınızı, sırrınızı ve coinlerinizi kontrol eder. \"Test webhook'u gönder\", Receivify'dan bu mağazaya bir test ödeme güncellemesi göndermesini ister."
+
+msgid "Export settings (JSON)"
+msgstr "Ayarları dışa aktar (JSON)"
+
+msgid "API key and webhook secrets are never exported."
+msgstr "API anahtarı ve webhook sırları asla dışa aktarılmaz."
+
+msgid "Settings JSON to import"
+msgstr "İçe aktarılacak ayarlar JSON'u"
+
+msgid "Paste an exported settings JSON here…"
+msgstr "Dışa aktarılmış ayarlar JSON'unu buraya yapıştırın…"
+
+msgid "Import settings"
+msgstr "Ayarları içe aktar"
+
+msgid "This store is connected. Connect again to replace the saved API key (the old Connect key for this store stops working)."
+msgstr "Bu mağaza bağlı. Kayıtlı API anahtarını değiştirmek için yeniden bağlanın (bu mağazanın eski Bağlan anahtarı çalışmayı bırakır)."
+
+msgid "Your Receivify email"
+msgstr "Receivify e-postanız"
+
+msgid "Connect again"
+msgstr "Yeniden bağlan"
+
+msgid "Connect"
+msgstr "Bağlan"
+
+msgid "6-digit code from the email"
+msgstr "E-postadaki 6 haneli kod"
+
+msgid "6-digit code"
+msgstr "6 haneli kod"
+
+msgid "Two-factor code"
+msgstr "İki adımlı doğrulama kodu"
+
+msgid "Finish connecting"
+msgstr "Bağlanmayı tamamla"
+
+msgid "We email you a one-time code. No account yet? Create one at receivify.io first. The key and secret are sent to this server once over HTTPS and stored in these settings; you can still paste them by hand below."
+msgstr "Size tek kullanımlık bir kod e-postalıyoruz. Henüz hesabınız yok mu? Önce receivify.io adresinde bir hesap oluşturun. Anahtar ve sır bu sunucuya HTTPS üzerinden bir kez gönderilir ve bu ayarlarda saklanır; yine de bunları aşağıya elle yapıştırabilirsiniz."
+
+msgid "Signature valid, processed"
+msgstr "İmza geçerli, işlendi"
+
+msgid "Rejected: bad or missing signature (check the webhook secret and the server clock)"
+msgstr "Reddedildi: hatalı veya eksik imza (webhook sırrını ve sunucu saatini kontrol edin)"
+
+msgid "Rejected: signed, but not a Receivify event"
+msgstr "Reddedildi: imzalı, ancak bir Receivify olayı değil"
+
+msgid "No webhook has reached this store yet."
+msgstr "Bu mağazaya henüz hiçbir webhook ulaşmadı."
+
+#. translators: %s: date and time
+msgid "Last received: %s"
+msgstr "Son alınan: %s"
+
+#. translators: %s: result description
+msgid "Result: %s"
+msgstr "Sonuç: %s"
+
+#. translators: %s: date and time
+msgid "Last valid signature: %s"
+msgstr "Son geçerli imza: %s"
+
+msgid "Network"
+msgstr "Ağ"
+
+msgid "Address"
+msgstr "Adres"
+
+msgid "Set"
+msgstr "Ayarlandı"
+
+#. translators: %s: date and time
+msgid "Change pending until %s"
+msgstr "Değişiklik şu tarihe kadar beklemede: %s"
+
+msgid "Change pending"
+msgstr "Değişiklik beklemede"
+
+msgid "Missing"
+msgstr "Eksik"
+
+msgid "Receivify did not report payout addresses for this account."
+msgstr "Receivify bu hesap için ödeme adreslerini bildirmedi."
+
+#. translators: %s: error message
+msgid "Could not read the payout addresses: %s"
+msgstr "Ödeme adresleri okunamadı: %s"
+
+msgid "No coin is offered at checkout until they can be read again."
+msgstr "Tekrar okunabilene kadar ödeme sayfasında hiçbir coin sunulmaz."
+
+msgid "Change in your Receivify dashboard"
+msgstr "Receivify panelinizde değiştirin"
+
+#. translators: %s: date and time
+msgid "Checked %s"
+msgstr "Kontrol edildi: %s"
+
+msgid "Read-only on purpose. Payout addresses can only be changed in your Receivify dashboard: the API key is stored on this store's server, and anything that can read it must never be able to redirect your funds. Coins without an active payout address are hidden at checkout; if none of your accepted coins has one, Receivify is hidden entirely."
+msgstr "Bilerek salt okunur. Ödeme adresleri yalnızca Receivify panelinizde değiştirilebilir: API anahtarı bu mağazanın sunucusunda saklanır ve onu okuyabilen hiçbir şey paranızı başka yere yönlendirememelidir. Etkin ödeme adresi olmayan coinler ödeme sayfasında gizlenir; kabul ettiğiniz coinlerin hiçbirinde yoksa Receivify tamamen gizlenir."
+
+msgid "Needs fixing"
+msgstr "Düzeltilmesi gerekiyor"
+
+msgid "Receivify settings"
+msgstr "Receivify ayarları"
+
+msgid "Right now:"
+msgstr "Şu anda:"
+
+msgid "More options"
+msgstr "Daha fazla seçenek"
+
+msgid "Not connected"
+msgstr "Bağlı değil"
+
+msgid "Needs webhook secret"
+msgstr "Webhook sırrı gerekli"
+
+msgid "No payout-ready coins"
+msgstr "Ödemeye hazır coin yok"
+
+msgid "Updates failing"
+msgstr "Güncellemeler başarısız"
+
+msgid "on"
+msgstr "açık"
+
+msgid "off"
+msgstr "kapalı"
+
+msgid "Not connected yet. Paste your API key and webhook secret below, then click Save changes."
+msgstr "Henüz bağlı değil. API anahtarınızı ve webhook sırrınızı aşağıya yapıştırın, ardından Değişiklikleri kaydet'e tıklayın."
+
+#. translators: %s: Receivify host, e.g. receivify.io
+msgid "Connected to %s. Customers can pay with crypto."
+msgstr "%s hesabına bağlandı. Müşteriler kripto ile ödeme yapabilir."
+
+#. translators: %s: Receivify host, e.g. receivify.io
+msgid "Connected to %s, but crypto is switched off, so customers do not see it yet."
+msgstr "%s hesabına bağlandı, ancak kripto kapalı olduğu için müşteriler henüz görmüyor."
+
+#. translators: %s: coin name
+msgid "Every order is paid in %s."
+msgstr "Her sipariş %s ile ödenir."
+
+#. translators: %d: number of coins
+msgid "Customers choose from %d coin."
+msgid_plural "Customers choose from %d coins."
+msgstr[0] "Müşteriler %d coin arasından seçim yapar."
+msgstr[1] "Müşteriler %d coin arasından seçim yapar."
+
+#. translators: %d: number of coins
+msgid "%d of them has a payout address and is shown."
+msgid_plural "%d of them have a payout address and are shown."
+msgstr[0] "Bunlardan %d tanesinin ödeme adresi var ve gösteriliyor."
+msgstr[1] "Bunlardan %d tanesinin ödeme adresi var ve gösteriliyor."
+
+msgid "your own page"
+msgstr "kendi sayfanız"
+
+msgid "your thank-you page"
+msgstr "teşekkür sayfanız"
+
+#. translators: 1: design name, 2: "your thank-you page" or "your own page"
+msgid "Customers pay on your store (design \"%1$s\"), then go to %2$s."
+msgstr "Müşteriler mağazanızda ödeme yapar (tasarım \"%1$s\"), sonra şuraya gider: %2$s."
+
+#. translators: %s: "your thank-you page" or "your own page"
+msgid "Customers pay on Receivify's page, then click \"Back to store\" to return to %s."
+msgstr "Müşteriler Receivify'ın sayfasında ödeme yapar, sonra \"Mağazaya dön\" düğmesine tıklayarak şuraya döner: %s."
+
+#. translators: 1: "your thank-you page" or "your own page", 2: seconds
+msgid "Customers pay on Receivify's page and come back to %1$s %2$d second after paying."
+msgid_plural "Customers pay on Receivify's page and come back to %1$s %2$d seconds after paying."
+msgstr[0] "Müşteriler Receivify'ın sayfasında ödeme yapar ve ödemeden %2$d saniye sonra şuraya döner: %1$s."
+msgstr[1] "Müşteriler Receivify'ın sayfasında ödeme yapar ve ödemeden %2$d saniye sonra şuraya döner: %1$s."
+
+msgid "your theme's colours"
+msgstr "temanızın renkleri"
+
+msgid "dark colours"
+msgstr "koyu renkler"
+
+msgid "light or dark colours to match the device"
+msgstr "cihaza uyan açık veya koyu renkler"
+
+msgid "cards"
+msgstr "kartlar"
+
+msgid "a list"
+msgstr "bir liste"
+
+msgid "a dropdown"
+msgstr "bir açılır liste"
+
+#. translators: 1: payment method name, 2: colour description, 3: layout description
+msgid "Shown as \"%1$s\" at checkout, in %2$s, with coins as %3$s."
+msgstr "Ödeme sayfasında \"%1$s\" olarak gösterilir, %2$s ile, coinler %3$s olarak."
+
+msgid "Processing (or Completed for downloads)"
+msgstr "Hazırlanıyor (indirilebilir ürünler için Tamamlandı)"
+
+msgid "when the payment arrives"
+msgstr "ödeme geldiğinde"
+
+msgid "when the order is placed"
+msgstr "sipariş verildiğinde"
+
+#. translators: 1: order status, 2: "when the order is placed" or "when the payment arrives"
+msgid "Paid orders become %1$s. Items leave stock %2$s."
+msgstr "Ödenen siparişler %1$s olur. Ürünler stoktan %2$s düşer."
+
+msgid "Crypto is only offered for some orders (see \"When to offer crypto\")."
+msgstr "Kripto yalnızca bazı siparişler için sunulur (\"Kripto ne zaman sunulsun\" bölümüne bakın)."
+
+msgid "Crypto is offered for every order."
+msgstr "Kripto her sipariş için sunulur."
+
+#. translators: 1: on/off, 2: on/off
+msgid "Debug log is %1$s. Test coins are %2$s."
+msgstr "Hata ayıklama günlüğü: %1$s. Test coinleri: %2$s."
+
+msgid "Crypto is switched on, but there is no API key, so customers cannot pay. To fix it: paste your API key on the Connection tab and click Save changes."
+msgstr "Kripto açık, ancak API anahtarı yok, bu yüzden müşteriler ödeme yapamaz. Düzeltmek için: API anahtarınızı Bağlantı sekmesine yapıştırın ve Değişiklikleri kaydet'e tıklayın."
+
+msgid "The API key does not look right: it should start with rcv_live_. To fix it: copy it again from your Receivify dashboard (Settings → API keys) and paste it on the Connection tab."
+msgstr "API anahtarı doğru görünmüyor: rcv_live_ ile başlamalıdır. Düzeltmek için: Receivify panelinizden (Ayarlar → API anahtarları) tekrar kopyalayıp Bağlantı sekmesine yapıştırın."
+
+msgid "The webhook secret does not look right: it should start with whsec_. To fix it: copy it again from your Receivify dashboard (Webhooks) and paste it on the Connection tab."
+msgstr "Webhook sırrı doğru görünmüyor: whsec_ ile başlamalıdır. Düzeltmek için: Receivify panelinizden (Webhook'lar) tekrar kopyalayıp Bağlantı sekmesine yapıştırın."
+
+msgid "There is no webhook secret, so paid orders will not update by themselves. To fix it: paste the webhook secret from your Receivify dashboard (Webhooks) on the Connection tab."
+msgstr "Webhook sırrı yok, bu yüzden ödenen siparişler kendiliğinden güncellenmez. Düzeltmek için: webhook sırrını Receivify panelinizden (Webhook'lar) kopyalayıp Bağlantı sekmesine yapıştırın."
+
+msgid "You chose \"My own image\" as the icon but gave no image address. To fix it: paste an https image address on the Appearance tab, or choose \"No icon\"."
+msgstr "Simge olarak \"Kendi görselim\" seçtiniz ancak görsel adresi vermediniz. Düzeltmek için: Görünüm sekmesine bir https görsel adresi yapıştırın veya \"Simge yok\" seçeneğini seçin."
+
+msgid "You chose \"A page you choose\" after payment but gave no address, so customers go to your thank-you page. To fix it: paste the page's https address on the Checkout tab."
+msgstr "Ödemeden sonra \"Seçtiğiniz bir sayfa\" seçeneğini seçtiniz ancak adres vermediniz, bu yüzden müşteriler teşekkür sayfanıza gider. Düzeltmek için: sayfanın https adresini Ödeme sayfası sekmesine yapıştırın."
+
+msgid "\"Largest order total\" is smaller than \"Smallest order total\", so crypto is never offered. To fix it: make the largest total bigger, or empty it, on the Order handling tab."
+msgstr "\"En yüksek sipariş toplamı\", \"En düşük sipariş toplamı\"ndan küçük, bu yüzden kripto hiçbir zaman sunulmaz. Düzeltmek için: Sipariş yönetimi sekmesinde en yüksek toplamı büyütün veya boşaltın."
+
+msgid "Crypto is switched on, but none of your accepted coins has a payout address, so it is hidden at checkout. To fix it: add a payout address for at least one coin in your Receivify dashboard, then click Refresh under Connection → \"Where your money goes\"."
+msgstr "Kripto açık, ancak kabul ettiğiniz coinlerin hiçbirinde ödeme adresi yok, bu yüzden ödeme sayfasında gizli. Düzeltmek için: Receivify panelinizde en az bir coin için ödeme adresi ekleyin, ardından Bağlantı → \"Paranızın gittiği yer\" altında Yenile'ye tıklayın."
+
+msgid "Awaiting crypto payment via Receivify."
+msgstr "Receivify ile kripto ödeme bekleniyor."
+
+msgid "No invoice returned."
+msgstr "Fatura döndürülmedi."
+
+#. translators: 1: attempt number, 2: coin
+msgid "Receivify: new payment attempt %1$d (%2$s)."
+msgstr "Receivify: yeni ödeme denemesi %1$d (%2$s)."
+
+msgid "That coin is not available."
+msgstr "Bu coin kullanılamıyor."
+
+msgid "Invalid order."
+msgstr "Geçersiz sipariş."
+
+msgid "This link has expired. Go back and try again."
+msgstr "Bu bağlantının süresi doldu. Geri dönüp tekrar deneyin."
+
+msgid "Please choose one of the listed coins."
+msgstr "Lütfen listelenen coinlerden birini seçin."
+
+msgid "Receivify: the customer started a new payment after the time to pay ran out."
+msgstr "Receivify: müşteri, ödeme süresi dolduktan sonra yeni bir ödeme başlattı."
+
+#. translators: %s: coin, e.g. "Tether USDT — Tron (TRC-20)" translators: %s: coin
+msgid "Pay with %s"
+msgstr "%s ile öde"
+
+msgid "Payment confirmed ✓"
+msgstr "Ödeme onaylandı ✓"
+
+msgid "View your order"
+msgstr "Siparişinizi görüntüleyin"
+
+msgid "Choose how you want to pay"
+msgstr "Nasıl ödeme yapmak istediğinizi seçin"
+
+msgid "Waiting for your payment…"
+msgstr "Ödemeniz bekleniyor…"
+
+msgid "Part of the amount has arrived. Send the rest to the same address."
+msgstr "Tutarın bir kısmı ulaştı. Kalanını aynı adrese gönderin."
+
+msgid "This payment was cancelled."
+msgstr "Bu ödeme iptal edildi."
+
+#. translators: %d: number of confirmations
+msgid "%d confirmation(s)"
+msgstr "%d onay"
+
+#. translators: %s: a clock time, e.g. 14:32
+msgid "Expires at %s"
+msgstr "Bitiş: %s"
+
+msgid "Payment sent, confirming…"
+msgstr "Ödeme gönderildi, onaylanıyor…"
+
+msgid "Transaction"
+msgstr "İşlem"
+
+msgid "View on explorer"
+msgstr "Gezginde görüntüle"
+
+msgid "Waiting for the network to finalise"
+msgstr "Ağın kesinleştirmesi bekleniyor"
+
+#. translators: %s: event name
+msgid "Receivify: payment confirmed on-chain (%s)."
+msgstr "Receivify: ödeme zincir üzerinde onaylandı (%s)."
+
+msgid "Receivify: status set by the plugin's status mapping."
+msgstr "Receivify: durum, eklentinin durum eşlemesiyle ayarlandı."
+
+msgid "Receivify: payment detected, awaiting confirmations. Do not ship yet."
+msgstr "Receivify: ödeme algılandı, onaylar bekleniyor. Henüz kargolamayın."
+
+#. translators: 1: amount received, 2: amount expected (base units)
+msgid "Receivify: underpaid — received %1$s of %2$s base units. Needs a human."
+msgstr "Receivify: eksik ödeme — %2$s temel birimden %1$s alındı. İlgilenilmesi gerekiyor."
+
+#. translators: 1: invoice id, 2: what happened (expired, cancelled, failed)
+msgid "Receivify: an earlier payment attempt (%1$s) %2$s — ignored, a newer attempt is active."
+msgstr "Receivify: önceki bir ödeme denemesi (%1$s) %2$s — yok sayıldı, daha yeni bir deneme etkin."
+
+msgid "Receivify: invoice expired unpaid."
+msgstr "Receivify: fatura ödenmeden süresi doldu."
+
+msgid "Receivify: invoice cancelled unpaid."
+msgstr "Receivify: fatura ödenmeden iptal edildi."
+
+msgid "Receivify: settlement failed — needs review."
+msgstr "Receivify: uzlaşma başarısız oldu — inceleme gerekiyor."
+
+msgid "Pay with Bitcoin or another cryptocurrency."
+msgstr "Bitcoin veya başka bir kripto para birimiyle ödeyin."
+
+msgid "Please choose a coin to pay with."
+msgstr "Lütfen ödeme yapmak için bir coin seçin."
+
+msgid "Receivify payment instructions"
+msgstr "Receivify ödeme talimatları"
+
+msgid "Sent to the customer when a Receivify crypto invoice is created, if \"Payment instructions email\" is on in the Receivify gateway settings."
+msgstr "Bir Receivify kripto faturası oluşturulduğunda müşteriye gönderilir; Receivify ödeme yöntemi ayarlarında \"Ödeme ayrıntıları e-postası\" açıksa."
+
+msgid "How to pay for order {order_number}"
+msgstr "{order_number} numaralı sipariş için nasıl ödeme yapılır"
+
+msgid "Your crypto payment details"
+msgstr "Kripto ödeme bilgileriniz"
+
+#. translators: 1: required PHP version, 2: current PHP version
+msgid "PHP %1$s or newer (this server runs %2$s)."
+msgstr "PHP %1$s veya üstü (bu sunucu %2$s çalıştırıyor)."
+
+#. translators: 1: required WordPress version, 2: current version
+msgid "WordPress %1$s or newer (this site runs %2$s)."
+msgstr "WordPress %1$s veya üstü (bu site %2$s çalıştırıyor)."
+
+msgid "WooCommerce, installed and active."
+msgstr "WooCommerce, kurulu ve etkin."
+
+#. translators: 1: required WooCommerce version, 2: current version
+msgid "WooCommerce %1$s or newer (this site runs %2$s)."
+msgstr "WooCommerce %1$s veya üstü (bu site %2$s çalıştırıyor)."
+
+msgid "Receivify Payments is inactive. It needs:"
+msgstr "Receivify Payments devre dışı. Şunlara ihtiyaç duyar:"
+
+#. translators: %s: order number
+msgid "Thanks for your order %s. To complete it, send the exact amount below."
+msgstr "Siparişiniz için teşekkürler %s. Tamamlamak için aşağıdaki tutarı tam olarak gönderin."
+
+msgid "Coin"
+msgstr "Coin"
+
+msgid "Amount"
+msgstr "Tutar"
+
+msgid "Pay before"
+msgstr "Son ödeme zamanı"
+
+msgid "Send on the network shown only, and send exactly this amount: network fees are on top. After the time above this address is no longer watched."
+msgstr "Yalnızca gösterilen ağda gönderin ve tam olarak bu tutarı gönderin: ağ ücretleri ayrıca eklenir. Yukarıdaki sürenin ardından bu adres artık izlenmez."
+
+msgid "Payment page:"
+msgstr "Ödeme sayfası:"
+
+msgid "Open the payment page (QR code and live status)"
+msgstr "Ödeme sayfasını açın (QR kodu ve canlı durum)"
+
+#. translators: 1: coin symbol, 2: network name
+msgid "Send %1$s on the %2$s network only. Coins sent on another network are lost."
+msgstr "%1$s birimini yalnızca %2$s ağında gönderin. Başka bir ağda gönderilen coinler kaybolur."
+
+msgid "Payment QR code"
+msgstr "Ödeme QR kodu"
+
+msgid "QR code unavailable. Copy the payment address instead."
+msgstr "QR kodu kullanılamıyor. Bunun yerine ödeme adresini kopyalayın."
+
+msgid "Pay with wallet"
+msgstr "Cüzdanla öde"
+
+msgid "Open in wallet"
+msgstr "Cüzdanda aç"
+
+msgid "View the address on a block explorer"
+msgstr "Adresi bir blok gezgininde görüntüleyin"
+
+msgid "Pay with a different coin"
+msgstr "Farklı bir coinle öde"
+
+msgid "This payment window has closed"
+msgstr "Bu ödeme penceresi kapandı"
+
+msgid "Do not send funds to the address shown before — it is no longer watched. Start a new payment for this order instead."
+msgstr "Daha önce gösterilen adrese para göndermeyin — artık izlenmiyor. Bunun yerine bu sipariş için yeni bir ödeme başlatın."
+
+msgid "Start a new payment"
+msgstr "Yeni ödeme başlat"
+
+msgid "Choose a coin…"
+msgstr "Bir coin seçin…"
+
+msgid "Choose another coin. Don't send to the previous address."
+msgstr "Başka bir coin seçin. Önceki adrese göndermeyin."
+
+msgid "The previous payment window closed. Do not send funds to its address — start a new payment below."
+msgstr "Önceki ödeme penceresi kapandı. Adresine para göndermeyin — aşağıdan yeni bir ödeme başlatın."
+
+msgid "Crypto payments are temporarily unavailable. Please try again shortly or contact us."
+msgstr "Kripto ödemeleri geçici olarak kullanılamıyor. Lütfen kısa süre sonra tekrar deneyin veya bizimle iletişime geçin."
+
+msgid "Continue to payment"
+msgstr "Ödemeye devam et"
+
+msgid "Your crypto payment for this order is still open."
+msgstr "Bu sipariş için kripto ödemeniz hâlâ açık."
+
+msgid "amount"
+msgstr "tutar"
+
+msgid "address"
+msgstr "adres"
+
+msgid "View on a block explorer"
+msgstr "Blok gezgininde görüntüle"
+
+msgid "Payment received"
+msgstr "Ödeme alındı"
+
+msgid "Taking you to your order…"
+msgstr "Siparişinize yönlendiriliyorsunuz…"
+
+msgid "send on this network only"
+msgstr "yalnızca bu ağda gönderin"
+
+msgid "Show QR code"
+msgstr "QR kodunu göster"
+
+msgid "Explorer"
+msgstr "Gezgin"
+
+msgid "Different coin"
+msgstr "Farklı coin"
+
+msgid "Payment received."
+msgstr "Ödeme alındı."
+
+msgid "Do not send funds to the address shown before — it is no longer watched."
+msgstr "Daha önce gösterilen adrese para göndermeyin — artık izlenmiyor."
+
+#. translators: %s: order number
+msgid "Order #%s"
+msgstr "Sipariş #%s"
+
+msgid "Order summary"
+msgstr "Sipariş özeti"
+
+msgid "Shipping"
+msgstr "Kargo"
+
+msgid "Tax"
+msgstr "Vergi"
+
+msgid "Total"
+msgstr "Toplam"
+
+msgid "Amount due"
+msgstr "Ödenecek tutar"
+
+msgid "To address"
+msgstr "Alıcı adres"
+
+msgid "Expires"
+msgstr "Bitiş"
+
+msgid "Payment received. Taking you to your order…"
+msgstr "Ödeme alındı. Siparişinize yönlendiriliyorsunuz…"
+
+msgid "Void"
+msgstr "Geçersiz"
+
+msgid "You pay"
+msgstr "Ödeyeceğiniz tutar"
+
+msgid "Block explorer"
+msgstr "Blok gezgini"
+
+msgid "Send the payment"
+msgstr "Ödemeyi gönderin"
+
+msgid "Confirming on the network"
+msgstr "Ağda onaylanıyor"
+
+msgid "Once your payment is seen, it is confirmed automatically."
+msgstr "Ödemeniz görüldüğünde otomatik olarak onaylanır."

@@ -1,0 +1,1866 @@
+# Receivify Payments translation (zh_CN). Distributed under the GPLv2 or later license, like the plugin.
+msgid ""
+msgstr "Project-Id-Version: Receivify Payments 1.7.0\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nLanguage: zh_CN\nPlural-Forms: nplurals=1; plural=(0);\nX-Domain: receivify-payments\n"
+
+msgid "Payment emails to your customers"
+msgstr "发送给客户的付款邮件"
+
+msgid "Your branding instead of Receivify's"
+msgstr "使用您自己的品牌,而不是 Receivify 的"
+
+msgid "Emails from your own domain"
+msgstr "使用您自己域名发送邮件"
+
+#. translators: %s: fee, e.g. "1%"
+msgid "%s fee"
+msgstr "%s 费率"
+
+#. translators: 1: amount in dollars, 2: lower fee, e.g. "0.65%"
+msgid "%1$s more this month for %2$s."
+msgstr "本月多 %1$s,费率为 %2$s。"
+
+msgid "Progress to the next fee level"
+msgstr "距离下一个费率等级的进度"
+
+#. translators: %s: number of credits
+msgid "Credits left: %s"
+msgstr "剩余额度:%s"
+
+msgid "Unlocked"
+msgstr "已解锁"
+
+msgid "Locked"
+msgstr "未解锁"
+
+msgid "Progress"
+msgstr "进度"
+
+msgid "Settings"
+msgstr "设置"
+
+msgid "How to unlock"
+msgstr "如何解锁"
+
+#. translators: 1: number of networks ready, 2: number of networks without an address
+msgid "%1$d networks ready, %2$d without an address"
+msgstr "%1$d 个网络已就绪,%2$d 个尚无地址"
+
+#. translators: %d: number of held payments
+msgid "%d payment is held until you confirm a payout address."
+msgid_plural "%d payments are held until you confirm a payout address."
+msgstr[0] "有 %d 笔付款正在等待您确认收款地址。"
+
+msgid "Payouts"
+msgstr "收款"
+
+#. translators: %s: date and time
+msgid "Last update sent %s"
+msgstr "最近一次更新发送于 %s"
+
+#. translators: %s: date and time
+msgid "No update sent yet"
+msgstr "尚未发送任何更新"
+
+#. translators: %d: failed deliveries in the last 24 hours
+msgid "Failing: %d failed in the last 24 hours. Check the webhook secret on this page and the webhook address in your dashboard."
+msgstr "异常:过去 24 小时内有 %d 次发送失败。请检查本页的 webhook 密钥和您仪表板中的 webhook 地址。"
+
+msgid "Payment updates"
+msgstr "付款更新"
+
+#. translators: 1: number of payments, 2: volume in dollars
+msgid "%1$s payments, %2$s in the last 30 days"
+msgstr "%1$s 笔付款,近 30 天 %2$s"
+
+#. translators: %s: date and time
+msgid "Last payment %s"
+msgstr "最近一笔付款 %s"
+
+msgid "Activity"
+msgstr "动态"
+
+msgid "Open"
+msgstr "打开"
+
+msgid "Dashboard"
+msgstr "仪表板"
+
+msgid "Payout addresses"
+msgstr "收款地址"
+
+msgid "Plan and billing"
+msgstr "套餐与账单"
+
+msgid "Webhooks"
+msgstr "Webhooks"
+
+msgid "Customer emails"
+msgstr "客户邮件"
+
+msgid "Refresh"
+msgstr "刷新"
+
+#. translators: %d: number of coins selected
+msgid "%d selected"
+msgstr "已选择 %d 个"
+
+msgid "Testing…"
+msgstr "正在测试…"
+
+msgid "Sending…"
+msgstr "正在发送…"
+
+msgid "Importing…"
+msgstr "正在导入…"
+
+msgid "Request failed. Check your connection and try again."
+msgstr "请求失败。请检查网络连接后重试。"
+
+msgid "Replace the current non-secret settings with the imported ones?"
+msgstr "要用导入的设置替换当前的非保密设置吗?"
+
+msgid "Sections"
+msgstr "分区"
+
+msgid "No coin matches."
+msgstr "没有匹配的币种。"
+
+msgid "Refreshing…"
+msgstr "正在刷新…"
+
+msgid "Connecting…"
+msgstr "正在连接…"
+
+msgid "Your session expired. Reload the page and try again."
+msgstr "您的会话已过期。请重新加载页面后重试。"
+
+msgid "You are not allowed to do this."
+msgstr "您无权执行此操作。"
+
+msgid "Save an API key first."
+msgstr "请先保存 API 密钥。"
+
+msgid "The API key does not look like rcv_live_… — check it was pasted whole."
+msgstr "API 密钥看起来不像 rcv_live_… — 请确认已完整粘贴。"
+
+#. translators: %s: error message from Receivify
+msgid "Account: %s"
+msgstr "账户:%s"
+
+#. translators: 1: account email, 2: currency code, 3: fee percentage
+msgid "Connected to %1$s (display currency %2$s, fee %3$s)."
+msgstr "已连接到 %1$s(显示货币 %2$s,费率 %3$s)。"
+
+msgid "Could not read the live coin list (GET /api/v1/assets)."
+msgstr "无法读取实时币种列表(GET /api/v1/assets)。"
+
+#. translators: 1: number of coins, 2: comma-separated coin names
+msgid "%1$d accepted coin(s) can settle now: %2$s"
+msgstr "%1$d 个已接受的币种现在可以结算:%2$s"
+
+#. translators: %s: comma-separated coin names
+msgid "Hidden from customers (your account cannot settle them right now): %s"
+msgstr "已对客户隐藏(您的账户目前无法结算这些币种):%s"
+
+msgid "No webhook secret saved: orders will never be marked paid."
+msgstr "未保存 webhook 密钥:订单将永远不会被标记为已付款。"
+
+msgid "The webhook secret does not look like whsec_… (32 characters after the prefix)."
+msgstr "webhook 密钥看起来不像 whsec_…(前缀之后应有 32 个字符)。"
+
+msgid "Webhook secret format looks right."
+msgstr "webhook 密钥格式看起来正确。"
+
+msgid "The previous webhook secret does not look like whsec_…."
+msgstr "旧的 webhook 密钥看起来不像 whsec_…。"
+
+#. translators: %s: webhook URL
+msgid "Webhook URL to register in Receivify: %s"
+msgstr "请在 Receivify 中注册的 Webhook 地址:%s"
+
+#. translators: %s: webhook URL
+msgid "Register %s as a webhook endpoint in Receivify first, then try again."
+msgstr "请先在 Receivify 中将 %s 注册为 webhook 端点,然后重试。"
+
+#. translators: %d: HTTP status
+msgid "Delivered: your store answered HTTP %d."
+msgstr "已送达:您的商店返回了 HTTP %d。"
+
+msgid "Your store answered 401 (bad signature): the saved webhook secret does not match the account's, or the server clock is more than 5 minutes off."
+msgstr "您的商店返回了 401(签名错误):已保存的 webhook 密钥与账户的不一致,或服务器时钟相差超过 5 分钟。"
+
+#. translators: %s: HTTP status or error
+msgid "Not delivered: %s."
+msgstr "未送达:%s。"
+
+msgid "Receivify sent nothing."
+msgstr "Receivify 没有发送任何内容。"
+
+msgid "Enter the email address of your Receivify account."
+msgstr "请输入您的 Receivify 账户的邮箱地址。"
+
+msgid "Connect needs an https Receivify address (More options → Receivify address)."
+msgstr "连接需要 https 开头的 Receivify 地址(更多选项 → Receivify 地址)。"
+
+msgid "Unreadable response from Receivify."
+msgstr "无法读取 Receivify 的响应。"
+
+#. translators: %s: email address
+msgid "If %s has a Receivify account, a 6-digit code is on its way. Enter it below (it expires in 10 minutes)."
+msgstr "如果 %s 拥有 Receivify 账户,一个 6 位验证码已在发送途中。请在下方输入(10 分钟内有效)。"
+
+msgid "That attempt expired. Click Connect again."
+msgstr "该次尝试已过期。请再次点击“连接”。"
+
+msgid "Enter the 6-digit code from the email."
+msgstr "请输入邮件中的 6 位验证码。"
+
+msgid "This account uses two-factor sign-in: also enter a code from your authenticator app."
+msgstr "此账户启用了双重验证:请同时输入验证器应用中的验证码。"
+
+#. translators: %s: account email
+msgid "Connected to %s. The API key and webhook secret are saved. Reloading…"
+msgstr "已连接到 %s。API 密钥和 webhook 密钥已保存。正在重新加载…"
+
+msgid "Receivify is hidden at checkout."
+msgstr "Receivify 在结账页已隐藏。"
+
+msgid "Customers cannot pay because none of your accepted coins has a payout address. To fix it: add a payout address for at least one coin in your Receivify dashboard (for safety it cannot be changed from the store), then click Refresh in Receivify settings → Connection → \"Where your money goes\"."
+msgstr "客户无法付款,因为您接受的币种中没有任何一个设置了收款地址。解决方法:在 Receivify 仪表板中至少为一种币种添加收款地址(出于安全考虑,无法在商店中修改),然后在 Receivify 设置 → 连接 →“资金去向”中点击“刷新”。"
+
+msgid "Open the Receivify dashboard"
+msgstr "打开 Receivify 仪表板"
+
+msgid "Open Receivify settings"
+msgstr "打开 Receivify 设置"
+
+msgid "The Receivify gateway is not loaded."
+msgstr "Receivify 支付网关未加载。"
+
+msgid "Sample product"
+msgstr "示例商品"
+
+msgid "Another sample"
+msgstr "另一个示例"
+
+#. translators: %s: design name
+msgid "Preview: %s"
+msgstr "预览:%s"
+
+msgid "Preview controls"
+msgstr "预览控制"
+
+msgid "Preview (your theme's header and footer will surround this on the real page)"
+msgstr "预览(在真实页面上,您主题的页眉和页脚会环绕在此内容周围)"
+
+msgid "Design"
+msgstr "设计"
+
+msgid "State"
+msgstr "状态"
+
+msgid "Waiting"
+msgstr "等待中"
+
+msgid "Wallet sent"
+msgstr "钱包已发送"
+
+msgid "Confirming"
+msgstr "确认中"
+
+msgid "Paid"
+msgstr "已付款"
+
+msgid "Expired"
+msgstr "已过期"
+
+msgid "Sample data only. Nothing is sent to Receivify; do not pay the sample address."
+msgstr "仅为示例数据。不会向 Receivify 发送任何内容;请勿向示例地址付款。"
+
+msgid "That is not valid JSON."
+msgstr "这不是有效的 JSON。"
+
+#. translators: %d: number of settings
+msgid "%d settings imported. Reloading…"
+msgstr "已导入 %d 项设置。正在重新加载…"
+
+msgid "Not reported by this Receivify version"
+msgstr "此版本的 Receivify 未报告"
+
+msgid "Yes"
+msgstr "是"
+
+msgid "No"
+msgstr "否"
+
+msgid "Plugin version"
+msgstr "插件版本"
+
+msgid "Settings version"
+msgstr "设置版本"
+
+msgid "Enabled"
+msgstr "已启用"
+
+msgid "API URL"
+msgstr "API 地址"
+
+msgid "API key saved"
+msgstr "API 密钥已保存"
+
+msgid "Webhook secret"
+msgstr "Webhook 密钥"
+
+msgid "Saved, format OK"
+msgstr "已保存,格式正确"
+
+msgid "Saved, format WRONG"
+msgstr "已保存,格式错误"
+
+msgid "Webhook URL"
+msgstr "Webhook 地址"
+
+msgid "Last webhook received"
+msgstr "最近收到的 webhook"
+
+msgid "Never"
+msgstr "从未"
+
+msgid "Last webhook result"
+msgstr "最近的 webhook 结果"
+
+msgid "Checkout display"
+msgstr "结账显示"
+
+msgid "Payment page design"
+msgstr "付款页面设计"
+
+msgid "Return after payment"
+msgstr "付款后跳转"
+
+msgid "Button only"
+msgstr "仅按钮"
+
+msgid "Payout-ready coins"
+msgstr "可收款的币种"
+
+msgid "Accepted coins"
+msgstr "已接受的币种"
+
+msgid "Sandbox (testnet coins)"
+msgstr "沙盒(测试网币种)"
+
+msgid "Debug log"
+msgstr "调试日志"
+
+msgid "HPOS (custom order tables) in use"
+msgstr "正在使用 HPOS(自定义订单表)"
+
+msgid "Store token"
+msgstr "商店令牌"
+
+msgid "Receivify"
+msgstr "Receivify"
+
+#. translators: %d: HTTP status code
+msgid "Receivify returned HTTP %d."
+msgstr "Receivify 返回了 HTTP %d。"
+
+msgid "Popular"
+msgstr "热门"
+
+msgid "Stablecoins"
+msgstr "稳定币"
+
+msgid "Bitcoin & payments coins"
+msgstr "比特币与支付类币种"
+
+msgid "Ethereum & L2 native"
+msgstr "以太坊及 L2 原生币"
+
+msgid "DeFi & other tokens"
+msgstr "DeFi 及其他代币"
+
+msgid "Wrapped & bridged"
+msgstr "封装与跨链币"
+
+msgid "Meme"
+msgstr "Meme 币"
+
+msgid "Testnet (sandbox)"
+msgstr "测试网(沙盒)"
+
+msgid "Original"
+msgstr "原版"
+
+msgid "The standard page: QR code next to the amount and address. Default."
+msgstr "标准页面:二维码位于金额和地址旁边。默认。"
+
+msgid "Classic card"
+msgstr "经典卡片"
+
+msgid "One centred box: QR code on top, amount and address below."
+msgstr "一个居中的框:二维码在上,金额和地址在下。"
+
+msgid "Split"
+msgstr "分栏"
+
+msgid "Order summary on the left, payment on the right. Stacks on narrow screens."
+msgstr "左侧为订单摘要,右侧为付款。在窄屏上会上下堆叠。"
+
+msgid "Receipt"
+msgstr "收据"
+
+msgid "Looks like a paper receipt listing the order and the amount to pay."
+msgstr "外观像纸质收据,列出订单和应付金额。"
+
+msgid "Steps"
+msgstr "步骤"
+
+msgid "Shows the payment as three steps: Send, Confirming, Paid."
+msgstr "将付款显示为三个步骤:发送、确认中、已付款。"
+
+msgid "Compact"
+msgstr "紧凑"
+
+msgid "Small and tidy, for narrow themes. The QR code opens when tapped."
+msgstr "小巧整洁,适合较窄的主题。点按后展开二维码。"
+
+#. translators: 1: transaction id, 2: amount and coin, e.g. "25.123 USDC", 3: network, e.g. "Base"
+msgid "Receivify: payment transaction %1$s (%2$s on %3$s)."
+msgstr "Receivify:付款交易 %1$s(%2$s,网络:%3$s)。"
+
+msgid "View on the block explorer"
+msgstr "在区块浏览器中查看"
+
+msgid "Receivify payment"
+msgstr "Receivify 付款"
+
+msgid "No payment recorded yet. Details appear here when Receivify reports the payment."
+msgstr "尚无付款记录。Receivify 报告付款后,详情会显示在此处。"
+
+msgid "Order total (locked)"
+msgstr "订单总额(已锁定)"
+
+#. translators: 1: amount and coin, e.g. "25.123 USDC", 2: network, e.g. "Base"
+msgid "Crypto amount"
+msgstr "加密货币金额"
+
+#. translators: 1: amount and coin, e.g. "25.123 USDC", 2: network, e.g. "Base"
+msgid "%1$s on %2$s"
+msgstr "%1$s,网络:%2$s"
+
+msgid "Received"
+msgstr "已收到"
+
+msgid "Status"
+msgstr "状态"
+
+msgid "Paid at"
+msgstr "付款时间"
+
+msgid "Transactions"
+msgstr "交易"
+
+msgid "Forwarded to the store"
+msgstr "已转入商店"
+
+msgid "Each order gets its own deposit address, so every payment can be matched to its order. Receivify then forwards the payment to the store's wallet automatically; the forward transaction is shown here once it is sent."
+msgstr "每个订单都有各自的充值地址,因此每笔付款都能与订单对应。Receivify 随后会自动将付款转入商店的钱包;转账交易发出后会显示在此处。"
+
+msgid "Each order gets its own deposit address, so every payment is matched to its order. Receivify forwards it to your wallet automatically; the forward transaction appears here once it is sent."
+msgstr "每个订单都有各自的充值地址,因此每笔付款都能与订单对应。Receivify 会自动将其转入您的钱包;转账交易发出后会显示在此处。"
+
+msgid "No transaction seen yet."
+msgstr "尚未看到任何交易。"
+
+msgid "Copied"
+msgstr "已复制"
+
+msgid "Copy"
+msgstr "复制"
+
+msgid "Awaiting payment"
+msgstr "等待付款"
+
+msgid "Payment detected, confirming"
+msgstr "已检测到付款,确认中"
+
+msgid "Underpaid"
+msgstr "少付"
+
+msgid "Cancelled"
+msgstr "已取消"
+
+msgid "Failed"
+msgstr "失败"
+
+#. translators: 1: confirmations so far, 2: confirmations needed
+msgid "Confirmed"
+msgstr "已确认"
+
+#. translators: 1: confirmations so far, 2: confirmations needed translators: 1: confirmations so far, 2: confirmations needed. Keep %1$d and %2$d.
+msgid "%1$d of %2$d confirmations"
+msgstr "%1$d / %2$d 次确认"
+
+#. translators: %s: the missing amount, e.g. "0.5 USDC ($0.50)"
+msgid "Underpaid: %s short."
+msgstr "少付:差 %s。"
+
+#. translators: %s: the extra amount, e.g. "0.5 USDC ($0.50)"
+msgid "Overpaid: %s extra."
+msgstr "多付:多 %s。"
+
+msgid "No API key saved."
+msgstr "未保存 API 密钥。"
+
+msgid "Do not change the status (note only)"
+msgstr "不更改状态(仅添加备注)"
+
+msgid "WooCommerce default (Processing, or Completed for virtual/downloadable orders)"
+msgstr "WooCommerce 默认(处理中;虚拟/可下载商品订单为已完成)"
+
+msgctxt "Order status"
+msgid "Processing"
+msgstr "处理中"
+
+msgctxt "Order status"
+msgid "Completed"
+msgstr "已完成"
+
+msgctxt "Order status"
+msgid "On hold"
+msgstr "暂挂"
+
+msgctxt "Order status"
+msgid "Failed"
+msgstr "失败"
+
+msgctxt "Order status"
+msgid "Cancelled"
+msgstr "已取消"
+
+msgid "Connection"
+msgstr "连接"
+
+msgid "Coins"
+msgstr "币种"
+
+msgid "Checkout"
+msgstr "结账"
+
+msgid "Appearance"
+msgstr "外观"
+
+msgid "Order handling"
+msgstr "订单处理"
+
+msgid "Advanced"
+msgstr "高级"
+
+msgid "Your Receivify account"
+msgstr "您的 Receivify 账户"
+
+msgid "Click Connect and sign in with your email and a one-time code: the API key and webhook secret are created and saved for you. Or paste them from your Receivify dashboard, click Save changes, then click Test connection."
+msgstr "点击“连接”,使用邮箱和一次性验证码登录:API 密钥和 webhook 密钥会自动创建并保存。或者从 Receivify 仪表板粘贴它们,点击“保存更改”,然后点击“测试连接”。"
+
+msgid "Offer crypto at checkout"
+msgstr "在结账时提供加密货币付款"
+
+msgid "Customers see \"Pay with crypto\" as a payment option."
+msgstr "客户会在付款方式中看到“使用加密货币付款”。"
+
+msgid "Default: off. Turn it on once Test connection says everything is OK."
+msgstr "默认:关闭。“测试连接”显示一切正常后再开启。"
+
+msgid "Connect this store"
+msgstr "连接此商店"
+
+msgid "API key"
+msgstr "API 密钥"
+
+msgid "Starts with rcv_live_. Find it in your Receivify dashboard under Settings → API keys. It stays on your server and is never shown to customers."
+msgstr "以 rcv_live_ 开头。可在 Receivify 仪表板的 设置 → API 密钥 中找到。它保存在您的服务器上,绝不会显示给客户。"
+
+#. translators: %s: this store's webhook address
+msgid "Starts with whsec_. Lets this store check that payment updates really come from Receivify. In your Receivify dashboard, add a webhook for this address: %s"
+msgstr "以 whsec_ 开头。让此商店核实付款更新确实来自 Receivify。请在 Receivify 仪表板中为此地址添加一个 webhook:%s"
+
+msgid "Starts with whsec_. Lets this store check that payment updates really come from Receivify."
+msgstr "以 whsec_ 开头。让此商店核实付款更新确实来自 Receivify。"
+
+msgid "Check the connection"
+msgstr "检查连接"
+
+msgid "Account summary"
+msgstr "账户摘要"
+
+msgid "Where your money goes"
+msgstr "资金去向"
+
+msgid "Each coin is paid out to the address you set in your Receivify dashboard. Coins without an address are hidden from customers."
+msgstr "每种币种都会付款到您在 Receivify 仪表板中设置的地址。没有地址的币种会对客户隐藏。"
+
+msgid "Receivify address"
+msgstr "Receivify 地址"
+
+msgid "Only change this if Receivify gave you a different address. Must start with https:// and be a public address. Default: https://receivify.io"
+msgstr "仅当 Receivify 提供了其他地址时才需更改。地址必须以 https:// 开头且可公开访问。默认:https://receivify.io"
+
+msgid "Old webhook secret (while switching)"
+msgstr "旧 webhook 密钥(切换期间)"
+
+msgid "Only for the 24 hours after you create a new webhook secret: paste the old one here so payments already under way still update. Empty it afterwards."
+msgstr "仅在创建新 webhook 密钥后的 24 小时内使用:在此粘贴旧密钥,以便已在进行中的付款仍能更新。之后请清空。"
+
+msgid "Which coins you accept"
+msgstr "您接受哪些币种"
+
+msgid "Tick the coins customers can pay with. A coin marked \"needs payout address\" stays hidden until you add an address for it in Receivify."
+msgstr "勾选客户可用于付款的币种。标有“需要收款地址”的币种在您于 Receivify 中为其添加地址之前会保持隐藏。"
+
+msgid "How customers pick a coin"
+msgstr "客户如何选择币种"
+
+msgid "Customers choose"
+msgstr "客户自行选择"
+
+msgid "One coin only"
+msgstr "仅一种币种"
+
+msgid "They pick from the coins you tick below. Recommended."
+msgstr "客户从下方勾选的币种中选择。推荐。"
+
+msgid "No choice: every order is paid in the one coin you pick."
+msgstr "无需选择:每个订单都用您选定的这一种币种支付。"
+
+msgid "The one coin"
+msgstr "唯一的币种"
+
+msgid "Every order is paid in this coin. Default: Bitcoin."
+msgstr "每个订单都用此币种支付。默认:Bitcoin。"
+
+msgid "Each coin on its network, in groups. Coins your Receivify account cannot accept right now are hidden from customers automatically."
+msgstr "每种币种按其网络分组显示。您的 Receivify 账户目前无法接受的币种会自动对客户隐藏。"
+
+msgid "Where customers pay"
+msgstr "客户在哪里付款"
+
+msgid "Choose whether customers pay on Receivify's secure page or stay on your store."
+msgstr "选择客户在 Receivify 的安全页面付款,还是留在您的商店。"
+
+msgid "On Receivify's page"
+msgstr "在 Receivify 的页面"
+
+msgid "On your store"
+msgstr "在您的商店"
+
+msgid "Customers go to a secure Receivify page to pay, then come back to your store. Default."
+msgstr "客户前往 Receivify 的安全页面付款,然后返回您的商店。默认。"
+
+msgid "Customers stay on your site and pay on your order page instead of going to Receivify."
+msgstr "客户留在您的网站,在订单页面付款,而不是前往 Receivify。"
+
+msgid "WooCommerce order summary above the payment"
+msgstr "付款上方的 WooCommerce 订单摘要"
+
+msgid "Hide it"
+msgstr "隐藏"
+
+msgid "Show it as cards"
+msgstr "以卡片显示"
+
+msgid "WooCommerce's own list (order number, date, total, payment method) is hidden, because the payment box already shows the order. Default."
+msgstr "WooCommerce 自带的列表(订单号、日期、总额、付款方式)已隐藏,因为付款框已显示订单信息。默认。"
+
+msgid "Shows that list as a neat row of labelled cards in your theme's style, above the payment box."
+msgstr "将该列表以整齐排列的带标签卡片显示在付款框上方,样式与您的主题一致。"
+
+msgid "How the payment page looks when customers pay on your store. It sits inside your theme, between your own header and footer."
+msgstr "客户在您的商店付款时,付款页面的外观。它位于您的主题内,处于您自己的页眉和页脚之间。"
+
+msgid "Pick a card, then Save changes. \"Preview\" opens a sample with made-up data in a new tab. Colours and texts come from the Appearance tab. Default: Original."
+msgstr "选择一个卡片,然后点击“保存更改”。“预览”会在新标签页中打开使用虚构数据的示例。颜色和文字来自“外观”选项卡。默认:原版。"
+
+msgid "After payment"
+msgstr "付款后"
+
+msgid "Where customers end up once they have paid."
+msgstr "客户付款完成后的去向。"
+
+msgid "Back to your store after"
+msgstr "付款后返回商店,延迟"
+
+msgid "seconds"
+msgstr "秒"
+
+msgid "On Receivify's page, the \"Paid\" message shows this long before customers are sent back automatically. 0 = show a \"Back to store\" button instead. Default: 3 seconds."
+msgstr "在 Receivify 的页面上,“已付款”消息会显示这么久,然后自动将客户送回。0 = 改为显示“返回商店”按钮。默认:3 秒。"
+
+msgid "Page they come back to"
+msgstr "返回的页面"
+
+msgid "Your thank-you page"
+msgstr "您的感谢页面"
+
+msgid "A page you choose"
+msgstr "您选择的页面"
+
+msgid "WooCommerce's normal \"Order received\" page. Default."
+msgstr "WooCommerce 常规的“已收到订单”页面。默认。"
+
+msgid "Any https page on your site, e.g. a special thank-you page."
+msgstr "您网站上的任意 https 页面,例如专门的感谢页面。"
+
+msgid "Your page's address"
+msgstr "页面地址"
+
+msgid "e.g. https://yourshop.com/thanks/?order={order}. {order} becomes the order number and {key} the order key. Must start with https://."
+msgstr "例如 https://yourshop.com/thanks/?order={order}。{order} 会变为订单号,{key} 会变为订单密钥。必须以 https:// 开头。"
+
+msgid "Live status"
+msgstr "实时状态"
+
+msgid "Extra detail on the payment page on your store while the customer waits for their payment to go through. Only when customers pay on your store."
+msgstr "客户在您的商店等待付款完成时,付款页面上显示的额外详情。仅在客户于您的商店付款时有效。"
+
+msgid "Transaction ID"
+msgstr "交易 ID"
+
+msgid "Show the transaction ID once payment is seen."
+msgstr "看到付款后显示交易 ID。"
+
+msgid "A short version of the ID with a Copy button and a \"View on explorer\" link, so customers can see their payment on the network. Default: off."
+msgstr "显示 ID 的简短形式,附带“复制”按钮和“在浏览器中查看”链接,让客户可以在网络上查看自己的付款。默认:关闭。"
+
+msgid "Progress bar"
+msgstr "进度条"
+
+msgid "Show a confirmations progress bar."
+msgstr "显示确认进度条。"
+
+msgid "e.g. \"2 of 6 confirmations\". For networks that finalise instead of counting (Ethereum, Solana, Tron…) it shows \"Waiting for the network to finalise\". Default: off."
+msgstr "例如“2 / 6 次确认”。对于采用最终确定而非计数的网络(Ethereum、Solana、Tron…),会显示“正在等待网络最终确定”。默认:关闭。"
+
+msgid "Celebrate when paid"
+msgstr "付款成功时的庆祝效果"
+
+msgid "Nothing"
+msgstr "无"
+
+msgid "Confetti"
+msgstr "彩纸"
+
+msgid "Checkmark"
+msgstr "对勾"
+
+msgid "Just the \"Payment received\" message. Default."
+msgstr "仅显示“已收到付款”消息。默认。"
+
+msgid "A short burst of confetti (a checkmark for customers who prefer less motion)."
+msgstr "短暂的彩纸效果(偏好减少动态效果的客户则显示对勾)。"
+
+msgid "A green tick that draws itself."
+msgstr "一个自动绘制的绿色对勾。"
+
+msgid "You can use {confirmations}, {required} and {txid}. Empty = the standard text."
+msgstr "可使用 {confirmations}、{required} 和 {txid}。留空 = 使用标准文字。"
+
+msgid "Message: payment seen"
+msgstr "消息:已看到付款"
+
+msgid "Payment detected — waiting for confirmations."
+msgstr "已检测到付款 — 等待确认。"
+
+#. translators: %s: the list of placeholders
+msgid "Shown as soon as the payment appears on the network. %s"
+msgstr "付款一出现在网络上就会显示。%s"
+
+msgid "Message: confirming"
+msgstr "消息:确认中"
+
+#. translators: %s: the list of placeholders
+msgid "Shown once it has at least one confirmation, e.g. \"Confirming: {confirmations} of {required}\". %s"
+msgstr "获得至少一次确认后显示,例如“确认中:{confirmations} / {required}”。%s"
+
+msgid "Message: paid"
+msgstr "消息:已付款"
+
+msgid "Payment received! Taking you to your order…"
+msgstr "已收到付款!正在带您前往订单…"
+
+#. translators: %s: the list of placeholders
+msgid "Shown when the payment is complete. %s"
+msgstr "付款完成时显示。%s"
+
+msgid "Message: time ran out"
+msgstr "消息:已超时"
+
+msgid "This payment window has closed."
+msgstr "此付款窗口已关闭。"
+
+#. translators: %s: the list of placeholders
+msgid "Shown when nobody paid in time. %s"
+msgstr "在无人按时付款时显示。%s"
+
+msgid "At checkout"
+msgstr "结账时"
+
+msgid "What customers see in your list of payment methods."
+msgstr "客户在付款方式列表中看到的内容。"
+
+msgid "Name at checkout"
+msgstr "结账时的名称"
+
+msgid "Pay with crypto"
+msgstr "使用加密货币付款"
+
+msgid "The name of this payment option, e.g. \"Pay with crypto\". Default: Pay with crypto."
+msgstr "此付款选项的名称,例如“使用加密货币付款”。默认:使用加密货币付款。"
+
+msgid "Text under the name"
+msgstr "名称下方的文字"
+
+msgid "Pay with Bitcoin, USDT, USDC or another cryptocurrency."
+msgstr "使用 Bitcoin、USDT、USDC 或其他加密货币付款。"
+
+msgid "One short sentence customers see when they choose crypto."
+msgstr "客户选择加密货币时看到的一句简短说明。"
+
+msgid "Icon next to the name"
+msgstr "名称旁的图标"
+
+msgid "No icon"
+msgstr "无图标"
+
+msgid "Coin logos"
+msgstr "币种徽标"
+
+msgid "My own image"
+msgstr "我自己的图片"
+
+msgid "Just the name. Default."
+msgstr "仅显示名称。默认。"
+
+msgid "Small logos of the first coins you accept."
+msgstr "显示您接受的前几种币种的小徽标。"
+
+msgid "An image from a web address."
+msgstr "来自网址的图片。"
+
+msgid "Image address"
+msgstr "图片地址"
+
+msgid "An https image about 24 pixels high, e.g. one from your Media Library."
+msgstr "高度约 24 像素的 https 图片,例如来自您媒体库的图片。"
+
+msgid "Order button text"
+msgstr "下单按钮文字"
+
+msgid "Place order"
+msgstr "提交订单"
+
+msgid "Text on the order button when crypto is chosen, e.g. \"Continue to payment\". Empty keeps \"Place order\"."
+msgstr "选择加密货币时下单按钮上的文字,例如“继续付款”。留空则保持“提交订单”。"
+
+msgid "Colours"
+msgstr "颜色"
+
+msgid "By default everything uses your theme's font and colours. Set a colour only to change it."
+msgstr "默认情况下,一切都使用您主题的字体和颜色。仅在想更改时才设置颜色。"
+
+msgid "Light or dark"
+msgstr "浅色或深色"
+
+msgid "Match my theme"
+msgstr "与我的主题一致"
+
+msgid "Dark"
+msgstr "深色"
+
+msgid "Follow the device"
+msgstr "跟随设备"
+
+msgid "Uses your theme's colours. Best for most shops. Default."
+msgstr "使用您主题的颜色。适合大多数商店。默认。"
+
+msgid "Dark boxes with light text, for dark themes."
+msgstr "深色背景配浅色文字,适用于深色主题。"
+
+msgid "Dark when the customer's phone or computer is set to dark mode."
+msgstr "当客户的手机或电脑设为深色模式时使用深色。"
+
+msgid "Main colour"
+msgstr "主色"
+
+msgid "Buttons and the chosen coin, e.g. your brand colour #2271b1. Button text turns black or white by itself so it stays readable. Empty = theme default."
+msgstr "按钮和所选币种的颜色,例如您的品牌色 #2271b1。按钮文字会自动变为黑色或白色以保持清晰。留空 = 主题默认。"
+
+msgid "Text colour"
+msgstr "文字颜色"
+
+msgid "Empty = your theme's text colour."
+msgstr "留空 = 使用您主题的文字颜色。"
+
+msgid "Background colour"
+msgstr "背景颜色"
+
+msgid "Behind the coin list and payment page. Empty = no background of its own."
+msgstr "币种列表和付款页面的背景。留空 = 不设自己的背景。"
+
+msgid "Coin list"
+msgstr "币种列表"
+
+msgid "How the coins look when customers choose one."
+msgstr "客户选择币种时的显示方式。"
+
+msgid "Layout"
+msgstr "布局"
+
+msgid "Cards"
+msgstr "卡片"
+
+msgid "List"
+msgstr "列表"
+
+msgid "Dropdown"
+msgstr "下拉菜单"
+
+msgid "A grid of coin cards. Default."
+msgstr "币种卡片网格。默认。"
+
+msgid "One coin per row."
+msgstr "每行一种币种。"
+
+msgid "A single dropdown, saves space."
+msgstr "单个下拉菜单,节省空间。"
+
+msgid "Show logos next to coins."
+msgstr "在币种旁显示徽标。"
+
+msgid "Default: on."
+msgstr "默认:开启。"
+
+msgid "Network marks"
+msgstr "网络标记"
+
+msgid "Show a small network mark on tokens, e.g. the Tron mark on USDT, so customers pick the right network."
+msgstr "在代币上显示小的网络标记,例如 USDT 上的 Tron 标记,方便客户选对网络。"
+
+msgid "Full coin names"
+msgstr "完整币种名称"
+
+msgid "Show the full name under the symbol, e.g. \"Tether\" under USDT."
+msgstr "在符号下方显示全名,例如 USDT 下方显示“Tether”。"
+
+msgid "Default: off."
+msgstr "默认:关闭。"
+
+msgid "Coin groups"
+msgstr "币种分组"
+
+msgid "Sort coins into groups such as Popular and Stablecoins."
+msgstr "将币种分为“热门”和“稳定币”等组。"
+
+msgid "Default: off. A search box appears by itself when more than 8 coins are shown."
+msgstr "默认:关闭。显示的币种超过 8 种时,会自动出现搜索框。"
+
+msgid "Payment page"
+msgstr "付款页面"
+
+msgid "What the payment page on your store shows (only when customers pay on your store, see the Checkout tab)."
+msgstr "您商店中的付款页面显示的内容(仅在客户于您的商店付款时有效,参见“结账”选项卡)。"
+
+msgid "QR code"
+msgstr "二维码"
+
+msgid "Show a QR code customers can scan with their wallet app."
+msgstr "显示可供客户用钱包应用扫描的二维码。"
+
+msgid "Copy buttons"
+msgstr "复制按钮"
+
+msgid "Show \"Copy\" buttons next to the amount and address."
+msgstr "在金额和地址旁显示“复制”按钮。"
+
+msgid "Time limit"
+msgstr "时间限制"
+
+msgid "Show how long the customer has left to pay."
+msgstr "显示客户还剩多少时间付款。"
+
+msgid "Show the time limit as"
+msgstr "时间限制显示为"
+
+msgid "Countdown"
+msgstr "倒计时"
+
+msgid "Clock time"
+msgstr "时钟时间"
+
+msgid "Both"
+msgstr "两者"
+
+msgid "e.g. 14:59 left. Default."
+msgstr "例如剩余 14:59。默认。"
+
+msgid "e.g. \"Expires at 14:32\"."
+msgstr "例如“到期时间 14:32”。"
+
+msgid "The countdown and the clock time."
+msgstr "同时显示倒计时和时钟时间。"
+
+msgid "Show \"Waiting for payment\", \"Confirming…\" and \"Paid\" as it happens."
+msgstr "实时显示“等待付款”“确认中…”和“已付款”。"
+
+msgid "\"Open in wallet\" link"
+msgstr "“在钱包中打开”链接"
+
+msgid "Show a link that opens the customer's wallet app with the payment filled in."
+msgstr "显示一个链接,可打开客户的钱包应用并自动填好付款信息。"
+
+msgid "Block explorer link"
+msgstr "区块浏览器链接"
+
+msgid "Show a link to view the payment address on a public block explorer."
+msgstr "显示一个链接,可在公共区块浏览器上查看付款地址。"
+
+msgid "Text"
+msgstr "文字"
+
+msgid "Your own wording. Leave a box empty to use the standard text, translated into the customer's language."
+msgstr "使用您自己的措辞。将输入框留空则使用标准文字,并会翻译为客户的语言。"
+
+msgid "Payment page heading"
+msgstr "付款页面标题"
+
+msgid "Pay with {coin}"
+msgstr "使用 {coin} 付款"
+
+msgid "e.g. \"Pay {amount} {symbol} for order {order}\". You can use {coin}, {symbol}, {amount} and {order}."
+msgstr "例如“为订单 {order} 支付 {amount} {symbol}”。可使用 {coin}、{symbol}、{amount} 和 {order}。"
+
+msgid "Payment instructions"
+msgstr "付款说明"
+
+msgid "Send exactly this amount. Network fees are on top."
+msgstr "请准确发送此金额。网络手续费另计。"
+
+msgid "Shown under the amount. Same {placeholders} as the heading. Simple HTML such as <strong> is allowed."
+msgstr "显示在金额下方。与标题使用相同的 {placeholders}。允许使用 <strong> 等简单 HTML。"
+
+msgid "Thank-you page message"
+msgstr "感谢页面消息"
+
+msgid "Extra text on the \"Order received\" page for crypto orders, e.g. \"Thanks! Your order {order} ships today.\" Empty = nothing extra."
+msgstr "加密货币订单在“已收到订单”页面上的额外文字,例如“谢谢!您的订单 {order} 今天发货。”留空 = 不显示额外内容。"
+
+msgid "Corner roundness"
+msgstr "圆角大小"
+
+msgid "pixels"
+msgstr "像素"
+
+msgid "0 = square corners, 32 = very round. Empty = 10 pixels."
+msgstr "0 = 直角,32 = 非常圆。留空 = 10 像素。"
+
+msgid "Text size"
+msgstr "文字大小"
+
+msgid "Smaller (90%)"
+msgstr "更小(90%)"
+
+msgid "Same as my theme (100%)"
+msgstr "与我的主题相同(100%)"
+
+msgid "Larger (110%)"
+msgstr "更大(110%)"
+
+msgid "Largest (125%)"
+msgstr "最大(125%)"
+
+msgid "Default: same as your theme."
+msgstr "默认:与您的主题相同。"
+
+msgid "Order status"
+msgstr "订单状态"
+
+msgid "What happens to the WooCommerce order at each step. An order that is already paid is never moved back."
+msgstr "每个步骤对 WooCommerce 订单的处理。已付款的订单不会被退回。"
+
+msgid "When the payment is complete"
+msgstr "付款完成时"
+
+msgid "Default: WooCommerce decides (Processing, or Completed for downloads and virtual products)."
+msgstr "默认:由 WooCommerce 决定(处理中;下载和虚拟商品为已完成)。"
+
+msgid "When a payment is on its way"
+msgstr "付款正在进行时"
+
+msgid "The customer has paid but the network is still confirming it. Default: On hold."
+msgstr "客户已付款,但网络仍在确认中。默认:暂挂。"
+
+msgid "When the time to pay runs out"
+msgstr "付款时间用尽时"
+
+msgid "Nobody paid in time. Default: Cancelled (stock goes back)."
+msgstr "无人按时付款。默认:已取消(库存会恢复)。"
+
+msgid "When the customer paid too little"
+msgstr "客户少付时"
+
+msgid "Default: On hold, so you can contact the customer."
+msgstr "默认:暂挂,以便您联系客户。"
+
+msgid "When the payment is cancelled"
+msgstr "付款被取消时"
+
+msgid "Default: Cancelled."
+msgstr "默认:已取消。"
+
+msgid "When the payment fails"
+msgstr "付款失败时"
+
+msgid "Rare: Receivify could not complete the payout. Default: Failed."
+msgstr "罕见情况:Receivify 无法完成收款转账。默认:失败。"
+
+msgid "When to offer crypto"
+msgstr "何时提供加密货币付款"
+
+msgid "Hide crypto payments for some orders. Leave a box empty to always offer it."
+msgstr "对某些订单隐藏加密货币付款。将输入框留空则始终提供。"
+
+msgid "Smallest order total"
+msgstr "最低订单总额"
+
+msgid "No minimum"
+msgstr "无最低限额"
+
+msgid "Hide crypto for orders below this amount, in your store currency, e.g. 5."
+msgstr "低于此金额(以您的商店货币计)的订单将隐藏加密货币付款,例如 5。"
+
+msgid "Largest order total"
+msgstr "最高订单总额"
+
+msgid "No maximum"
+msgstr "无最高限额"
+
+msgid "Hide crypto for orders above this amount, e.g. 5000."
+msgstr "高于此金额的订单将隐藏加密货币付款,例如 5000。"
+
+msgid "Only for these countries"
+msgstr "仅限这些国家/地区"
+
+msgid "Uses the billing country. Empty = every country."
+msgstr "使用账单国家/地区。留空 = 所有国家/地区。"
+
+msgid "Emails and notes"
+msgstr "邮件和备注"
+
+msgid "Keep you and your customer informed."
+msgstr "让您和您的客户随时了解情况。"
+
+msgid "Payment details email"
+msgstr "付款详情邮件"
+
+msgid "Email the customer how to pay (coin, amount, address and a payment link) as soon as the order is placed."
+msgstr "下单后立即通过邮件告知客户如何付款(币种、金额、地址和付款链接)。"
+
+msgid "Default: off. Change its subject under WooCommerce → Settings → Emails → \"Receivify payment instructions\"."
+msgstr "默认:关闭。可在 WooCommerce → 设置 → 邮件 →“Receivify 付款说明”下修改其主题。"
+
+msgid "Order notes"
+msgstr "订单备注"
+
+msgid "Add a note to the order for every payment update."
+msgstr "为每次付款更新在订单中添加一条备注。"
+
+msgid "Default: on. Off = a note only when the order status changes."
+msgstr "默认:开启。关闭 = 仅在订单状态变化时添加备注。"
+
+msgid "Accept a small underpayment"
+msgstr "接受少量少付"
+
+msgid "Up to this percentage short still counts as paid (0 to 5, e.g. 0.5 covers a wallet that rounds down). Empty: your Receivify account setting."
+msgstr "少付不超过此百分比仍视为已付款(0 到 5,例如 0.5 可覆盖向下取整的钱包)。留空:使用您的 Receivify 账户设置。"
+
+msgid "Time to pay"
+msgstr "付款时限"
+
+msgid "minutes"
+msgstr "分钟"
+
+msgid "How long the customer has to send the payment (15 to 1440 minutes). Empty: your Receivify account setting."
+msgstr "客户发送付款的时间(15 到 1440 分钟)。留空:使用您的 Receivify 账户设置。"
+
+msgid "Take items out of stock"
+msgstr "扣减库存"
+
+msgid "When the order is placed"
+msgstr "下单时"
+
+msgid "When the payment arrives"
+msgstr "付款到账时"
+
+msgid "Items are reserved straight away. Default."
+msgstr "商品会立即被保留。默认。"
+
+msgid "Items stay available until the customer has paid."
+msgstr "在客户付款之前,商品仍可购买。"
+
+msgid "Only for these currencies"
+msgstr "仅限这些货币"
+
+msgid "For shops with a currency switcher. Empty = every currency."
+msgstr "适用于带有货币切换器的商店。留空 = 所有货币。"
+
+msgid "Only for these shipping methods"
+msgstr "仅限这些配送方式"
+
+msgid "e.g. hide crypto for \"Cash on pickup\". Empty = any shipping method."
+msgstr "例如对“到店自提付现”隐藏加密货币。留空 = 任何配送方式。"
+
+msgid "Testing and problems"
+msgstr "测试与问题"
+
+msgid "Switch these on only while you test or when Receivify support asks you to."
+msgstr "仅在测试时或 Receivify 支持团队要求时才开启这些选项。"
+
+msgid "Test coins"
+msgstr "测试币"
+
+msgid "Offer free test-network coins (Sepolia, Base Sepolia, Polygon Amoy) to logged-in shop managers only."
+msgstr "仅向已登录的商店管理员提供免费的测试网币种(Sepolia、Base Sepolia、Polygon Amoy)。"
+
+msgid "Default: off. Customers never see them. Only works for Receivify test accounts; tick the coins under Coins → group \"Testnet\"."
+msgstr "默认:关闭。客户永远看不到它们。仅适用于 Receivify 测试账户;请在 币种 → “测试网”分组中勾选币种。"
+
+msgid "Write every Receivify request and update to WooCommerce → Status → Logs (source \"receivify\")."
+msgstr "将每个 Receivify 请求和更新写入 WooCommerce → 状态 → 日志(来源“receivify”)。"
+
+msgid "Default: off. Keys and secrets are never written. Turn it off when you are done."
+msgstr "默认:关闭。密钥和机密绝不会被写入。完成后请关闭。"
+
+msgid "Receivify tells this store about payments through a webhook. This shows the last one that arrived."
+msgstr "Receivify 通过 webhook 将付款情况通知此商店。此处显示最近收到的一条。"
+
+msgid "Last update received"
+msgstr "最近收到的更新"
+
+msgid "Back up or copy settings"
+msgstr "备份或复制设置"
+
+msgid "Save these settings to a file, or copy them to another shop. The API key and secrets are never included."
+msgstr "将这些设置保存为文件,或复制到另一家商店。API 密钥和机密绝不会包含在内。"
+
+msgid "Export and import"
+msgstr "导出和导入"
+
+msgid "For developers"
+msgstr "面向开发者"
+
+msgid "The payment page sends browser events (receivify:detected, receivify:confirming, receivify:paid, receivify:underpaid, receivify:expired, receivify:cancelled, receivify:wallet_sent, receivify:status) on document. Listen to them from your own theme or analytics code, e.g. document.addEventListener('receivify:paid', e => { /* e.detail */ }). See the plugin README."
+msgstr "付款页面会在 document 上发出浏览器事件(receivify:detected、receivify:confirming、receivify:paid、receivify:underpaid、receivify:expired、receivify:cancelled、receivify:wallet_sent、receivify:status)。您可以在自己的主题或分析代码中监听它们,例如 document.addEventListener('receivify:paid', e => { /* e.detail */ })。请参阅插件的 README。"
+
+msgid "When you delete the plugin"
+msgstr "删除插件时"
+
+msgid "Also delete these Receivify settings."
+msgstr "同时删除这些 Receivify 设置。"
+
+msgid "Default: off. Orders and their payment details are always kept."
+msgstr "默认:关闭。订单及其付款详情始终会保留。"
+
+msgid "Your subscription has renewed. Crypto payments cannot be taken from your wallet automatically, so please pay this renewal yourself using the link below. Your subscription continues as soon as the payment is confirmed."
+msgstr "您的订阅已续期。加密货币付款无法从您的钱包自动扣取,因此请通过下方链接自行支付本次续订。付款确认后,您的订阅将立即继续。"
+
+msgid "Pay now:"
+msgstr "立即付款:"
+
+msgid "Pay this renewal"
+msgstr "支付本次续订"
+
+msgid "Receivify (Crypto)"
+msgstr "Receivify(加密货币)"
+
+msgid "Accept Bitcoin, USDT, USDC and other crypto via Receivify. Non-custodial."
+msgstr "通过 Receivify 接受 Bitcoin、USDT、USDC 和其他加密货币。非托管。"
+
+#. translators: %s: error message
+msgid "Receivify: could not create the renewal invoice (%s). The customer can still pay from the link in the email."
+msgstr "Receivify:无法创建续订发票(%s)。客户仍可通过邮件中的链接付款。"
+
+msgid "Receivify: renewal due. Crypto cannot be charged automatically, so the customer was emailed a link to pay this renewal. The order is marked paid when the payment confirms."
+msgstr "Receivify:续订到期。无法自动收取加密货币,因此已通过邮件向客户发送了支付本次续订的链接。付款确认后订单将被标记为已付款。"
+
+msgid "Receivify: renewal due. Crypto cannot be charged automatically, and no renewal email could be sent (check WooCommerce → Settings → Emails). Send the customer the order's payment link."
+msgstr "Receivify:续订到期。无法自动收取加密货币,且无法发送续订邮件(请检查 WooCommerce → 设置 → 邮件)。请将订单的付款链接发送给客户。"
+
+msgid "This coin isn't available right now, please choose another."
+msgstr "此币种目前不可用,请选择其他币种。"
+
+#. translators: %s: error message
+msgid "Payment error: %s"
+msgstr "付款错误:%s"
+
+msgid "Pay with"
+msgstr "使用以下方式付款"
+
+msgid "Please choose one of the listed coins to pay with."
+msgstr "请从列出的币种中选择一种来付款。"
+
+msgid "Search coins or networks…"
+msgstr "搜索币种或网络…"
+
+msgid "Search coins"
+msgstr "搜索币种"
+
+msgid "Select all"
+msgstr "全选"
+
+msgid "None"
+msgstr "无"
+
+msgid "needs payout address"
+msgstr "需要收款地址"
+
+#. translators: %s: design name
+msgid "Preview %s"
+msgstr "预览 %s"
+
+msgid "Test connection"
+msgstr "测试连接"
+
+msgid "Send test webhook"
+msgstr "发送测试 webhook"
+
+msgid "Click Save changes first: both buttons use the saved settings. \"Test connection\" checks your API key, secret and coins. \"Send test webhook\" asks Receivify to send a test payment update to this store."
+msgstr "请先点击“保存更改”:两个按钮都使用已保存的设置。“测试连接”会检查您的 API 密钥、密钥和币种。“发送测试 webhook”会请求 Receivify 向此商店发送一条测试付款更新。"
+
+msgid "Export settings (JSON)"
+msgstr "导出设置(JSON)"
+
+msgid "API key and webhook secrets are never exported."
+msgstr "API 密钥和 webhook 密钥绝不会被导出。"
+
+msgid "Settings JSON to import"
+msgstr "要导入的设置 JSON"
+
+msgid "Paste an exported settings JSON here…"
+msgstr "在此粘贴导出的设置 JSON…"
+
+msgid "Import settings"
+msgstr "导入设置"
+
+msgid "This store is connected. Connect again to replace the saved API key (the old Connect key for this store stops working)."
+msgstr "此商店已连接。再次连接将替换已保存的 API 密钥(此商店旧的连接密钥将失效)。"
+
+msgid "Your Receivify email"
+msgstr "您的 Receivify 邮箱"
+
+msgid "Connect again"
+msgstr "重新连接"
+
+msgid "Connect"
+msgstr "连接"
+
+msgid "6-digit code from the email"
+msgstr "邮件中的 6 位验证码"
+
+msgid "6-digit code"
+msgstr "6 位验证码"
+
+msgid "Two-factor code"
+msgstr "双重验证码"
+
+msgid "Finish connecting"
+msgstr "完成连接"
+
+msgid "We email you a one-time code. No account yet? Create one at receivify.io first. The key and secret are sent to this server once over HTTPS and stored in these settings; you can still paste them by hand below."
+msgstr "我们会向您发送一次性验证码。还没有账户?请先在 receivify.io 创建。密钥和机密会通过 HTTPS 一次性发送到此服务器并存储在这些设置中;您仍可在下方手动粘贴。"
+
+msgid "Signature valid, processed"
+msgstr "签名有效,已处理"
+
+msgid "Rejected: bad or missing signature (check the webhook secret and the server clock)"
+msgstr "已拒绝:签名错误或缺失(请检查 webhook 密钥和服务器时钟)"
+
+msgid "Rejected: signed, but not a Receivify event"
+msgstr "已拒绝:已签名,但不是 Receivify 事件"
+
+msgid "No webhook has reached this store yet."
+msgstr "尚无 webhook 到达此商店。"
+
+#. translators: %s: date and time
+msgid "Last received: %s"
+msgstr "最近收到:%s"
+
+#. translators: %s: result description
+msgid "Result: %s"
+msgstr "结果:%s"
+
+#. translators: %s: date and time
+msgid "Last valid signature: %s"
+msgstr "最近一次有效签名:%s"
+
+msgid "Network"
+msgstr "网络"
+
+msgid "Address"
+msgstr "地址"
+
+msgid "Set"
+msgstr "已设置"
+
+#. translators: %s: date and time
+msgid "Change pending until %s"
+msgstr "更改将于 %s 前保持待处理"
+
+msgid "Change pending"
+msgstr "更改待处理"
+
+msgid "Missing"
+msgstr "缺失"
+
+msgid "Receivify did not report payout addresses for this account."
+msgstr "Receivify 未报告此账户的收款地址。"
+
+#. translators: %s: error message
+msgid "Could not read the payout addresses: %s"
+msgstr "无法读取收款地址:%s"
+
+msgid "No coin is offered at checkout until they can be read again."
+msgstr "在能再次读取之前,结账时不会提供任何币种。"
+
+msgid "Change in your Receivify dashboard"
+msgstr "请在您的 Receivify 仪表板中更改"
+
+#. translators: %s: date and time
+msgid "Checked %s"
+msgstr "已于 %s 检查"
+
+msgid "Read-only on purpose. Payout addresses can only be changed in your Receivify dashboard: the API key is stored on this store's server, and anything that can read it must never be able to redirect your funds. Coins without an active payout address are hidden at checkout; if none of your accepted coins has one, Receivify is hidden entirely."
+msgstr "特意设为只读。收款地址只能在您的 Receivify 仪表板中更改:API 密钥存储在此商店的服务器上,任何能读取它的人都绝不应能改变您资金的去向。没有有效收款地址的币种会在结账时隐藏;如果您接受的币种都没有地址,Receivify 将被完全隐藏。"
+
+msgid "Needs fixing"
+msgstr "需要处理"
+
+msgid "Receivify settings"
+msgstr "Receivify 设置"
+
+msgid "Right now:"
+msgstr "当前状态:"
+
+msgid "More options"
+msgstr "更多选项"
+
+msgid "Not connected"
+msgstr "未连接"
+
+msgid "Needs webhook secret"
+msgstr "需要 webhook 密钥"
+
+msgid "No payout-ready coins"
+msgstr "没有可收款的币种"
+
+msgid "Updates failing"
+msgstr "更新失败"
+
+msgid "on"
+msgstr "开"
+
+msgid "off"
+msgstr "关"
+
+msgid "Not connected yet. Paste your API key and webhook secret below, then click Save changes."
+msgstr "尚未连接。请在下方粘贴您的 API 密钥和 webhook 密钥,然后点击“保存更改”。"
+
+#. translators: %s: Receivify host, e.g. receivify.io
+msgid "Connected to %s. Customers can pay with crypto."
+msgstr "已连接到 %s。客户可以使用加密货币付款。"
+
+#. translators: %s: Receivify host, e.g. receivify.io
+msgid "Connected to %s, but crypto is switched off, so customers do not see it yet."
+msgstr "已连接到 %s,但加密货币付款已关闭,因此客户暂时看不到。"
+
+#. translators: %s: coin name
+msgid "Every order is paid in %s."
+msgstr "每个订单都用 %s 支付。"
+
+#. translators: %d: number of coins
+msgid "Customers choose from %d coin."
+msgid_plural "Customers choose from %d coins."
+msgstr[0] "客户可从 %d 种币种中选择。"
+
+#. translators: %d: number of coins
+msgid "%d of them has a payout address and is shown."
+msgid_plural "%d of them have a payout address and are shown."
+msgstr[0] "其中 %d 种已有收款地址并会显示。"
+
+msgid "your own page"
+msgstr "您自己的页面"
+
+msgid "your thank-you page"
+msgstr "您的感谢页面"
+
+#. translators: 1: design name, 2: "your thank-you page" or "your own page"
+msgid "Customers pay on your store (design \"%1$s\"), then go to %2$s."
+msgstr "客户在您的商店付款(设计“%1$s”),然后前往%2$s。"
+
+#. translators: %s: "your thank-you page" or "your own page"
+msgid "Customers pay on Receivify's page, then click \"Back to store\" to return to %s."
+msgstr "客户在 Receivify 的页面付款,然后点击“返回商店”回到%s。"
+
+#. translators: 1: "your thank-you page" or "your own page", 2: seconds
+msgid "Customers pay on Receivify's page and come back to %1$s %2$d second after paying."
+msgid_plural "Customers pay on Receivify's page and come back to %1$s %2$d seconds after paying."
+msgstr[0] "客户在 Receivify 的页面付款,付款后 %2$d 秒返回%1$s。"
+
+msgid "your theme's colours"
+msgstr "您主题的颜色"
+
+msgid "dark colours"
+msgstr "深色"
+
+msgid "light or dark colours to match the device"
+msgstr "与设备匹配的浅色或深色"
+
+msgid "cards"
+msgstr "卡片"
+
+msgid "a list"
+msgstr "列表"
+
+msgid "a dropdown"
+msgstr "下拉菜单"
+
+#. translators: 1: payment method name, 2: colour description, 3: layout description
+msgid "Shown as \"%1$s\" at checkout, in %2$s, with coins as %3$s."
+msgstr "结账时显示为“%1$s”,颜色为%2$s,币种以%3$s显示。"
+
+msgid "Processing (or Completed for downloads)"
+msgstr "处理中(下载商品为已完成)"
+
+msgid "when the payment arrives"
+msgstr "付款到账时"
+
+msgid "when the order is placed"
+msgstr "下单时"
+
+#. translators: 1: order status, 2: "when the order is placed" or "when the payment arrives"
+msgid "Paid orders become %1$s. Items leave stock %2$s."
+msgstr "已付款订单变为“%1$s”。商品在%2$s扣减库存。"
+
+msgid "Crypto is only offered for some orders (see \"When to offer crypto\")."
+msgstr "仅对部分订单提供加密货币付款(参见“何时提供加密货币付款”)。"
+
+msgid "Crypto is offered for every order."
+msgstr "对每个订单都提供加密货币付款。"
+
+#. translators: 1: on/off, 2: on/off
+msgid "Debug log is %1$s. Test coins are %2$s."
+msgstr "调试日志:%1$s。测试币:%2$s。"
+
+msgid "Crypto is switched on, but there is no API key, so customers cannot pay. To fix it: paste your API key on the Connection tab and click Save changes."
+msgstr "加密货币付款已开启,但没有 API 密钥,客户无法付款。解决方法:在“连接”选项卡中粘贴您的 API 密钥并点击“保存更改”。"
+
+msgid "The API key does not look right: it should start with rcv_live_. To fix it: copy it again from your Receivify dashboard (Settings → API keys) and paste it on the Connection tab."
+msgstr "API 密钥看起来不对:应以 rcv_live_ 开头。解决方法:从您的 Receivify 仪表板(设置 → API 密钥)重新复制,并粘贴到“连接”选项卡中。"
+
+msgid "The webhook secret does not look right: it should start with whsec_. To fix it: copy it again from your Receivify dashboard (Webhooks) and paste it on the Connection tab."
+msgstr "webhook 密钥看起来不对:应以 whsec_ 开头。解决方法:从您的 Receivify 仪表板(Webhooks)重新复制,并粘贴到“连接”选项卡中。"
+
+msgid "There is no webhook secret, so paid orders will not update by themselves. To fix it: paste the webhook secret from your Receivify dashboard (Webhooks) on the Connection tab."
+msgstr "没有 webhook 密钥,因此已付款的订单不会自动更新。解决方法:将 Receivify 仪表板(Webhooks)中的 webhook 密钥粘贴到“连接”选项卡中。"
+
+msgid "You chose \"My own image\" as the icon but gave no image address. To fix it: paste an https image address on the Appearance tab, or choose \"No icon\"."
+msgstr "您选择了“我自己的图片”作为图标,但没有提供图片地址。解决方法:在“外观”选项卡中粘贴一个 https 图片地址,或选择“无图标”。"
+
+msgid "You chose \"A page you choose\" after payment but gave no address, so customers go to your thank-you page. To fix it: paste the page's https address on the Checkout tab."
+msgstr "您选择了付款后跳转到“您选择的页面”,但没有提供地址,因此客户会前往您的感谢页面。解决方法:在“结账”选项卡中粘贴该页面的 https 地址。"
+
+msgid "\"Largest order total\" is smaller than \"Smallest order total\", so crypto is never offered. To fix it: make the largest total bigger, or empty it, on the Order handling tab."
+msgstr "“最高订单总额”小于“最低订单总额”,因此永远不会提供加密货币付款。解决方法:在“订单处理”选项卡中调高最高总额,或将其清空。"
+
+msgid "Crypto is switched on, but none of your accepted coins has a payout address, so it is hidden at checkout. To fix it: add a payout address for at least one coin in your Receivify dashboard, then click Refresh under Connection → \"Where your money goes\"."
+msgstr "加密货币付款已开启,但您接受的币种都没有收款地址,因此在结账时被隐藏。解决方法:在您的 Receivify 仪表板中至少为一种币种添加收款地址,然后在 连接 →“资金去向”下点击“刷新”。"
+
+msgid "Awaiting crypto payment via Receivify."
+msgstr "正在等待通过 Receivify 的加密货币付款。"
+
+msgid "No invoice returned."
+msgstr "未返回发票。"
+
+#. translators: 1: attempt number, 2: coin
+msgid "Receivify: new payment attempt %1$d (%2$s)."
+msgstr "Receivify:新的付款尝试 %1$d(%2$s)。"
+
+msgid "That coin is not available."
+msgstr "该币种不可用。"
+
+msgid "Invalid order."
+msgstr "无效的订单。"
+
+msgid "This link has expired. Go back and try again."
+msgstr "此链接已过期。请返回后重试。"
+
+msgid "Please choose one of the listed coins."
+msgstr "请从列出的币种中选择一种。"
+
+msgid "Receivify: the customer started a new payment after the time to pay ran out."
+msgstr "Receivify:客户在付款时间用尽后发起了新的付款。"
+
+#. translators: %s: coin, e.g. "Tether USDT — Tron (TRC-20)" translators: %s: coin
+msgid "Pay with %s"
+msgstr "使用 %s 付款"
+
+msgid "Payment confirmed ✓"
+msgstr "付款已确认 ✓"
+
+msgid "View your order"
+msgstr "查看您的订单"
+
+msgid "Choose how you want to pay"
+msgstr "选择您的付款方式"
+
+msgid "Waiting for your payment…"
+msgstr "正在等待您的付款…"
+
+msgid "Part of the amount has arrived. Send the rest to the same address."
+msgstr "已收到部分金额。请将剩余部分发送到同一地址。"
+
+msgid "This payment was cancelled."
+msgstr "此付款已取消。"
+
+#. translators: %d: number of confirmations
+msgid "%d confirmation(s)"
+msgstr "%d 次确认"
+
+#. translators: %s: a clock time, e.g. 14:32
+msgid "Expires at %s"
+msgstr "到期时间 %s"
+
+msgid "Payment sent, confirming…"
+msgstr "付款已发送,确认中…"
+
+msgid "Transaction"
+msgstr "交易"
+
+msgid "View on explorer"
+msgstr "在浏览器中查看"
+
+msgid "Waiting for the network to finalise"
+msgstr "正在等待网络最终确定"
+
+#. translators: %s: event name
+msgid "Receivify: payment confirmed on-chain (%s)."
+msgstr "Receivify:付款已在链上确认(%s)。"
+
+msgid "Receivify: status set by the plugin's status mapping."
+msgstr "Receivify:状态已按插件的状态映射设置。"
+
+msgid "Receivify: payment detected, awaiting confirmations. Do not ship yet."
+msgstr "Receivify:已检测到付款,等待确认。请暂勿发货。"
+
+#. translators: 1: amount received, 2: amount expected (base units)
+msgid "Receivify: underpaid — received %1$s of %2$s base units. Needs a human."
+msgstr "Receivify:少付 — 已收到 %1$s,应收 %2$s 基本单位。需要人工处理。"
+
+#. translators: 1: invoice id, 2: what happened (expired, cancelled, failed)
+msgid "Receivify: an earlier payment attempt (%1$s) %2$s — ignored, a newer attempt is active."
+msgstr "Receivify:较早的付款尝试(%1$s)%2$s — 已忽略,较新的尝试正在进行。"
+
+msgid "Receivify: invoice expired unpaid."
+msgstr "Receivify:发票已过期且未付款。"
+
+msgid "Receivify: invoice cancelled unpaid."
+msgstr "Receivify:发票已取消且未付款。"
+
+msgid "Receivify: settlement failed — needs review."
+msgstr "Receivify:结算失败 — 需要审核。"
+
+msgid "Pay with Bitcoin or another cryptocurrency."
+msgstr "使用 Bitcoin 或其他加密货币付款。"
+
+msgid "Please choose a coin to pay with."
+msgstr "请选择要用于付款的币种。"
+
+msgid "Receivify payment instructions"
+msgstr "Receivify 付款说明"
+
+msgid "Sent to the customer when a Receivify crypto invoice is created, if \"Payment instructions email\" is on in the Receivify gateway settings."
+msgstr "创建 Receivify 加密货币发票时发送给客户,前提是 Receivify 网关设置中已开启“付款说明邮件”。"
+
+msgid "How to pay for order {order_number}"
+msgstr "如何支付订单 {order_number}"
+
+msgid "Your crypto payment details"
+msgstr "您的加密货币付款详情"
+
+#. translators: 1: required PHP version, 2: current PHP version
+msgid "PHP %1$s or newer (this server runs %2$s)."
+msgstr "PHP %1$s 或更高版本(此服务器运行的是 %2$s)。"
+
+#. translators: 1: required WordPress version, 2: current version
+msgid "WordPress %1$s or newer (this site runs %2$s)."
+msgstr "WordPress %1$s 或更高版本(此站点运行的是 %2$s)。"
+
+msgid "WooCommerce, installed and active."
+msgstr "WooCommerce,已安装并启用。"
+
+#. translators: 1: required WooCommerce version, 2: current version
+msgid "WooCommerce %1$s or newer (this site runs %2$s)."
+msgstr "WooCommerce %1$s 或更高版本(此站点运行的是 %2$s)。"
+
+msgid "Receivify Payments is inactive. It needs:"
+msgstr "Receivify Payments 未启用。它需要:"
+
+#. translators: %s: order number
+msgid "Thanks for your order %s. To complete it, send the exact amount below."
+msgstr "感谢您的订单 %s。请发送下方所示的准确金额以完成订单。"
+
+msgid "Coin"
+msgstr "币种"
+
+msgid "Amount"
+msgstr "金额"
+
+msgid "Pay before"
+msgstr "付款截止时间"
+
+msgid "Send on the network shown only, and send exactly this amount: network fees are on top. After the time above this address is no longer watched."
+msgstr "仅在所示网络上发送,并准确发送此金额:网络手续费另计。超过上述时间后,此地址将不再受监控。"
+
+msgid "Payment page:"
+msgstr "付款页面:"
+
+msgid "Open the payment page (QR code and live status)"
+msgstr "打开付款页面(二维码和实时状态)"
+
+#. translators: 1: coin symbol, 2: network name
+msgid "Send %1$s on the %2$s network only. Coins sent on another network are lost."
+msgstr "仅在 %2$s 网络上发送 %1$s。通过其他网络发送的币种将会丢失。"
+
+msgid "Payment QR code"
+msgstr "付款二维码"
+
+msgid "QR code unavailable. Copy the payment address instead."
+msgstr "二维码不可用。请改为复制付款地址。"
+
+msgid "Pay with wallet"
+msgstr "使用钱包付款"
+
+msgid "Open in wallet"
+msgstr "在钱包中打开"
+
+msgid "View the address on a block explorer"
+msgstr "在区块浏览器中查看地址"
+
+msgid "Pay with a different coin"
+msgstr "使用其他币种付款"
+
+msgid "This payment window has closed"
+msgstr "此付款窗口已关闭"
+
+msgid "Do not send funds to the address shown before — it is no longer watched. Start a new payment for this order instead."
+msgstr "请勿向之前显示的地址转账 — 该地址已不再受监控。请改为为此订单重新发起付款。"
+
+msgid "Start a new payment"
+msgstr "重新发起付款"
+
+msgid "Choose a coin…"
+msgstr "选择币种…"
+
+msgid "Choose another coin. Don't send to the previous address."
+msgstr "请选择其他币种。不要向之前的地址转账。"
+
+msgid "The previous payment window closed. Do not send funds to its address — start a new payment below."
+msgstr "上一个付款窗口已关闭。请勿向其地址转账 — 请在下方重新发起付款。"
+
+msgid "Crypto payments are temporarily unavailable. Please try again shortly or contact us."
+msgstr "加密货币付款暂时不可用。请稍后重试或联系我们。"
+
+msgid "Continue to payment"
+msgstr "继续付款"
+
+msgid "Your crypto payment for this order is still open."
+msgstr "您此订单的加密货币付款仍处于待支付状态。"
+
+msgid "amount"
+msgstr "金额"
+
+msgid "address"
+msgstr "地址"
+
+msgid "View on a block explorer"
+msgstr "在区块浏览器中查看"
+
+msgid "Payment received"
+msgstr "已收到付款"
+
+msgid "Taking you to your order…"
+msgstr "正在带您前往订单…"
+
+msgid "send on this network only"
+msgstr "仅限在此网络上发送"
+
+msgid "Show QR code"
+msgstr "显示二维码"
+
+msgid "Explorer"
+msgstr "浏览器"
+
+msgid "Different coin"
+msgstr "其他币种"
+
+msgid "Payment received."
+msgstr "已收到付款。"
+
+msgid "Do not send funds to the address shown before — it is no longer watched."
+msgstr "请勿向之前显示的地址转账 — 该地址已不再受监控。"
+
+#. translators: %s: order number
+msgid "Order #%s"
+msgstr "订单 #%s"
+
+msgid "Order summary"
+msgstr "订单摘要"
+
+msgid "Shipping"
+msgstr "运费"
+
+msgid "Tax"
+msgstr "税费"
+
+msgid "Total"
+msgstr "总计"
+
+msgid "Amount due"
+msgstr "应付金额"
+
+msgid "To address"
+msgstr "收款地址"
+
+msgid "Expires"
+msgstr "到期时间"
+
+msgid "Payment received. Taking you to your order…"
+msgstr "已收到付款。正在带您前往订单…"
+
+msgid "Void"
+msgstr "作废"
+
+msgid "You pay"
+msgstr "您需支付"
+
+msgid "Block explorer"
+msgstr "区块浏览器"
+
+msgid "Send the payment"
+msgstr "发送付款"
+
+msgid "Confirming on the network"
+msgstr "网络确认中"
+
+msgid "Once your payment is seen, it is confirmed automatically."
+msgstr "一旦看到您的付款,就会自动确认。"

@@ -1,0 +1,1866 @@
+# Receivify Payments translation (id_ID). Distributed under the GPLv2 or later license, like the plugin.
+msgid ""
+msgstr "Project-Id-Version: Receivify Payments 1.7.0\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nLanguage: id_ID\nPlural-Forms: nplurals=1; plural=(0);\nX-Domain: receivify-payments\n"
+
+msgid "Payment emails to your customers"
+msgstr "Email pembayaran untuk pelanggan Anda"
+
+msgid "Your branding instead of Receivify's"
+msgstr "Merek Anda sendiri, bukan Receivify"
+
+msgid "Emails from your own domain"
+msgstr "Email dari domain Anda sendiri"
+
+#. translators: %s: fee, e.g. "1%"
+msgid "%s fee"
+msgstr "Biaya %s"
+
+#. translators: 1: amount in dollars, 2: lower fee, e.g. "0.65%"
+msgid "%1$s more this month for %2$s."
+msgstr "%1$s lebih banyak bulan ini untuk %2$s."
+
+msgid "Progress to the next fee level"
+msgstr "Kemajuan menuju tingkat biaya berikutnya"
+
+#. translators: %s: number of credits
+msgid "Credits left: %s"
+msgstr "Kredit tersisa: %s"
+
+msgid "Unlocked"
+msgstr "Terbuka"
+
+msgid "Locked"
+msgstr "Terkunci"
+
+msgid "Progress"
+msgstr "Kemajuan"
+
+msgid "Settings"
+msgstr "Pengaturan"
+
+msgid "How to unlock"
+msgstr "Cara membuka"
+
+#. translators: 1: number of networks ready, 2: number of networks without an address
+msgid "%1$d networks ready, %2$d without an address"
+msgstr "%1$d jaringan siap, %2$d tanpa alamat"
+
+#. translators: %d: number of held payments
+msgid "%d payment is held until you confirm a payout address."
+msgid_plural "%d payments are held until you confirm a payout address."
+msgstr[0] "%d pembayaran ditahan sampai Anda mengonfirmasi alamat pembayaran."
+
+msgid "Payouts"
+msgstr "Pembayaran keluar"
+
+#. translators: %s: date and time
+msgid "Last update sent %s"
+msgstr "Pembaruan terakhir dikirim %s"
+
+#. translators: %s: date and time
+msgid "No update sent yet"
+msgstr "Belum ada pembaruan yang dikirim"
+
+#. translators: %d: failed deliveries in the last 24 hours
+msgid "Failing: %d failed in the last 24 hours. Check the webhook secret on this page and the webhook address in your dashboard."
+msgstr "Gagal: %d gagal dalam 24 jam terakhir. Periksa rahasia webhook di halaman ini dan alamat webhook di dasbor Anda."
+
+msgid "Payment updates"
+msgstr "Pembaruan pembayaran"
+
+#. translators: 1: number of payments, 2: volume in dollars
+msgid "%1$s payments, %2$s in the last 30 days"
+msgstr "%1$s pembayaran, %2$s dalam 30 hari terakhir"
+
+#. translators: %s: date and time
+msgid "Last payment %s"
+msgstr "Pembayaran terakhir %s"
+
+msgid "Activity"
+msgstr "Aktivitas"
+
+msgid "Open"
+msgstr "Buka"
+
+msgid "Dashboard"
+msgstr "Dasbor"
+
+msgid "Payout addresses"
+msgstr "Alamat pembayaran"
+
+msgid "Plan and billing"
+msgstr "Paket dan penagihan"
+
+msgid "Webhooks"
+msgstr "Webhook"
+
+msgid "Customer emails"
+msgstr "Email pelanggan"
+
+msgid "Refresh"
+msgstr "Segarkan"
+
+#. translators: %d: number of coins selected
+msgid "%d selected"
+msgstr "%d dipilih"
+
+msgid "Testing…"
+msgstr "Menguji…"
+
+msgid "Sending…"
+msgstr "Mengirim…"
+
+msgid "Importing…"
+msgstr "Mengimpor…"
+
+msgid "Request failed. Check your connection and try again."
+msgstr "Permintaan gagal. Periksa koneksi Anda dan coba lagi."
+
+msgid "Replace the current non-secret settings with the imported ones?"
+msgstr "Ganti pengaturan non-rahasia saat ini dengan yang diimpor?"
+
+msgid "Sections"
+msgstr "Bagian"
+
+msgid "No coin matches."
+msgstr "Tidak ada koin yang cocok."
+
+msgid "Refreshing…"
+msgstr "Menyegarkan…"
+
+msgid "Connecting…"
+msgstr "Menghubungkan…"
+
+msgid "Your session expired. Reload the page and try again."
+msgstr "Sesi Anda telah berakhir. Muat ulang halaman dan coba lagi."
+
+msgid "You are not allowed to do this."
+msgstr "Anda tidak diizinkan melakukan ini."
+
+msgid "Save an API key first."
+msgstr "Simpan kunci API terlebih dahulu."
+
+msgid "The API key does not look like rcv_live_… — check it was pasted whole."
+msgstr "Kunci API tampaknya bukan rcv_live_… — periksa apakah sudah ditempel utuh."
+
+#. translators: %s: error message from Receivify
+msgid "Account: %s"
+msgstr "Akun: %s"
+
+#. translators: 1: account email, 2: currency code, 3: fee percentage
+msgid "Connected to %1$s (display currency %2$s, fee %3$s)."
+msgstr "Terhubung ke %1$s (mata uang tampilan %2$s, biaya %3$s)."
+
+msgid "Could not read the live coin list (GET /api/v1/assets)."
+msgstr "Tidak dapat membaca daftar koin langsung (GET /api/v1/assets)."
+
+#. translators: 1: number of coins, 2: comma-separated coin names
+msgid "%1$d accepted coin(s) can settle now: %2$s"
+msgstr "%1$d koin yang diterima dapat diselesaikan sekarang: %2$s"
+
+#. translators: %s: comma-separated coin names
+msgid "Hidden from customers (your account cannot settle them right now): %s"
+msgstr "Disembunyikan dari pelanggan (akun Anda belum dapat menyelesaikannya saat ini): %s"
+
+msgid "No webhook secret saved: orders will never be marked paid."
+msgstr "Tidak ada rahasia webhook yang disimpan: pesanan tidak akan pernah ditandai lunas."
+
+msgid "The webhook secret does not look like whsec_… (32 characters after the prefix)."
+msgstr "Rahasia webhook tampaknya bukan whsec_… (32 karakter setelah awalan)."
+
+msgid "Webhook secret format looks right."
+msgstr "Format rahasia webhook tampak benar."
+
+msgid "The previous webhook secret does not look like whsec_…."
+msgstr "Rahasia webhook sebelumnya tampaknya bukan whsec_…."
+
+#. translators: %s: webhook URL
+msgid "Webhook URL to register in Receivify: %s"
+msgstr "URL webhook yang perlu didaftarkan di Receivify: %s"
+
+#. translators: %s: webhook URL
+msgid "Register %s as a webhook endpoint in Receivify first, then try again."
+msgstr "Daftarkan %s sebagai endpoint webhook di Receivify terlebih dahulu, lalu coba lagi."
+
+#. translators: %d: HTTP status
+msgid "Delivered: your store answered HTTP %d."
+msgstr "Terkirim: toko Anda menjawab HTTP %d."
+
+msgid "Your store answered 401 (bad signature): the saved webhook secret does not match the account's, or the server clock is more than 5 minutes off."
+msgstr "Toko Anda menjawab 401 (tanda tangan salah): rahasia webhook yang tersimpan tidak cocok dengan milik akun, atau jam server selisih lebih dari 5 menit."
+
+#. translators: %s: HTTP status or error
+msgid "Not delivered: %s."
+msgstr "Tidak terkirim: %s."
+
+msgid "Receivify sent nothing."
+msgstr "Receivify tidak mengirim apa pun."
+
+msgid "Enter the email address of your Receivify account."
+msgstr "Masukkan alamat email akun Receivify Anda."
+
+msgid "Connect needs an https Receivify address (More options → Receivify address)."
+msgstr "Hubungkan memerlukan alamat Receivify https (Opsi lainnya → Alamat Receivify)."
+
+msgid "Unreadable response from Receivify."
+msgstr "Respons dari Receivify tidak dapat dibaca."
+
+#. translators: %s: email address
+msgid "If %s has a Receivify account, a 6-digit code is on its way. Enter it below (it expires in 10 minutes)."
+msgstr "Jika %s memiliki akun Receivify, kode 6 digit sedang dikirim. Masukkan di bawah (berlaku selama 10 menit)."
+
+msgid "That attempt expired. Click Connect again."
+msgstr "Percobaan itu telah kedaluwarsa. Klik Hubungkan lagi."
+
+msgid "Enter the 6-digit code from the email."
+msgstr "Masukkan kode 6 digit dari email."
+
+msgid "This account uses two-factor sign-in: also enter a code from your authenticator app."
+msgstr "Akun ini menggunakan masuk dua faktor: masukkan juga kode dari aplikasi autentikator Anda."
+
+#. translators: %s: account email
+msgid "Connected to %s. The API key and webhook secret are saved. Reloading…"
+msgstr "Terhubung ke %s. Kunci API dan rahasia webhook telah disimpan. Memuat ulang…"
+
+msgid "Receivify is hidden at checkout."
+msgstr "Receivify disembunyikan saat checkout."
+
+msgid "Customers cannot pay because none of your accepted coins has a payout address. To fix it: add a payout address for at least one coin in your Receivify dashboard (for safety it cannot be changed from the store), then click Refresh in Receivify settings → Connection → \"Where your money goes\"."
+msgstr "Pelanggan tidak dapat membayar karena tidak satu pun koin yang Anda terima memiliki alamat pembayaran. Cara memperbaiki: tambahkan alamat pembayaran untuk setidaknya satu koin di dasbor Receivify Anda (demi keamanan, tidak dapat diubah dari toko), lalu klik Segarkan di pengaturan Receivify → Koneksi → \"Ke mana uang Anda pergi\"."
+
+msgid "Open the Receivify dashboard"
+msgstr "Buka dasbor Receivify"
+
+msgid "Open Receivify settings"
+msgstr "Buka pengaturan Receivify"
+
+msgid "The Receivify gateway is not loaded."
+msgstr "Gateway Receivify tidak dimuat."
+
+msgid "Sample product"
+msgstr "Produk contoh"
+
+msgid "Another sample"
+msgstr "Contoh lainnya"
+
+#. translators: %s: design name
+msgid "Preview: %s"
+msgstr "Pratinjau: %s"
+
+msgid "Preview controls"
+msgstr "Kontrol pratinjau"
+
+msgid "Preview (your theme's header and footer will surround this on the real page)"
+msgstr "Pratinjau (header dan footer tema Anda akan mengelilingi ini di halaman sebenarnya)"
+
+msgid "Design"
+msgstr "Desain"
+
+msgid "State"
+msgstr "Status"
+
+msgid "Waiting"
+msgstr "Menunggu"
+
+msgid "Wallet sent"
+msgstr "Dompet mengirim"
+
+msgid "Confirming"
+msgstr "Mengonfirmasi"
+
+msgid "Paid"
+msgstr "Lunas"
+
+msgid "Expired"
+msgstr "Kedaluwarsa"
+
+msgid "Sample data only. Nothing is sent to Receivify; do not pay the sample address."
+msgstr "Hanya data contoh. Tidak ada yang dikirim ke Receivify; jangan membayar ke alamat contoh."
+
+msgid "That is not valid JSON."
+msgstr "Itu bukan JSON yang valid."
+
+#. translators: %d: number of settings
+msgid "%d settings imported. Reloading…"
+msgstr "%d pengaturan diimpor. Memuat ulang…"
+
+msgid "Not reported by this Receivify version"
+msgstr "Tidak dilaporkan oleh versi Receivify ini"
+
+msgid "Yes"
+msgstr "Ya"
+
+msgid "No"
+msgstr "Tidak"
+
+msgid "Plugin version"
+msgstr "Versi plugin"
+
+msgid "Settings version"
+msgstr "Versi pengaturan"
+
+msgid "Enabled"
+msgstr "Diaktifkan"
+
+msgid "API URL"
+msgstr "URL API"
+
+msgid "API key saved"
+msgstr "Kunci API tersimpan"
+
+msgid "Webhook secret"
+msgstr "Rahasia webhook"
+
+msgid "Saved, format OK"
+msgstr "Tersimpan, format benar"
+
+msgid "Saved, format WRONG"
+msgstr "Tersimpan, format SALAH"
+
+msgid "Webhook URL"
+msgstr "URL webhook"
+
+msgid "Last webhook received"
+msgstr "Webhook terakhir diterima"
+
+msgid "Never"
+msgstr "Tidak pernah"
+
+msgid "Last webhook result"
+msgstr "Hasil webhook terakhir"
+
+msgid "Checkout display"
+msgstr "Tampilan checkout"
+
+msgid "Payment page design"
+msgstr "Desain halaman pembayaran"
+
+msgid "Return after payment"
+msgstr "Kembali setelah pembayaran"
+
+msgid "Button only"
+msgstr "Hanya tombol"
+
+msgid "Payout-ready coins"
+msgstr "Koin siap pembayaran"
+
+msgid "Accepted coins"
+msgstr "Koin yang diterima"
+
+msgid "Sandbox (testnet coins)"
+msgstr "Sandbox (koin testnet)"
+
+msgid "Debug log"
+msgstr "Log debug"
+
+msgid "HPOS (custom order tables) in use"
+msgstr "HPOS (tabel pesanan khusus) digunakan"
+
+msgid "Store token"
+msgstr "Token toko"
+
+msgid "Receivify"
+msgstr "Receivify"
+
+#. translators: %d: HTTP status code
+msgid "Receivify returned HTTP %d."
+msgstr "Receivify mengembalikan HTTP %d."
+
+msgid "Popular"
+msgstr "Populer"
+
+msgid "Stablecoins"
+msgstr "Stablecoin"
+
+msgid "Bitcoin & payments coins"
+msgstr "Bitcoin & koin pembayaran"
+
+msgid "Ethereum & L2 native"
+msgstr "Ethereum & L2 asli"
+
+msgid "DeFi & other tokens"
+msgstr "DeFi & token lainnya"
+
+msgid "Wrapped & bridged"
+msgstr "Wrapped & bridged"
+
+msgid "Meme"
+msgstr "Meme"
+
+msgid "Testnet (sandbox)"
+msgstr "Testnet (sandbox)"
+
+msgid "Original"
+msgstr "Asli"
+
+msgid "The standard page: QR code next to the amount and address. Default."
+msgstr "Halaman standar: kode QR di samping jumlah dan alamat. Default."
+
+msgid "Classic card"
+msgstr "Kartu klasik"
+
+msgid "One centred box: QR code on top, amount and address below."
+msgstr "Satu kotak di tengah: kode QR di atas, jumlah dan alamat di bawah."
+
+msgid "Split"
+msgstr "Terbagi"
+
+msgid "Order summary on the left, payment on the right. Stacks on narrow screens."
+msgstr "Ringkasan pesanan di kiri, pembayaran di kanan. Bertumpuk di layar sempit."
+
+msgid "Receipt"
+msgstr "Struk"
+
+msgid "Looks like a paper receipt listing the order and the amount to pay."
+msgstr "Tampak seperti struk kertas yang mencantumkan pesanan dan jumlah yang harus dibayar."
+
+msgid "Steps"
+msgstr "Langkah"
+
+msgid "Shows the payment as three steps: Send, Confirming, Paid."
+msgstr "Menampilkan pembayaran dalam tiga langkah: Kirim, Mengonfirmasi, Lunas."
+
+msgid "Compact"
+msgstr "Ringkas"
+
+msgid "Small and tidy, for narrow themes. The QR code opens when tapped."
+msgstr "Kecil dan rapi, untuk tema sempit. Kode QR terbuka saat diketuk."
+
+#. translators: 1: transaction id, 2: amount and coin, e.g. "25.123 USDC", 3: network, e.g. "Base"
+msgid "Receivify: payment transaction %1$s (%2$s on %3$s)."
+msgstr "Receivify: transaksi pembayaran %1$s (%2$s di %3$s)."
+
+msgid "View on the block explorer"
+msgstr "Lihat di block explorer"
+
+msgid "Receivify payment"
+msgstr "Pembayaran Receivify"
+
+msgid "No payment recorded yet. Details appear here when Receivify reports the payment."
+msgstr "Belum ada pembayaran yang tercatat. Detail muncul di sini saat Receivify melaporkan pembayaran."
+
+msgid "Order total (locked)"
+msgstr "Total pesanan (terkunci)"
+
+#. translators: 1: amount and coin, e.g. "25.123 USDC", 2: network, e.g. "Base"
+msgid "Crypto amount"
+msgstr "Jumlah kripto"
+
+#. translators: 1: amount and coin, e.g. "25.123 USDC", 2: network, e.g. "Base"
+msgid "%1$s on %2$s"
+msgstr "%1$s di %2$s"
+
+msgid "Received"
+msgstr "Diterima"
+
+msgid "Status"
+msgstr "Status"
+
+msgid "Paid at"
+msgstr "Dibayar pada"
+
+msgid "Transactions"
+msgstr "Transaksi"
+
+msgid "Forwarded to the store"
+msgstr "Diteruskan ke toko"
+
+msgid "Each order gets its own deposit address, so every payment can be matched to its order. Receivify then forwards the payment to the store's wallet automatically; the forward transaction is shown here once it is sent."
+msgstr "Setiap pesanan mendapat alamat deposit sendiri, sehingga setiap pembayaran dapat dicocokkan dengan pesanannya. Receivify kemudian meneruskan pembayaran ke dompet toko secara otomatis; transaksi penerusan ditampilkan di sini setelah dikirim."
+
+msgid "Each order gets its own deposit address, so every payment is matched to its order. Receivify forwards it to your wallet automatically; the forward transaction appears here once it is sent."
+msgstr "Setiap pesanan mendapat alamat deposit sendiri, sehingga setiap pembayaran dicocokkan dengan pesanannya. Receivify meneruskannya ke dompet Anda secara otomatis; transaksi penerusan muncul di sini setelah dikirim."
+
+msgid "No transaction seen yet."
+msgstr "Belum ada transaksi yang terlihat."
+
+msgid "Copied"
+msgstr "Disalin"
+
+msgid "Copy"
+msgstr "Salin"
+
+msgid "Awaiting payment"
+msgstr "Menunggu pembayaran"
+
+msgid "Payment detected, confirming"
+msgstr "Pembayaran terdeteksi, mengonfirmasi"
+
+msgid "Underpaid"
+msgstr "Kurang bayar"
+
+msgid "Cancelled"
+msgstr "Dibatalkan"
+
+msgid "Failed"
+msgstr "Gagal"
+
+#. translators: 1: confirmations so far, 2: confirmations needed
+msgid "Confirmed"
+msgstr "Dikonfirmasi"
+
+#. translators: 1: confirmations so far, 2: confirmations needed translators: 1: confirmations so far, 2: confirmations needed. Keep %1$d and %2$d.
+msgid "%1$d of %2$d confirmations"
+msgstr "%1$d dari %2$d konfirmasi"
+
+#. translators: %s: the missing amount, e.g. "0.5 USDC ($0.50)"
+msgid "Underpaid: %s short."
+msgstr "Kurang bayar: kurang %s."
+
+#. translators: %s: the extra amount, e.g. "0.5 USDC ($0.50)"
+msgid "Overpaid: %s extra."
+msgstr "Lebih bayar: kelebihan %s."
+
+msgid "No API key saved."
+msgstr "Tidak ada kunci API yang disimpan."
+
+msgid "Do not change the status (note only)"
+msgstr "Jangan ubah status (hanya catatan)"
+
+msgid "WooCommerce default (Processing, or Completed for virtual/downloadable orders)"
+msgstr "Default WooCommerce (Diproses, atau Selesai untuk pesanan virtual/dapat diunduh)"
+
+msgctxt "Order status"
+msgid "Processing"
+msgstr "Diproses"
+
+msgctxt "Order status"
+msgid "Completed"
+msgstr "Selesai"
+
+msgctxt "Order status"
+msgid "On hold"
+msgstr "Ditahan"
+
+msgctxt "Order status"
+msgid "Failed"
+msgstr "Gagal"
+
+msgctxt "Order status"
+msgid "Cancelled"
+msgstr "Dibatalkan"
+
+msgid "Connection"
+msgstr "Koneksi"
+
+msgid "Coins"
+msgstr "Koin"
+
+msgid "Checkout"
+msgstr "Checkout"
+
+msgid "Appearance"
+msgstr "Tampilan"
+
+msgid "Order handling"
+msgstr "Penanganan pesanan"
+
+msgid "Advanced"
+msgstr "Lanjutan"
+
+msgid "Your Receivify account"
+msgstr "Akun Receivify Anda"
+
+msgid "Click Connect and sign in with your email and a one-time code: the API key and webhook secret are created and saved for you. Or paste them from your Receivify dashboard, click Save changes, then click Test connection."
+msgstr "Klik Hubungkan dan masuk dengan email Anda dan kode sekali pakai: kunci API dan rahasia webhook dibuat dan disimpan untuk Anda. Atau tempel dari dasbor Receivify Anda, klik Simpan perubahan, lalu klik Uji koneksi."
+
+msgid "Offer crypto at checkout"
+msgstr "Tawarkan kripto saat checkout"
+
+msgid "Customers see \"Pay with crypto\" as a payment option."
+msgstr "Pelanggan melihat \"Bayar dengan kripto\" sebagai pilihan pembayaran."
+
+msgid "Default: off. Turn it on once Test connection says everything is OK."
+msgstr "Default: nonaktif. Aktifkan setelah Uji koneksi menyatakan semuanya OK."
+
+msgid "Connect this store"
+msgstr "Hubungkan toko ini"
+
+msgid "API key"
+msgstr "Kunci API"
+
+msgid "Starts with rcv_live_. Find it in your Receivify dashboard under Settings → API keys. It stays on your server and is never shown to customers."
+msgstr "Diawali rcv_live_. Temukan di dasbor Receivify Anda di Pengaturan → Kunci API. Kunci ini tetap berada di server Anda dan tidak pernah ditampilkan kepada pelanggan."
+
+#. translators: %s: this store's webhook address
+msgid "Starts with whsec_. Lets this store check that payment updates really come from Receivify. In your Receivify dashboard, add a webhook for this address: %s"
+msgstr "Diawali whsec_. Memungkinkan toko ini memeriksa bahwa pembaruan pembayaran benar-benar berasal dari Receivify. Di dasbor Receivify Anda, tambahkan webhook untuk alamat ini: %s"
+
+msgid "Starts with whsec_. Lets this store check that payment updates really come from Receivify."
+msgstr "Diawali whsec_. Memungkinkan toko ini memeriksa bahwa pembaruan pembayaran benar-benar berasal dari Receivify."
+
+msgid "Check the connection"
+msgstr "Periksa koneksi"
+
+msgid "Account summary"
+msgstr "Ringkasan akun"
+
+msgid "Where your money goes"
+msgstr "Ke mana uang Anda pergi"
+
+msgid "Each coin is paid out to the address you set in your Receivify dashboard. Coins without an address are hidden from customers."
+msgstr "Setiap koin dibayarkan ke alamat yang Anda atur di dasbor Receivify. Koin tanpa alamat disembunyikan dari pelanggan."
+
+msgid "Receivify address"
+msgstr "Alamat Receivify"
+
+msgid "Only change this if Receivify gave you a different address. Must start with https:// and be a public address. Default: https://receivify.io"
+msgstr "Ubah hanya jika Receivify memberi Anda alamat lain. Alamat harus diawali https:// dan bersifat publik. Bawaan: https://receivify.io"
+
+msgid "Old webhook secret (while switching)"
+msgstr "Rahasia webhook lama (saat beralih)"
+
+msgid "Only for the 24 hours after you create a new webhook secret: paste the old one here so payments already under way still update. Empty it afterwards."
+msgstr "Hanya untuk 24 jam setelah Anda membuat rahasia webhook baru: tempel yang lama di sini agar pembayaran yang sedang berjalan tetap diperbarui. Kosongkan setelahnya."
+
+msgid "Which coins you accept"
+msgstr "Koin yang Anda terima"
+
+msgid "Tick the coins customers can pay with. A coin marked \"needs payout address\" stays hidden until you add an address for it in Receivify."
+msgstr "Centang koin yang dapat digunakan pelanggan untuk membayar. Koin bertanda \"perlu alamat pembayaran\" tetap tersembunyi sampai Anda menambahkan alamat untuknya di Receivify."
+
+msgid "How customers pick a coin"
+msgstr "Cara pelanggan memilih koin"
+
+msgid "Customers choose"
+msgstr "Pelanggan memilih"
+
+msgid "One coin only"
+msgstr "Hanya satu koin"
+
+msgid "They pick from the coins you tick below. Recommended."
+msgstr "Mereka memilih dari koin yang Anda centang di bawah. Disarankan."
+
+msgid "No choice: every order is paid in the one coin you pick."
+msgstr "Tanpa pilihan: setiap pesanan dibayar dengan satu koin yang Anda pilih."
+
+msgid "The one coin"
+msgstr "Satu koin"
+
+msgid "Every order is paid in this coin. Default: Bitcoin."
+msgstr "Setiap pesanan dibayar dengan koin ini. Default: Bitcoin."
+
+msgid "Each coin on its network, in groups. Coins your Receivify account cannot accept right now are hidden from customers automatically."
+msgstr "Setiap koin di jaringannya, dalam grup. Koin yang saat ini tidak dapat diterima akun Receivify Anda disembunyikan dari pelanggan secara otomatis."
+
+msgid "Where customers pay"
+msgstr "Tempat pelanggan membayar"
+
+msgid "Choose whether customers pay on Receivify's secure page or stay on your store."
+msgstr "Pilih apakah pelanggan membayar di halaman aman Receivify atau tetap di toko Anda."
+
+msgid "On Receivify's page"
+msgstr "Di halaman Receivify"
+
+msgid "On your store"
+msgstr "Di toko Anda"
+
+msgid "Customers go to a secure Receivify page to pay, then come back to your store. Default."
+msgstr "Pelanggan menuju halaman Receivify yang aman untuk membayar, lalu kembali ke toko Anda. Default."
+
+msgid "Customers stay on your site and pay on your order page instead of going to Receivify."
+msgstr "Pelanggan tetap di situs Anda dan membayar di halaman pesanan Anda, tanpa pergi ke Receivify."
+
+msgid "WooCommerce order summary above the payment"
+msgstr "Ringkasan pesanan WooCommerce di atas pembayaran"
+
+msgid "Hide it"
+msgstr "Sembunyikan"
+
+msgid "Show it as cards"
+msgstr "Tampilkan sebagai kartu"
+
+msgid "WooCommerce's own list (order number, date, total, payment method) is hidden, because the payment box already shows the order. Default."
+msgstr "Daftar bawaan WooCommerce (nomor pesanan, tanggal, total, metode pembayaran) disembunyikan, karena kotak pembayaran sudah menampilkan pesanan. Default."
+
+msgid "Shows that list as a neat row of labelled cards in your theme's style, above the payment box."
+msgstr "Menampilkan daftar itu sebagai deretan kartu berlabel yang rapi dengan gaya tema Anda, di atas kotak pembayaran."
+
+msgid "How the payment page looks when customers pay on your store. It sits inside your theme, between your own header and footer."
+msgstr "Tampilan halaman pembayaran saat pelanggan membayar di toko Anda. Halaman ini berada di dalam tema Anda, di antara header dan footer Anda sendiri."
+
+msgid "Pick a card, then Save changes. \"Preview\" opens a sample with made-up data in a new tab. Colours and texts come from the Appearance tab. Default: Original."
+msgstr "Pilih satu kartu, lalu Simpan perubahan. \"Pratinjau\" membuka contoh dengan data rekaan di tab baru. Warna dan teks berasal dari tab Tampilan. Default: Asli."
+
+msgid "After payment"
+msgstr "Setelah pembayaran"
+
+msgid "Where customers end up once they have paid."
+msgstr "Ke mana pelanggan diarahkan setelah membayar."
+
+msgid "Back to your store after"
+msgstr "Kembali ke toko Anda setelah"
+
+msgid "seconds"
+msgstr "detik"
+
+msgid "On Receivify's page, the \"Paid\" message shows this long before customers are sent back automatically. 0 = show a \"Back to store\" button instead. Default: 3 seconds."
+msgstr "Di halaman Receivify, pesan \"Lunas\" ditampilkan selama ini sebelum pelanggan dikembalikan secara otomatis. 0 = tampilkan tombol \"Kembali ke toko\". Default: 3 detik."
+
+msgid "Page they come back to"
+msgstr "Halaman tujuan kembali"
+
+msgid "Your thank-you page"
+msgstr "Halaman terima kasih Anda"
+
+msgid "A page you choose"
+msgstr "Halaman pilihan Anda"
+
+msgid "WooCommerce's normal \"Order received\" page. Default."
+msgstr "Halaman \"Pesanan diterima\" WooCommerce yang biasa. Default."
+
+msgid "Any https page on your site, e.g. a special thank-you page."
+msgstr "Halaman https mana pun di situs Anda, mis. halaman terima kasih khusus."
+
+msgid "Your page's address"
+msgstr "Alamat halaman Anda"
+
+msgid "e.g. https://yourshop.com/thanks/?order={order}. {order} becomes the order number and {key} the order key. Must start with https://."
+msgstr "mis. https://yourshop.com/thanks/?order={order}. {order} menjadi nomor pesanan dan {key} kunci pesanan. Harus diawali https://."
+
+msgid "Live status"
+msgstr "Status langsung"
+
+msgid "Extra detail on the payment page on your store while the customer waits for their payment to go through. Only when customers pay on your store."
+msgstr "Detail tambahan di halaman pembayaran di toko Anda selagi pelanggan menunggu pembayarannya diproses. Hanya jika pelanggan membayar di toko Anda."
+
+msgid "Transaction ID"
+msgstr "ID transaksi"
+
+msgid "Show the transaction ID once payment is seen."
+msgstr "Tampilkan ID transaksi setelah pembayaran terlihat."
+
+msgid "A short version of the ID with a Copy button and a \"View on explorer\" link, so customers can see their payment on the network. Default: off."
+msgstr "Versi singkat ID dengan tombol Salin dan tautan \"Lihat di explorer\", agar pelanggan dapat melihat pembayarannya di jaringan. Default: nonaktif."
+
+msgid "Progress bar"
+msgstr "Bilah kemajuan"
+
+msgid "Show a confirmations progress bar."
+msgstr "Tampilkan bilah kemajuan konfirmasi."
+
+msgid "e.g. \"2 of 6 confirmations\". For networks that finalise instead of counting (Ethereum, Solana, Tron…) it shows \"Waiting for the network to finalise\". Default: off."
+msgstr "mis. \"2 dari 6 konfirmasi\". Untuk jaringan yang melakukan finalisasi alih-alih menghitung (Ethereum, Solana, Tron…) ditampilkan \"Menunggu jaringan menyelesaikan finalisasi\". Default: nonaktif."
+
+msgid "Celebrate when paid"
+msgstr "Rayakan saat lunas"
+
+msgid "Nothing"
+msgstr "Tidak ada"
+
+msgid "Confetti"
+msgstr "Konfeti"
+
+msgid "Checkmark"
+msgstr "Tanda centang"
+
+msgid "Just the \"Payment received\" message. Default."
+msgstr "Hanya pesan \"Pembayaran diterima\". Default."
+
+msgid "A short burst of confetti (a checkmark for customers who prefer less motion)."
+msgstr "Semburan konfeti singkat (tanda centang untuk pelanggan yang lebih suka gerakan minimal)."
+
+msgid "A green tick that draws itself."
+msgstr "Tanda centang hijau yang tergambar sendiri."
+
+msgid "You can use {confirmations}, {required} and {txid}. Empty = the standard text."
+msgstr "Anda dapat menggunakan {confirmations}, {required} dan {txid}. Kosong = teks standar."
+
+msgid "Message: payment seen"
+msgstr "Pesan: pembayaran terlihat"
+
+msgid "Payment detected — waiting for confirmations."
+msgstr "Pembayaran terdeteksi — menunggu konfirmasi."
+
+#. translators: %s: the list of placeholders
+msgid "Shown as soon as the payment appears on the network. %s"
+msgstr "Ditampilkan segera setelah pembayaran muncul di jaringan. %s"
+
+msgid "Message: confirming"
+msgstr "Pesan: mengonfirmasi"
+
+#. translators: %s: the list of placeholders
+msgid "Shown once it has at least one confirmation, e.g. \"Confirming: {confirmations} of {required}\". %s"
+msgstr "Ditampilkan setelah ada setidaknya satu konfirmasi, mis. \"Mengonfirmasi: {confirmations} dari {required}\". %s"
+
+msgid "Message: paid"
+msgstr "Pesan: lunas"
+
+msgid "Payment received! Taking you to your order…"
+msgstr "Pembayaran diterima! Mengarahkan Anda ke pesanan…"
+
+#. translators: %s: the list of placeholders
+msgid "Shown when the payment is complete. %s"
+msgstr "Ditampilkan saat pembayaran selesai. %s"
+
+msgid "Message: time ran out"
+msgstr "Pesan: waktu habis"
+
+msgid "This payment window has closed."
+msgstr "Jendela pembayaran ini telah ditutup."
+
+#. translators: %s: the list of placeholders
+msgid "Shown when nobody paid in time. %s"
+msgstr "Ditampilkan saat tidak ada yang membayar tepat waktu. %s"
+
+msgid "At checkout"
+msgstr "Saat checkout"
+
+msgid "What customers see in your list of payment methods."
+msgstr "Yang dilihat pelanggan di daftar metode pembayaran Anda."
+
+msgid "Name at checkout"
+msgstr "Nama saat checkout"
+
+msgid "Pay with crypto"
+msgstr "Bayar dengan kripto"
+
+msgid "The name of this payment option, e.g. \"Pay with crypto\". Default: Pay with crypto."
+msgstr "Nama pilihan pembayaran ini, mis. \"Bayar dengan kripto\". Default: Bayar dengan kripto."
+
+msgid "Text under the name"
+msgstr "Teks di bawah nama"
+
+msgid "Pay with Bitcoin, USDT, USDC or another cryptocurrency."
+msgstr "Bayar dengan Bitcoin, USDT, USDC, atau mata uang kripto lainnya."
+
+msgid "One short sentence customers see when they choose crypto."
+msgstr "Satu kalimat singkat yang dilihat pelanggan saat memilih kripto."
+
+msgid "Icon next to the name"
+msgstr "Ikon di samping nama"
+
+msgid "No icon"
+msgstr "Tanpa ikon"
+
+msgid "Coin logos"
+msgstr "Logo koin"
+
+msgid "My own image"
+msgstr "Gambar saya sendiri"
+
+msgid "Just the name. Default."
+msgstr "Hanya nama. Default."
+
+msgid "Small logos of the first coins you accept."
+msgstr "Logo kecil dari koin pertama yang Anda terima."
+
+msgid "An image from a web address."
+msgstr "Gambar dari alamat web."
+
+msgid "Image address"
+msgstr "Alamat gambar"
+
+msgid "An https image about 24 pixels high, e.g. one from your Media Library."
+msgstr "Gambar https setinggi sekitar 24 piksel, mis. dari Pustaka Media Anda."
+
+msgid "Order button text"
+msgstr "Teks tombol pesan"
+
+msgid "Place order"
+msgstr "Buat pesanan"
+
+msgid "Text on the order button when crypto is chosen, e.g. \"Continue to payment\". Empty keeps \"Place order\"."
+msgstr "Teks pada tombol pesan saat kripto dipilih, mis. \"Lanjut ke pembayaran\". Kosong tetap \"Buat pesanan\"."
+
+msgid "Colours"
+msgstr "Warna"
+
+msgid "By default everything uses your theme's font and colours. Set a colour only to change it."
+msgstr "Secara default semuanya memakai font dan warna tema Anda. Atur warna hanya untuk mengubahnya."
+
+msgid "Light or dark"
+msgstr "Terang atau gelap"
+
+msgid "Match my theme"
+msgstr "Ikuti tema saya"
+
+msgid "Dark"
+msgstr "Gelap"
+
+msgid "Follow the device"
+msgstr "Ikuti perangkat"
+
+msgid "Uses your theme's colours. Best for most shops. Default."
+msgstr "Memakai warna tema Anda. Terbaik untuk kebanyakan toko. Default."
+
+msgid "Dark boxes with light text, for dark themes."
+msgstr "Kotak gelap dengan teks terang, untuk tema gelap."
+
+msgid "Dark when the customer's phone or computer is set to dark mode."
+msgstr "Gelap saat ponsel atau komputer pelanggan diatur ke mode gelap."
+
+msgid "Main colour"
+msgstr "Warna utama"
+
+msgid "Buttons and the chosen coin, e.g. your brand colour #2271b1. Button text turns black or white by itself so it stays readable. Empty = theme default."
+msgstr "Tombol dan koin yang dipilih, mis. warna merek Anda #2271b1. Teks tombol berubah hitam atau putih sendiri agar tetap terbaca. Kosong = default tema."
+
+msgid "Text colour"
+msgstr "Warna teks"
+
+msgid "Empty = your theme's text colour."
+msgstr "Kosong = warna teks tema Anda."
+
+msgid "Background colour"
+msgstr "Warna latar"
+
+msgid "Behind the coin list and payment page. Empty = no background of its own."
+msgstr "Di belakang daftar koin dan halaman pembayaran. Kosong = tanpa latar sendiri."
+
+msgid "Coin list"
+msgstr "Daftar koin"
+
+msgid "How the coins look when customers choose one."
+msgstr "Tampilan koin saat pelanggan memilih salah satu."
+
+msgid "Layout"
+msgstr "Tata letak"
+
+msgid "Cards"
+msgstr "Kartu"
+
+msgid "List"
+msgstr "Daftar"
+
+msgid "Dropdown"
+msgstr "Dropdown"
+
+msgid "A grid of coin cards. Default."
+msgstr "Kisi kartu koin. Default."
+
+msgid "One coin per row."
+msgstr "Satu koin per baris."
+
+msgid "A single dropdown, saves space."
+msgstr "Satu dropdown, menghemat ruang."
+
+msgid "Show logos next to coins."
+msgstr "Tampilkan logo di samping koin."
+
+msgid "Default: on."
+msgstr "Default: aktif."
+
+msgid "Network marks"
+msgstr "Tanda jaringan"
+
+msgid "Show a small network mark on tokens, e.g. the Tron mark on USDT, so customers pick the right network."
+msgstr "Tampilkan tanda jaringan kecil pada token, mis. tanda Tron pada USDT, agar pelanggan memilih jaringan yang benar."
+
+msgid "Full coin names"
+msgstr "Nama koin lengkap"
+
+msgid "Show the full name under the symbol, e.g. \"Tether\" under USDT."
+msgstr "Tampilkan nama lengkap di bawah simbol, mis. \"Tether\" di bawah USDT."
+
+msgid "Default: off."
+msgstr "Default: nonaktif."
+
+msgid "Coin groups"
+msgstr "Grup koin"
+
+msgid "Sort coins into groups such as Popular and Stablecoins."
+msgstr "Kelompokkan koin ke dalam grup seperti Populer dan Stablecoin."
+
+msgid "Default: off. A search box appears by itself when more than 8 coins are shown."
+msgstr "Default: nonaktif. Kotak pencarian muncul sendiri saat lebih dari 8 koin ditampilkan."
+
+msgid "Payment page"
+msgstr "Halaman pembayaran"
+
+msgid "What the payment page on your store shows (only when customers pay on your store, see the Checkout tab)."
+msgstr "Yang ditampilkan halaman pembayaran di toko Anda (hanya jika pelanggan membayar di toko Anda, lihat tab Checkout)."
+
+msgid "QR code"
+msgstr "Kode QR"
+
+msgid "Show a QR code customers can scan with their wallet app."
+msgstr "Tampilkan kode QR yang dapat dipindai pelanggan dengan aplikasi dompet."
+
+msgid "Copy buttons"
+msgstr "Tombol salin"
+
+msgid "Show \"Copy\" buttons next to the amount and address."
+msgstr "Tampilkan tombol \"Salin\" di samping jumlah dan alamat."
+
+msgid "Time limit"
+msgstr "Batas waktu"
+
+msgid "Show how long the customer has left to pay."
+msgstr "Tampilkan sisa waktu pelanggan untuk membayar."
+
+msgid "Show the time limit as"
+msgstr "Tampilkan batas waktu sebagai"
+
+msgid "Countdown"
+msgstr "Hitung mundur"
+
+msgid "Clock time"
+msgstr "Waktu jam"
+
+msgid "Both"
+msgstr "Keduanya"
+
+msgid "e.g. 14:59 left. Default."
+msgstr "mis. sisa 14:59. Default."
+
+msgid "e.g. \"Expires at 14:32\"."
+msgstr "mis. \"Berakhir pukul 14:32\"."
+
+msgid "The countdown and the clock time."
+msgstr "Hitung mundur dan waktu jam."
+
+msgid "Show \"Waiting for payment\", \"Confirming…\" and \"Paid\" as it happens."
+msgstr "Tampilkan \"Menunggu pembayaran\", \"Mengonfirmasi…\" dan \"Lunas\" saat terjadi."
+
+msgid "\"Open in wallet\" link"
+msgstr "Tautan \"Buka di dompet\""
+
+msgid "Show a link that opens the customer's wallet app with the payment filled in."
+msgstr "Tampilkan tautan yang membuka aplikasi dompet pelanggan dengan pembayaran sudah terisi."
+
+msgid "Block explorer link"
+msgstr "Tautan block explorer"
+
+msgid "Show a link to view the payment address on a public block explorer."
+msgstr "Tampilkan tautan untuk melihat alamat pembayaran di block explorer publik."
+
+msgid "Text"
+msgstr "Teks"
+
+msgid "Your own wording. Leave a box empty to use the standard text, translated into the customer's language."
+msgstr "Kata-kata Anda sendiri. Biarkan kotak kosong untuk memakai teks standar, yang diterjemahkan ke bahasa pelanggan."
+
+msgid "Payment page heading"
+msgstr "Judul halaman pembayaran"
+
+msgid "Pay with {coin}"
+msgstr "Bayar dengan {coin}"
+
+msgid "e.g. \"Pay {amount} {symbol} for order {order}\". You can use {coin}, {symbol}, {amount} and {order}."
+msgstr "mis. \"Bayar {amount} {symbol} untuk pesanan {order}\". Anda dapat menggunakan {coin}, {symbol}, {amount} dan {order}."
+
+msgid "Payment instructions"
+msgstr "Petunjuk pembayaran"
+
+msgid "Send exactly this amount. Network fees are on top."
+msgstr "Kirim tepat jumlah ini. Biaya jaringan ditambahkan di luar jumlah ini."
+
+msgid "Shown under the amount. Same {placeholders} as the heading. Simple HTML such as <strong> is allowed."
+msgstr "Ditampilkan di bawah jumlah. {placeholders} sama seperti judul. HTML sederhana seperti <strong> diperbolehkan."
+
+msgid "Thank-you page message"
+msgstr "Pesan halaman terima kasih"
+
+msgid "Extra text on the \"Order received\" page for crypto orders, e.g. \"Thanks! Your order {order} ships today.\" Empty = nothing extra."
+msgstr "Teks tambahan di halaman \"Pesanan diterima\" untuk pesanan kripto, mis. \"Terima kasih! Pesanan {order} Anda dikirim hari ini.\" Kosong = tidak ada tambahan."
+
+msgid "Corner roundness"
+msgstr "Kebulatan sudut"
+
+msgid "pixels"
+msgstr "piksel"
+
+msgid "0 = square corners, 32 = very round. Empty = 10 pixels."
+msgstr "0 = sudut siku, 32 = sangat bulat. Kosong = 10 piksel."
+
+msgid "Text size"
+msgstr "Ukuran teks"
+
+msgid "Smaller (90%)"
+msgstr "Lebih kecil (90%)"
+
+msgid "Same as my theme (100%)"
+msgstr "Sama seperti tema saya (100%)"
+
+msgid "Larger (110%)"
+msgstr "Lebih besar (110%)"
+
+msgid "Largest (125%)"
+msgstr "Terbesar (125%)"
+
+msgid "Default: same as your theme."
+msgstr "Default: sama seperti tema Anda."
+
+msgid "Order status"
+msgstr "Status pesanan"
+
+msgid "What happens to the WooCommerce order at each step. An order that is already paid is never moved back."
+msgstr "Apa yang terjadi pada pesanan WooCommerce di setiap langkah. Pesanan yang sudah dibayar tidak pernah dikembalikan."
+
+msgid "When the payment is complete"
+msgstr "Saat pembayaran selesai"
+
+msgid "Default: WooCommerce decides (Processing, or Completed for downloads and virtual products)."
+msgstr "Default: WooCommerce yang menentukan (Diproses, atau Selesai untuk unduhan dan produk virtual)."
+
+msgid "When a payment is on its way"
+msgstr "Saat pembayaran sedang berjalan"
+
+msgid "The customer has paid but the network is still confirming it. Default: On hold."
+msgstr "Pelanggan sudah membayar tetapi jaringan masih mengonfirmasi. Default: Ditahan."
+
+msgid "When the time to pay runs out"
+msgstr "Saat waktu pembayaran habis"
+
+msgid "Nobody paid in time. Default: Cancelled (stock goes back)."
+msgstr "Tidak ada yang membayar tepat waktu. Default: Dibatalkan (stok dikembalikan)."
+
+msgid "When the customer paid too little"
+msgstr "Saat pelanggan membayar kurang"
+
+msgid "Default: On hold, so you can contact the customer."
+msgstr "Default: Ditahan, agar Anda dapat menghubungi pelanggan."
+
+msgid "When the payment is cancelled"
+msgstr "Saat pembayaran dibatalkan"
+
+msgid "Default: Cancelled."
+msgstr "Default: Dibatalkan."
+
+msgid "When the payment fails"
+msgstr "Saat pembayaran gagal"
+
+msgid "Rare: Receivify could not complete the payout. Default: Failed."
+msgstr "Jarang terjadi: Receivify tidak dapat menyelesaikan pembayaran keluar. Default: Gagal."
+
+msgid "When to offer crypto"
+msgstr "Kapan menawarkan kripto"
+
+msgid "Hide crypto payments for some orders. Leave a box empty to always offer it."
+msgstr "Sembunyikan pembayaran kripto untuk sebagian pesanan. Biarkan kotak kosong agar selalu ditawarkan."
+
+msgid "Smallest order total"
+msgstr "Total pesanan terkecil"
+
+msgid "No minimum"
+msgstr "Tanpa minimum"
+
+msgid "Hide crypto for orders below this amount, in your store currency, e.g. 5."
+msgstr "Sembunyikan kripto untuk pesanan di bawah jumlah ini, dalam mata uang toko Anda, mis. 5."
+
+msgid "Largest order total"
+msgstr "Total pesanan terbesar"
+
+msgid "No maximum"
+msgstr "Tanpa maksimum"
+
+msgid "Hide crypto for orders above this amount, e.g. 5000."
+msgstr "Sembunyikan kripto untuk pesanan di atas jumlah ini, mis. 5000."
+
+msgid "Only for these countries"
+msgstr "Hanya untuk negara ini"
+
+msgid "Uses the billing country. Empty = every country."
+msgstr "Menggunakan negara penagihan. Kosong = semua negara."
+
+msgid "Emails and notes"
+msgstr "Email dan catatan"
+
+msgid "Keep you and your customer informed."
+msgstr "Agar Anda dan pelanggan Anda tetap mendapat informasi."
+
+msgid "Payment details email"
+msgstr "Email detail pembayaran"
+
+msgid "Email the customer how to pay (coin, amount, address and a payment link) as soon as the order is placed."
+msgstr "Kirim email kepada pelanggan tentang cara membayar (koin, jumlah, alamat, dan tautan pembayaran) segera setelah pesanan dibuat."
+
+msgid "Default: off. Change its subject under WooCommerce → Settings → Emails → \"Receivify payment instructions\"."
+msgstr "Default: nonaktif. Ubah subjeknya di WooCommerce → Pengaturan → Email → \"Petunjuk pembayaran Receivify\"."
+
+msgid "Order notes"
+msgstr "Catatan pesanan"
+
+msgid "Add a note to the order for every payment update."
+msgstr "Tambahkan catatan ke pesanan untuk setiap pembaruan pembayaran."
+
+msgid "Default: on. Off = a note only when the order status changes."
+msgstr "Default: aktif. Nonaktif = catatan hanya saat status pesanan berubah."
+
+msgid "Accept a small underpayment"
+msgstr "Terima sedikit kekurangan bayar"
+
+msgid "Up to this percentage short still counts as paid (0 to 5, e.g. 0.5 covers a wallet that rounds down). Empty: your Receivify account setting."
+msgstr "Kekurangan hingga persentase ini tetap dianggap lunas (0 sampai 5, mis. 0.5 untuk dompet yang membulatkan ke bawah). Kosong: pengaturan akun Receivify Anda."
+
+msgid "Time to pay"
+msgstr "Waktu untuk membayar"
+
+msgid "minutes"
+msgstr "menit"
+
+msgid "How long the customer has to send the payment (15 to 1440 minutes). Empty: your Receivify account setting."
+msgstr "Berapa lama pelanggan dapat mengirim pembayaran (15 sampai 1440 menit). Kosong: pengaturan akun Receivify Anda."
+
+msgid "Take items out of stock"
+msgstr "Kurangi barang dari stok"
+
+msgid "When the order is placed"
+msgstr "Saat pesanan dibuat"
+
+msgid "When the payment arrives"
+msgstr "Saat pembayaran diterima"
+
+msgid "Items are reserved straight away. Default."
+msgstr "Barang langsung dicadangkan. Default."
+
+msgid "Items stay available until the customer has paid."
+msgstr "Barang tetap tersedia sampai pelanggan membayar."
+
+msgid "Only for these currencies"
+msgstr "Hanya untuk mata uang ini"
+
+msgid "For shops with a currency switcher. Empty = every currency."
+msgstr "Untuk toko dengan pengalih mata uang. Kosong = semua mata uang."
+
+msgid "Only for these shipping methods"
+msgstr "Hanya untuk metode pengiriman ini"
+
+msgid "e.g. hide crypto for \"Cash on pickup\". Empty = any shipping method."
+msgstr "mis. sembunyikan kripto untuk \"Bayar di tempat saat ambil\". Kosong = semua metode pengiriman."
+
+msgid "Testing and problems"
+msgstr "Pengujian dan masalah"
+
+msgid "Switch these on only while you test or when Receivify support asks you to."
+msgstr "Aktifkan ini hanya saat Anda menguji atau saat dukungan Receivify memintanya."
+
+msgid "Test coins"
+msgstr "Koin uji"
+
+msgid "Offer free test-network coins (Sepolia, Base Sepolia, Polygon Amoy) to logged-in shop managers only."
+msgstr "Tawarkan koin jaringan uji gratis (Sepolia, Base Sepolia, Polygon Amoy) hanya kepada manajer toko yang sudah masuk."
+
+msgid "Default: off. Customers never see them. Only works for Receivify test accounts; tick the coins under Coins → group \"Testnet\"."
+msgstr "Default: nonaktif. Pelanggan tidak pernah melihatnya. Hanya berfungsi untuk akun uji Receivify; centang koin di Koin → grup \"Testnet\"."
+
+msgid "Write every Receivify request and update to WooCommerce → Status → Logs (source \"receivify\")."
+msgstr "Tulis setiap permintaan dan pembaruan Receivify ke WooCommerce → Status → Log (sumber \"receivify\")."
+
+msgid "Default: off. Keys and secrets are never written. Turn it off when you are done."
+msgstr "Default: nonaktif. Kunci dan rahasia tidak pernah ditulis. Matikan setelah selesai."
+
+msgid "Receivify tells this store about payments through a webhook. This shows the last one that arrived."
+msgstr "Receivify memberi tahu toko ini tentang pembayaran melalui webhook. Ini menampilkan yang terakhir diterima."
+
+msgid "Last update received"
+msgstr "Pembaruan terakhir diterima"
+
+msgid "Back up or copy settings"
+msgstr "Cadangkan atau salin pengaturan"
+
+msgid "Save these settings to a file, or copy them to another shop. The API key and secrets are never included."
+msgstr "Simpan pengaturan ini ke file, atau salin ke toko lain. Kunci API dan rahasia tidak pernah disertakan."
+
+msgid "Export and import"
+msgstr "Ekspor dan impor"
+
+msgid "For developers"
+msgstr "Untuk pengembang"
+
+msgid "The payment page sends browser events (receivify:detected, receivify:confirming, receivify:paid, receivify:underpaid, receivify:expired, receivify:cancelled, receivify:wallet_sent, receivify:status) on document. Listen to them from your own theme or analytics code, e.g. document.addEventListener('receivify:paid', e => { /* e.detail */ }). See the plugin README."
+msgstr "Halaman pembayaran mengirim event browser (receivify:detected, receivify:confirming, receivify:paid, receivify:underpaid, receivify:expired, receivify:cancelled, receivify:wallet_sent, receivify:status) pada document. Dengarkan dari tema atau kode analitik Anda sendiri, mis. document.addEventListener('receivify:paid', e => { /* e.detail */ }). Lihat README plugin."
+
+msgid "When you delete the plugin"
+msgstr "Saat Anda menghapus plugin"
+
+msgid "Also delete these Receivify settings."
+msgstr "Hapus juga pengaturan Receivify ini."
+
+msgid "Default: off. Orders and their payment details are always kept."
+msgstr "Default: nonaktif. Pesanan dan detail pembayarannya selalu disimpan."
+
+msgid "Your subscription has renewed. Crypto payments cannot be taken from your wallet automatically, so please pay this renewal yourself using the link below. Your subscription continues as soon as the payment is confirmed."
+msgstr "Langganan Anda telah diperpanjang. Pembayaran kripto tidak dapat diambil dari dompet Anda secara otomatis, jadi mohon bayar perpanjangan ini sendiri melalui tautan di bawah. Langganan Anda berlanjut segera setelah pembayaran dikonfirmasi."
+
+msgid "Pay now:"
+msgstr "Bayar sekarang:"
+
+msgid "Pay this renewal"
+msgstr "Bayar perpanjangan ini"
+
+msgid "Receivify (Crypto)"
+msgstr "Receivify (Kripto)"
+
+msgid "Accept Bitcoin, USDT, USDC and other crypto via Receivify. Non-custodial."
+msgstr "Terima Bitcoin, USDT, USDC, dan kripto lainnya melalui Receivify. Non-kustodial."
+
+#. translators: %s: error message
+msgid "Receivify: could not create the renewal invoice (%s). The customer can still pay from the link in the email."
+msgstr "Receivify: tidak dapat membuat faktur perpanjangan (%s). Pelanggan tetap dapat membayar dari tautan di email."
+
+msgid "Receivify: renewal due. Crypto cannot be charged automatically, so the customer was emailed a link to pay this renewal. The order is marked paid when the payment confirms."
+msgstr "Receivify: perpanjangan jatuh tempo. Kripto tidak dapat ditagih otomatis, jadi pelanggan dikirimi email berisi tautan untuk membayar perpanjangan ini. Pesanan ditandai lunas saat pembayaran dikonfirmasi."
+
+msgid "Receivify: renewal due. Crypto cannot be charged automatically, and no renewal email could be sent (check WooCommerce → Settings → Emails). Send the customer the order's payment link."
+msgstr "Receivify: perpanjangan jatuh tempo. Kripto tidak dapat ditagih otomatis, dan email perpanjangan tidak dapat dikirim (periksa WooCommerce → Pengaturan → Email). Kirimkan tautan pembayaran pesanan kepada pelanggan."
+
+msgid "This coin isn't available right now, please choose another."
+msgstr "Koin ini sedang tidak tersedia, silakan pilih yang lain."
+
+#. translators: %s: error message
+msgid "Payment error: %s"
+msgstr "Kesalahan pembayaran: %s"
+
+msgid "Pay with"
+msgstr "Bayar dengan"
+
+msgid "Please choose one of the listed coins to pay with."
+msgstr "Silakan pilih salah satu koin yang tercantum untuk membayar."
+
+msgid "Search coins or networks…"
+msgstr "Cari koin atau jaringan…"
+
+msgid "Search coins"
+msgstr "Cari koin"
+
+msgid "Select all"
+msgstr "Pilih semua"
+
+msgid "None"
+msgstr "Tidak ada"
+
+msgid "needs payout address"
+msgstr "perlu alamat pembayaran"
+
+#. translators: %s: design name
+msgid "Preview %s"
+msgstr "Pratinjau %s"
+
+msgid "Test connection"
+msgstr "Uji koneksi"
+
+msgid "Send test webhook"
+msgstr "Kirim webhook uji"
+
+msgid "Click Save changes first: both buttons use the saved settings. \"Test connection\" checks your API key, secret and coins. \"Send test webhook\" asks Receivify to send a test payment update to this store."
+msgstr "Klik Simpan perubahan terlebih dahulu: kedua tombol memakai pengaturan yang tersimpan. \"Uji koneksi\" memeriksa kunci API, rahasia, dan koin Anda. \"Kirim webhook uji\" meminta Receivify mengirim pembaruan pembayaran uji ke toko ini."
+
+msgid "Export settings (JSON)"
+msgstr "Ekspor pengaturan (JSON)"
+
+msgid "API key and webhook secrets are never exported."
+msgstr "Kunci API dan rahasia webhook tidak pernah diekspor."
+
+msgid "Settings JSON to import"
+msgstr "JSON pengaturan untuk diimpor"
+
+msgid "Paste an exported settings JSON here…"
+msgstr "Tempel JSON pengaturan hasil ekspor di sini…"
+
+msgid "Import settings"
+msgstr "Impor pengaturan"
+
+msgid "This store is connected. Connect again to replace the saved API key (the old Connect key for this store stops working)."
+msgstr "Toko ini sudah terhubung. Hubungkan lagi untuk mengganti kunci API yang tersimpan (kunci Hubungkan lama untuk toko ini berhenti berfungsi)."
+
+msgid "Your Receivify email"
+msgstr "Email Receivify Anda"
+
+msgid "Connect again"
+msgstr "Hubungkan lagi"
+
+msgid "Connect"
+msgstr "Hubungkan"
+
+msgid "6-digit code from the email"
+msgstr "Kode 6 digit dari email"
+
+msgid "6-digit code"
+msgstr "Kode 6 digit"
+
+msgid "Two-factor code"
+msgstr "Kode dua faktor"
+
+msgid "Finish connecting"
+msgstr "Selesaikan koneksi"
+
+msgid "We email you a one-time code. No account yet? Create one at receivify.io first. The key and secret are sent to this server once over HTTPS and stored in these settings; you can still paste them by hand below."
+msgstr "Kami mengirim kode sekali pakai lewat email. Belum punya akun? Buat dulu di receivify.io. Kunci dan rahasia dikirim ke server ini satu kali melalui HTTPS dan disimpan di pengaturan ini; Anda tetap dapat menempelkannya secara manual di bawah."
+
+msgid "Signature valid, processed"
+msgstr "Tanda tangan valid, diproses"
+
+msgid "Rejected: bad or missing signature (check the webhook secret and the server clock)"
+msgstr "Ditolak: tanda tangan salah atau tidak ada (periksa rahasia webhook dan jam server)"
+
+msgid "Rejected: signed, but not a Receivify event"
+msgstr "Ditolak: bertanda tangan, tetapi bukan event Receivify"
+
+msgid "No webhook has reached this store yet."
+msgstr "Belum ada webhook yang sampai ke toko ini."
+
+#. translators: %s: date and time
+msgid "Last received: %s"
+msgstr "Terakhir diterima: %s"
+
+#. translators: %s: result description
+msgid "Result: %s"
+msgstr "Hasil: %s"
+
+#. translators: %s: date and time
+msgid "Last valid signature: %s"
+msgstr "Tanda tangan valid terakhir: %s"
+
+msgid "Network"
+msgstr "Jaringan"
+
+msgid "Address"
+msgstr "Alamat"
+
+msgid "Set"
+msgstr "Diatur"
+
+#. translators: %s: date and time
+msgid "Change pending until %s"
+msgstr "Perubahan tertunda sampai %s"
+
+msgid "Change pending"
+msgstr "Perubahan tertunda"
+
+msgid "Missing"
+msgstr "Belum ada"
+
+msgid "Receivify did not report payout addresses for this account."
+msgstr "Receivify tidak melaporkan alamat pembayaran untuk akun ini."
+
+#. translators: %s: error message
+msgid "Could not read the payout addresses: %s"
+msgstr "Tidak dapat membaca alamat pembayaran: %s"
+
+msgid "No coin is offered at checkout until they can be read again."
+msgstr "Tidak ada koin yang ditawarkan saat checkout sampai alamat dapat dibaca lagi."
+
+msgid "Change in your Receivify dashboard"
+msgstr "Ubah di dasbor Receivify Anda"
+
+#. translators: %s: date and time
+msgid "Checked %s"
+msgstr "Diperiksa %s"
+
+msgid "Read-only on purpose. Payout addresses can only be changed in your Receivify dashboard: the API key is stored on this store's server, and anything that can read it must never be able to redirect your funds. Coins without an active payout address are hidden at checkout; if none of your accepted coins has one, Receivify is hidden entirely."
+msgstr "Hanya-baca dengan sengaja. Alamat pembayaran hanya dapat diubah di dasbor Receivify Anda: kunci API disimpan di server toko ini, dan apa pun yang dapat membacanya tidak boleh dapat mengalihkan dana Anda. Koin tanpa alamat pembayaran aktif disembunyikan saat checkout; jika tidak satu pun koin yang Anda terima memilikinya, Receivify disembunyikan sepenuhnya."
+
+msgid "Needs fixing"
+msgstr "Perlu diperbaiki"
+
+msgid "Receivify settings"
+msgstr "Pengaturan Receivify"
+
+msgid "Right now:"
+msgstr "Saat ini:"
+
+msgid "More options"
+msgstr "Opsi lainnya"
+
+msgid "Not connected"
+msgstr "Tidak terhubung"
+
+msgid "Needs webhook secret"
+msgstr "Perlu rahasia webhook"
+
+msgid "No payout-ready coins"
+msgstr "Tidak ada koin siap pembayaran"
+
+msgid "Updates failing"
+msgstr "Pembaruan gagal"
+
+msgid "on"
+msgstr "aktif"
+
+msgid "off"
+msgstr "nonaktif"
+
+msgid "Not connected yet. Paste your API key and webhook secret below, then click Save changes."
+msgstr "Belum terhubung. Tempel kunci API dan rahasia webhook Anda di bawah, lalu klik Simpan perubahan."
+
+#. translators: %s: Receivify host, e.g. receivify.io
+msgid "Connected to %s. Customers can pay with crypto."
+msgstr "Terhubung ke %s. Pelanggan dapat membayar dengan kripto."
+
+#. translators: %s: Receivify host, e.g. receivify.io
+msgid "Connected to %s, but crypto is switched off, so customers do not see it yet."
+msgstr "Terhubung ke %s, tetapi kripto dinonaktifkan, sehingga pelanggan belum melihatnya."
+
+#. translators: %s: coin name
+msgid "Every order is paid in %s."
+msgstr "Setiap pesanan dibayar dengan %s."
+
+#. translators: %d: number of coins
+msgid "Customers choose from %d coin."
+msgid_plural "Customers choose from %d coins."
+msgstr[0] "Pelanggan memilih dari %d koin."
+
+#. translators: %d: number of coins
+msgid "%d of them has a payout address and is shown."
+msgid_plural "%d of them have a payout address and are shown."
+msgstr[0] "%d di antaranya memiliki alamat pembayaran dan ditampilkan."
+
+msgid "your own page"
+msgstr "halaman Anda sendiri"
+
+msgid "your thank-you page"
+msgstr "halaman terima kasih Anda"
+
+#. translators: 1: design name, 2: "your thank-you page" or "your own page"
+msgid "Customers pay on your store (design \"%1$s\"), then go to %2$s."
+msgstr "Pelanggan membayar di toko Anda (desain \"%1$s\"), lalu menuju ke %2$s."
+
+#. translators: %s: "your thank-you page" or "your own page"
+msgid "Customers pay on Receivify's page, then click \"Back to store\" to return to %s."
+msgstr "Pelanggan membayar di halaman Receivify, lalu mengklik \"Kembali ke toko\" untuk kembali ke %s."
+
+#. translators: 1: "your thank-you page" or "your own page", 2: seconds
+msgid "Customers pay on Receivify's page and come back to %1$s %2$d second after paying."
+msgid_plural "Customers pay on Receivify's page and come back to %1$s %2$d seconds after paying."
+msgstr[0] "Pelanggan membayar di halaman Receivify dan kembali ke %1$s %2$d detik setelah membayar."
+
+msgid "your theme's colours"
+msgstr "warna tema Anda"
+
+msgid "dark colours"
+msgstr "warna gelap"
+
+msgid "light or dark colours to match the device"
+msgstr "warna terang atau gelap menyesuaikan perangkat"
+
+msgid "cards"
+msgstr "kartu"
+
+msgid "a list"
+msgstr "daftar"
+
+msgid "a dropdown"
+msgstr "dropdown"
+
+#. translators: 1: payment method name, 2: colour description, 3: layout description
+msgid "Shown as \"%1$s\" at checkout, in %2$s, with coins as %3$s."
+msgstr "Ditampilkan sebagai \"%1$s\" saat checkout, dengan %2$s, koin sebagai %3$s."
+
+msgid "Processing (or Completed for downloads)"
+msgstr "Diproses (atau Selesai untuk unduhan)"
+
+msgid "when the payment arrives"
+msgstr "saat pembayaran diterima"
+
+msgid "when the order is placed"
+msgstr "saat pesanan dibuat"
+
+#. translators: 1: order status, 2: "when the order is placed" or "when the payment arrives"
+msgid "Paid orders become %1$s. Items leave stock %2$s."
+msgstr "Pesanan yang dibayar menjadi %1$s. Barang keluar dari stok %2$s."
+
+msgid "Crypto is only offered for some orders (see \"When to offer crypto\")."
+msgstr "Kripto hanya ditawarkan untuk sebagian pesanan (lihat \"Kapan menawarkan kripto\")."
+
+msgid "Crypto is offered for every order."
+msgstr "Kripto ditawarkan untuk setiap pesanan."
+
+#. translators: 1: on/off, 2: on/off
+msgid "Debug log is %1$s. Test coins are %2$s."
+msgstr "Log debug: %1$s. Koin uji: %2$s."
+
+msgid "Crypto is switched on, but there is no API key, so customers cannot pay. To fix it: paste your API key on the Connection tab and click Save changes."
+msgstr "Kripto diaktifkan, tetapi tidak ada kunci API, sehingga pelanggan tidak dapat membayar. Cara memperbaiki: tempel kunci API Anda di tab Koneksi dan klik Simpan perubahan."
+
+msgid "The API key does not look right: it should start with rcv_live_. To fix it: copy it again from your Receivify dashboard (Settings → API keys) and paste it on the Connection tab."
+msgstr "Kunci API tampaknya tidak benar: seharusnya diawali rcv_live_. Cara memperbaiki: salin lagi dari dasbor Receivify Anda (Pengaturan → Kunci API) dan tempel di tab Koneksi."
+
+msgid "The webhook secret does not look right: it should start with whsec_. To fix it: copy it again from your Receivify dashboard (Webhooks) and paste it on the Connection tab."
+msgstr "Rahasia webhook tampaknya tidak benar: seharusnya diawali whsec_. Cara memperbaiki: salin lagi dari dasbor Receivify Anda (Webhook) dan tempel di tab Koneksi."
+
+msgid "There is no webhook secret, so paid orders will not update by themselves. To fix it: paste the webhook secret from your Receivify dashboard (Webhooks) on the Connection tab."
+msgstr "Tidak ada rahasia webhook, sehingga pesanan yang dibayar tidak akan diperbarui dengan sendirinya. Cara memperbaiki: tempel rahasia webhook dari dasbor Receivify Anda (Webhook) di tab Koneksi."
+
+msgid "You chose \"My own image\" as the icon but gave no image address. To fix it: paste an https image address on the Appearance tab, or choose \"No icon\"."
+msgstr "Anda memilih \"Gambar saya sendiri\" sebagai ikon tetapi tidak memberikan alamat gambar. Cara memperbaiki: tempel alamat gambar https di tab Tampilan, atau pilih \"Tanpa ikon\"."
+
+msgid "You chose \"A page you choose\" after payment but gave no address, so customers go to your thank-you page. To fix it: paste the page's https address on the Checkout tab."
+msgstr "Anda memilih \"Halaman pilihan Anda\" setelah pembayaran tetapi tidak memberikan alamat, sehingga pelanggan diarahkan ke halaman terima kasih Anda. Cara memperbaiki: tempel alamat https halaman tersebut di tab Checkout."
+
+msgid "\"Largest order total\" is smaller than \"Smallest order total\", so crypto is never offered. To fix it: make the largest total bigger, or empty it, on the Order handling tab."
+msgstr "\"Total pesanan terbesar\" lebih kecil daripada \"Total pesanan terkecil\", sehingga kripto tidak pernah ditawarkan. Cara memperbaiki: perbesar total terbesar, atau kosongkan, di tab Penanganan pesanan."
+
+msgid "Crypto is switched on, but none of your accepted coins has a payout address, so it is hidden at checkout. To fix it: add a payout address for at least one coin in your Receivify dashboard, then click Refresh under Connection → \"Where your money goes\"."
+msgstr "Kripto diaktifkan, tetapi tidak satu pun koin yang Anda terima memiliki alamat pembayaran, sehingga disembunyikan saat checkout. Cara memperbaiki: tambahkan alamat pembayaran untuk setidaknya satu koin di dasbor Receivify Anda, lalu klik Segarkan di Koneksi → \"Ke mana uang Anda pergi\"."
+
+msgid "Awaiting crypto payment via Receivify."
+msgstr "Menunggu pembayaran kripto melalui Receivify."
+
+msgid "No invoice returned."
+msgstr "Tidak ada faktur yang dikembalikan."
+
+#. translators: 1: attempt number, 2: coin
+msgid "Receivify: new payment attempt %1$d (%2$s)."
+msgstr "Receivify: percobaan pembayaran baru %1$d (%2$s)."
+
+msgid "That coin is not available."
+msgstr "Koin itu tidak tersedia."
+
+msgid "Invalid order."
+msgstr "Pesanan tidak valid."
+
+msgid "This link has expired. Go back and try again."
+msgstr "Tautan ini telah kedaluwarsa. Kembali dan coba lagi."
+
+msgid "Please choose one of the listed coins."
+msgstr "Silakan pilih salah satu koin yang tercantum."
+
+msgid "Receivify: the customer started a new payment after the time to pay ran out."
+msgstr "Receivify: pelanggan memulai pembayaran baru setelah waktu pembayaran habis."
+
+#. translators: %s: coin, e.g. "Tether USDT — Tron (TRC-20)" translators: %s: coin
+msgid "Pay with %s"
+msgstr "Bayar dengan %s"
+
+msgid "Payment confirmed ✓"
+msgstr "Pembayaran dikonfirmasi ✓"
+
+msgid "View your order"
+msgstr "Lihat pesanan Anda"
+
+msgid "Choose how you want to pay"
+msgstr "Pilih cara pembayaran Anda"
+
+msgid "Waiting for your payment…"
+msgstr "Menunggu pembayaran Anda…"
+
+msgid "Part of the amount has arrived. Send the rest to the same address."
+msgstr "Sebagian jumlah telah diterima. Kirim sisanya ke alamat yang sama."
+
+msgid "This payment was cancelled."
+msgstr "Pembayaran ini dibatalkan."
+
+#. translators: %d: number of confirmations
+msgid "%d confirmation(s)"
+msgstr "%d konfirmasi"
+
+#. translators: %s: a clock time, e.g. 14:32
+msgid "Expires at %s"
+msgstr "Berakhir pukul %s"
+
+msgid "Payment sent, confirming…"
+msgstr "Pembayaran terkirim, mengonfirmasi…"
+
+msgid "Transaction"
+msgstr "Transaksi"
+
+msgid "View on explorer"
+msgstr "Lihat di explorer"
+
+msgid "Waiting for the network to finalise"
+msgstr "Menunggu jaringan menyelesaikan finalisasi"
+
+#. translators: %s: event name
+msgid "Receivify: payment confirmed on-chain (%s)."
+msgstr "Receivify: pembayaran dikonfirmasi on-chain (%s)."
+
+msgid "Receivify: status set by the plugin's status mapping."
+msgstr "Receivify: status diatur oleh pemetaan status plugin."
+
+msgid "Receivify: payment detected, awaiting confirmations. Do not ship yet."
+msgstr "Receivify: pembayaran terdeteksi, menunggu konfirmasi. Jangan kirim dulu."
+
+#. translators: 1: amount received, 2: amount expected (base units)
+msgid "Receivify: underpaid — received %1$s of %2$s base units. Needs a human."
+msgstr "Receivify: kurang bayar — diterima %1$s dari %2$s unit dasar. Perlu ditangani manual."
+
+#. translators: 1: invoice id, 2: what happened (expired, cancelled, failed)
+msgid "Receivify: an earlier payment attempt (%1$s) %2$s — ignored, a newer attempt is active."
+msgstr "Receivify: percobaan pembayaran sebelumnya (%1$s) %2$s — diabaikan, percobaan yang lebih baru aktif."
+
+msgid "Receivify: invoice expired unpaid."
+msgstr "Receivify: faktur kedaluwarsa tanpa dibayar."
+
+msgid "Receivify: invoice cancelled unpaid."
+msgstr "Receivify: faktur dibatalkan tanpa dibayar."
+
+msgid "Receivify: settlement failed — needs review."
+msgstr "Receivify: penyelesaian gagal — perlu ditinjau."
+
+msgid "Pay with Bitcoin or another cryptocurrency."
+msgstr "Bayar dengan Bitcoin atau mata uang kripto lainnya."
+
+msgid "Please choose a coin to pay with."
+msgstr "Silakan pilih koin untuk membayar."
+
+msgid "Receivify payment instructions"
+msgstr "Petunjuk pembayaran Receivify"
+
+msgid "Sent to the customer when a Receivify crypto invoice is created, if \"Payment instructions email\" is on in the Receivify gateway settings."
+msgstr "Dikirim kepada pelanggan saat faktur kripto Receivify dibuat, jika \"Email detail pembayaran\" aktif di pengaturan gateway Receivify."
+
+msgid "How to pay for order {order_number}"
+msgstr "Cara membayar pesanan {order_number}"
+
+msgid "Your crypto payment details"
+msgstr "Detail pembayaran kripto Anda"
+
+#. translators: 1: required PHP version, 2: current PHP version
+msgid "PHP %1$s or newer (this server runs %2$s)."
+msgstr "PHP %1$s atau lebih baru (server ini menjalankan %2$s)."
+
+#. translators: 1: required WordPress version, 2: current version
+msgid "WordPress %1$s or newer (this site runs %2$s)."
+msgstr "WordPress %1$s atau lebih baru (situs ini menjalankan %2$s)."
+
+msgid "WooCommerce, installed and active."
+msgstr "WooCommerce, terpasang dan aktif."
+
+#. translators: 1: required WooCommerce version, 2: current version
+msgid "WooCommerce %1$s or newer (this site runs %2$s)."
+msgstr "WooCommerce %1$s atau lebih baru (situs ini menjalankan %2$s)."
+
+msgid "Receivify Payments is inactive. It needs:"
+msgstr "Receivify Payments tidak aktif. Plugin ini membutuhkan:"
+
+#. translators: %s: order number
+msgid "Thanks for your order %s. To complete it, send the exact amount below."
+msgstr "Terima kasih atas pesanan Anda %s. Untuk menyelesaikannya, kirim jumlah tepat di bawah ini."
+
+msgid "Coin"
+msgstr "Koin"
+
+msgid "Amount"
+msgstr "Jumlah"
+
+msgid "Pay before"
+msgstr "Bayar sebelum"
+
+msgid "Send on the network shown only, and send exactly this amount: network fees are on top. After the time above this address is no longer watched."
+msgstr "Kirim hanya pada jaringan yang ditampilkan, dan kirim tepat jumlah ini: biaya jaringan ditambahkan di luar jumlah ini. Setelah waktu di atas, alamat ini tidak lagi dipantau."
+
+msgid "Payment page:"
+msgstr "Halaman pembayaran:"
+
+msgid "Open the payment page (QR code and live status)"
+msgstr "Buka halaman pembayaran (kode QR dan status langsung)"
+
+#. translators: 1: coin symbol, 2: network name
+msgid "Send %1$s on the %2$s network only. Coins sent on another network are lost."
+msgstr "Kirim %1$s hanya melalui jaringan %2$s. Koin yang dikirim melalui jaringan lain akan hilang."
+
+msgid "Payment QR code"
+msgstr "Kode QR pembayaran"
+
+msgid "QR code unavailable. Copy the payment address instead."
+msgstr "Kode QR tidak tersedia. Salin alamat pembayaran sebagai gantinya."
+
+msgid "Pay with wallet"
+msgstr "Bayar dengan dompet"
+
+msgid "Open in wallet"
+msgstr "Buka di dompet"
+
+msgid "View the address on a block explorer"
+msgstr "Lihat alamat di block explorer"
+
+msgid "Pay with a different coin"
+msgstr "Bayar dengan koin lain"
+
+msgid "This payment window has closed"
+msgstr "Jendela pembayaran ini telah ditutup"
+
+msgid "Do not send funds to the address shown before — it is no longer watched. Start a new payment for this order instead."
+msgstr "Jangan kirim dana ke alamat yang ditampilkan sebelumnya — alamat itu tidak lagi dipantau. Mulai pembayaran baru untuk pesanan ini."
+
+msgid "Start a new payment"
+msgstr "Mulai pembayaran baru"
+
+msgid "Choose a coin…"
+msgstr "Pilih koin…"
+
+msgid "Choose another coin. Don't send to the previous address."
+msgstr "Pilih koin lain. Jangan kirim ke alamat sebelumnya."
+
+msgid "The previous payment window closed. Do not send funds to its address — start a new payment below."
+msgstr "Jendela pembayaran sebelumnya telah ditutup. Jangan kirim dana ke alamatnya — mulai pembayaran baru di bawah."
+
+msgid "Crypto payments are temporarily unavailable. Please try again shortly or contact us."
+msgstr "Pembayaran kripto sementara tidak tersedia. Silakan coba lagi sebentar lagi atau hubungi kami."
+
+msgid "Continue to payment"
+msgstr "Lanjut ke pembayaran"
+
+msgid "Your crypto payment for this order is still open."
+msgstr "Pembayaran kripto Anda untuk pesanan ini masih terbuka."
+
+msgid "amount"
+msgstr "jumlah"
+
+msgid "address"
+msgstr "alamat"
+
+msgid "View on a block explorer"
+msgstr "Lihat di block explorer"
+
+msgid "Payment received"
+msgstr "Pembayaran diterima"
+
+msgid "Taking you to your order…"
+msgstr "Mengarahkan Anda ke pesanan…"
+
+msgid "send on this network only"
+msgstr "kirim hanya melalui jaringan ini"
+
+msgid "Show QR code"
+msgstr "Tampilkan kode QR"
+
+msgid "Explorer"
+msgstr "Explorer"
+
+msgid "Different coin"
+msgstr "Koin lain"
+
+msgid "Payment received."
+msgstr "Pembayaran diterima."
+
+msgid "Do not send funds to the address shown before — it is no longer watched."
+msgstr "Jangan kirim dana ke alamat yang ditampilkan sebelumnya — alamat itu tidak lagi dipantau."
+
+#. translators: %s: order number
+msgid "Order #%s"
+msgstr "Pesanan #%s"
+
+msgid "Order summary"
+msgstr "Ringkasan pesanan"
+
+msgid "Shipping"
+msgstr "Pengiriman"
+
+msgid "Tax"
+msgstr "Pajak"
+
+msgid "Total"
+msgstr "Total"
+
+msgid "Amount due"
+msgstr "Jumlah tertagih"
+
+msgid "To address"
+msgstr "Ke alamat"
+
+msgid "Expires"
+msgstr "Berakhir"
+
+msgid "Payment received. Taking you to your order…"
+msgstr "Pembayaran diterima. Mengarahkan Anda ke pesanan…"
+
+msgid "Void"
+msgstr "Batal"
+
+msgid "You pay"
+msgstr "Anda membayar"
+
+msgid "Block explorer"
+msgstr "Block explorer"
+
+msgid "Send the payment"
+msgstr "Kirim pembayaran"
+
+msgid "Confirming on the network"
+msgstr "Mengonfirmasi di jaringan"
+
+msgid "Once your payment is seen, it is confirmed automatically."
+msgstr "Setelah pembayaran Anda terlihat, pembayaran dikonfirmasi secara otomatis."

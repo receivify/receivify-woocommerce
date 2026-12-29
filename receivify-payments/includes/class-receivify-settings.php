@@ -181,10 +181,11 @@ final class Receivify_Settings {
         /* ============================================================ Connection */
         $tab = 'connection';
         $add('section_general', array('type' => 'title', 'title' => __('Your Receivify account', 'receivify-payments'),
-            'description' => __('Paste the API key and webhook secret from your Receivify dashboard, click Save changes, then click Test connection.', 'receivify-payments')));
+            'description' => __('Click Connect and sign in with your email and a one-time code: the API key and webhook secret are created and saved for you. Or paste them from your Receivify dashboard, click Save changes, then click Test connection.', 'receivify-payments')));
         $add('enabled', array('title' => __('Offer crypto at checkout', 'receivify-payments'), 'type' => 'checkbox', 'default' => 'no', 'class' => 'receivify-toggle', 'custom_attributes' => $toggle,
             'label' => __('Customers see "Pay with crypto" as a payment option.', 'receivify-payments'),
             'description' => __('Default: off. Turn it on once Test connection says everything is OK.', 'receivify-payments')));
+        $add('connect', array('title' => __('Connect this store', 'receivify-payments'), 'type' => 'receivify_connect'));
         $add('api_key', array('title' => __('API key', 'receivify-payments'), 'type' => 'password', 'default' => '', 'placeholder' => 'rcv_live_…',
             'description' => __('Starts with rcv_live_. Find it in your Receivify dashboard under Settings → API keys. It stays on your server and is never shown to customers.', 'receivify-payments')));
         $add('webhook_secret', array('title' => __('Webhook secret', 'receivify-payments'), 'type' => 'password', 'default' => '', 'placeholder' => 'whsec_…',
@@ -199,7 +200,7 @@ final class Receivify_Settings {
         $add('payouts', array('title' => __('Payout addresses', 'receivify-payments'), 'type' => 'receivify_payouts'));
         $more = true;
         $add('api_url', array('title' => __('Receivify address', 'receivify-payments'), 'type' => 'text', 'default' => 'https://receivify.io', 'placeholder' => 'https://receivify.io',
-            'description' => __('Only change this if Receivify gave you a different address. Default: https://receivify.io', 'receivify-payments')));
+            'description' => __('Only change this if Receivify gave you a different address. Must start with https:// and be a public address. Default: https://receivify.io', 'receivify-payments')));
         $add('webhook_secret_previous', array('title' => __('Old webhook secret (while switching)', 'receivify-payments'), 'type' => 'password', 'default' => '',
             'description' => __('Only for the 24 hours after you create a new webhook secret: paste the old one here so payments already under way still update. Empty it afterwards.', 'receivify-payments')));
         $more = false;
@@ -365,8 +366,6 @@ final class Receivify_Settings {
         $add('font_scale', array('title' => __('Text size', 'receivify-payments'), 'type' => 'select', 'default' => '100',
             'options' => array('90' => __('Smaller (90%)', 'receivify-payments'), '100' => __('Same as my theme (100%)', 'receivify-payments'), '110' => __('Larger (110%)', 'receivify-payments'), '125' => __('Largest (125%)', 'receivify-payments')),
             'description' => __('Default: same as your theme.', 'receivify-payments')));
-        $add('custom_css', array('title' => __('Custom CSS', 'receivify-payments'), 'type' => 'textarea', 'default' => '', 'css' => 'font-family:monospace;min-height:8em;',
-            'description' => __('For web designers. Only affects Receivify\'s own boxes, never the rest of your shop. e.g. button { text-transform: uppercase; }', 'receivify-payments')));
         $more = false;
 
         /* ======================================================== Order handling */
@@ -406,6 +405,13 @@ final class Receivify_Settings {
             'label' => __('Add a note to the order for every payment update.', 'receivify-payments'),
             'description' => __('Default: on. Off = a note only when the order status changes.', 'receivify-payments')));
         $more = true;
+        // 1.7.0: per-invoice payment rules. Empty = your Receivify account's own setting.
+        $add('underpay_tolerance_pct', array('title' => __('Accept a small underpayment', 'receivify-payments'), 'type' => 'number', 'default' => '', 'css' => 'width:6em;', 'suffix' => '%',
+            'custom_attributes' => array('min' => '0', 'max' => '5', 'step' => '0.01'),
+            'description' => __('Up to this percentage short still counts as paid (0 to 5, e.g. 0.5 covers a wallet that rounds down). Empty: your Receivify account setting.', 'receivify-payments')));
+        $add('expires_in_minutes', array('title' => __('Time to pay', 'receivify-payments'), 'type' => 'number', 'default' => '', 'css' => 'width:6em;', 'suffix' => __('minutes', 'receivify-payments'),
+            'custom_attributes' => array('min' => '15', 'max' => '1440', 'step' => '1'),
+            'description' => __('How long the customer has to send the payment (15 to 1440 minutes). Empty: your Receivify account setting.', 'receivify-payments')));
         $add('stock_reduction', array('title' => __('Take items out of stock', 'receivify-payments'), 'type' => 'receivify_choice', 'default' => 'order',
             'options' => array('order' => __('When the order is placed', 'receivify-payments'), 'paid' => __('When the payment arrives', 'receivify-payments')),
             'hints' => array('order' => __('Items are reserved straight away. Default.', 'receivify-payments'), 'paid' => __('Items stay available until the customer has paid.', 'receivify-payments')),
