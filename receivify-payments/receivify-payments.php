@@ -3,7 +3,7 @@
  * Plugin Name: Receivify Payments
  * Plugin URI: https://receivify.io
  * Description: Accept Bitcoin & crypto in WooCommerce via Receivify. Non-custodial, fiat-priced, signed webhooks. Hosted or on-site checkout.
- * Version: 1.7.2
+ * Version: 1.7.3
  * Author: Receivify
  * Text Domain: receivify-payments
  * Domain Path: /languages
@@ -41,7 +41,7 @@
 if (!defined('ABSPATH')) exit;
 
 define('RECEIVIFY_PAYMENTS_FILE', __FILE__);
-define('RECEIVIFY_PAYMENTS_VERSION', '1.7.2');
+define('RECEIVIFY_PAYMENTS_VERSION', '1.7.3');
 define('RECEIVIFY_PAYMENTS_MIN_PHP', '7.2');
 define('RECEIVIFY_PAYMENTS_MIN_WP', '5.8');
 define('RECEIVIFY_PAYMENTS_MIN_WC', '6.0');

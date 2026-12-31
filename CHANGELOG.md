@@ -2,6 +2,10 @@
 
 All notable changes to Receivify for WooCommerce. Versions follow [semver](https://semver.org).
 
+## 1.7.3 (2026-12-31)
+
+- **Security hardening:** a payment whose reference is a bare order number is ignored, because another shop on the same Receivify account could have made it. Orders paid through this plugin are not affected.
+
 ## 1.7.2 (2026-12-29)
 
 - **Security hardening:** an order is completed only when the invoice in the webhook is itself paid. A forwarded part payment never completes an order.

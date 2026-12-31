@@ -2075,14 +2075,14 @@ class WC_Gateway_Receivify extends WC_Payment_Gateway {
 
     /**
      * The order id in a webhook's `reference`, or 0 when it belongs to another
-     * shop. A bare numeric reference is an invoice created before 1.1.0.
+     * shop. A bare number is refused: it could be any shop's on the account.
      */
     private static function order_id_from_reference($reference) {
         if (preg_match('/^([a-z0-9]+)-([a-f0-9]{6,64})-(.+)$/', $reference, $m)) {
             if ($m[1] !== 'wc' || !hash_equals(self::store_token(), $m[2])) return 0;
             return preg_match('/^(\d+)(?:-a\d+)?$/', $m[3], $o) ? (int) $o[1] : 0;
         }
-        return ctype_digit($reference) ? (int) $reference : 0;
+        return 0;
     }
 
     /**

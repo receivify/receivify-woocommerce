@@ -5,7 +5,7 @@ Requires at least: 5.8
 Tested up to: 7.2
 Requires PHP: 7.2
 Requires Plugins: woocommerce
-Stable tag: 1.7.2
+Stable tag: 1.7.3
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -116,6 +116,9 @@ Fee Guard hides that network from checkout until fees settle, then brings it bac
 
 == Changelog ==
 
+= 1.7.3 =
+* Security hardening: a webhook whose reference is a bare order number is ignored, because another shop on the same Receivify account could have made it. Orders paid through this plugin are not affected.
+
 = 1.7.2 =
 * Security hardening: an order is completed only when the invoice in the webhook is itself paid. A forwarded part payment never completes an order.
 
@@ -141,6 +144,9 @@ Fee Guard hides that network from checkout until fees settle, then brings it bac
 * The payout warning only shows on the Receivify settings page and the Plugins screen, and can be dismissed.
 
 == Upgrade Notice ==
+
+= 1.7.3 =
+Security hardening for merchants who use one Receivify account for more than one shop.
 
 = 1.7.2 =
 Security hardening: a forwarded part payment can never complete an order.
